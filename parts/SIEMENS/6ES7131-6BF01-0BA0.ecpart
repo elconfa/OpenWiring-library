@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7131-6BF01-0BA0",
+ "typeNr": "6ES7131-6BF01-0BA0",
+ "orderNr": "6ES7131-6BF01-0BA0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - DI 8x 24V DC Standard (PNP)",
+ "descr2": "DI 8x",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:fa5f506db4e187d6"
+}
