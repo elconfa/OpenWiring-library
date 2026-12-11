@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9DE3716",
+ "typeNr": "A9DE3716",
+ "orderNr": "A9DE3716",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore magnetotermico differenziale iCV40N 3P+N C 16A 30mA Tipo AC",
+ "descr2": "16A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:6a59932626062cf4"
+}
