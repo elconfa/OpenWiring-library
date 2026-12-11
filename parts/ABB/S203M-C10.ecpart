@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "S203M-C10",
+ "typeNr": "S203M-C10",
+ "orderNr": "S203M-C10",
+ "manufacturer": "ABB",
+ "descr1": "Miniature Circuit Breaker - 3P - 10 A - C",
+ "descr2": "10A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:1e79ca497e306e87"
+}
