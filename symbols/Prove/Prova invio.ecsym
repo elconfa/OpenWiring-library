@@ -1,0 +1,40 @@
+{
+ "name": "Prova invio",
+ "letter": "P",
+ "role": "single",
+ "func": "lampada",
+ "prims": [
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 8,
+   "r": 4
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 0,
+   "x2": 0,
+   "y2": 4
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": 0,
+   "dir": "up",
+   "label": "X1"
+  }
+ ],
+ "community": {
+  "author": "Prova",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true,
+  "issue": 1
+ },
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:7b01789189309c41"
+}
