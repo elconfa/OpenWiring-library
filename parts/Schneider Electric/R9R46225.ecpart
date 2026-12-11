@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "R9R46225",
+ "typeNr": "R9R46225",
+ "orderNr": "R9R46225",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore differenziale, 2P, 25 A, 30 mA, Tipo F-SI",
+ "productGroup": "MAGNETOTERMICO",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:32712753ff6bac41"
+}
