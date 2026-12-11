@@ -1,0 +1,27 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "FG16OR164G1.5",
+ "typeNr": "FG16OR164G1.5",
+ "orderNr": "FF5FG16OR164G1.5",
+ "manufacturer": "FF5",
+ "descr1": "Cavo FG16OR16 4G1.5",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "colors",
+  "conductors": [
+   "BN",
+   "BK",
+   "GY",
+   "GNYE"
+  ],
+  "cross": "1.5"
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:de47e9bc30ea17da"
+}
