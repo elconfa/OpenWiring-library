@@ -1,0 +1,16 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "CS MP201M0",
+ "typeNr": "CS MP201M0",
+ "orderNr": "CS MP201M0",
+ "manufacturer": "PIZZATO",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:fa39638e2319fb60"
+}
