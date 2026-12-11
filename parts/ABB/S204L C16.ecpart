@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "S204L C16",
+ "typeNr": "S204L C16",
+ "orderNr": "S204L C16",
+ "manufacturer": "ABB",
+ "descr1": "Interruttore automatico magnetotermico 4,5KA 4P",
+ "descr2": "16A - C",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:d138933d2141ec53"
+}
