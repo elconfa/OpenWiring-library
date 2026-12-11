@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "PFA10-T-01-3-480-DC24V-20A",
+ "typeNr": "PFA10-T-01-3-480-DC24V-20A",
+ "orderNr": "PFA10-T-01-3-480-DC24V-20A",
+ "manufacturer": "ETA",
+ "descr1": "Alimentatore 24V DC 20A",
+ "descr2": "20A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:131cfe8e4dc4f8cc"
+}
