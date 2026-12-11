@@ -1,0 +1,538 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "XPSAF5130 Relè di sicurezza",
+ "letter": "K",
+ "role": "single",
+ "description": "Schneider Electric Preventa XPSAF5130, relè di sicurezza per arresto di emergenza e ripari, 24 V AC/DC, 3 uscite NA di sicurezza 13-14, 23-24, 33-34 (contatti liberi da potenziale). Alimentazione A1-A2. Pulsante a 2 canali: S11-S12 e S21-S22 (a 1 canale: comando su A1 e ponticelli S11-S12, S21-S22). Avvio controllato (consigliato): pulsante tra S33-S34, uscite attive al rilascio; avvio non controllato tra S33-S39 (o ponticello S33-S39 per avvio automatico). Anello di retroazione (EDM): contatti NC dei contattori comandati in serie al pulsante di avvio su S33-S34 o S33-S39. ATTENZIONE: articolo fuori produzione dal 30/06/2021, sostituito dalla serie XPSUAF.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 128,
+   "h": 44,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 16,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 12,
+   "y": 10.4,
+   "s": "ALIM.",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "rect",
+   "x": 24,
+   "y": 0,
+   "w": 16,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 32,
+   "y": 10.4,
+   "s": "CANALE 1",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "rect",
+   "x": 44,
+   "y": 0,
+   "w": 16,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 52,
+   "y": 10.4,
+   "s": "CANALE 2",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "rect",
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 80,
+   "y": 10.4,
+   "s": "START / EDM",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 0,
+   "x2": 12,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 12,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 0,
+   "x2": 32,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 0,
+   "x2": 52,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 52,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 0,
+   "x2": 68,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 68,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 76,
+   "y1": 0,
+   "x2": 76,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 76,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 84,
+   "y1": 0,
+   "x2": 84,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 84,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 44,
+   "x2": 12,
+   "y2": 42.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 12,
+   "cy": 41.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 44,
+   "x2": 32,
+   "y2": 42.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 41.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 44,
+   "x2": 52,
+   "y2": 42.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 52,
+   "cy": 41.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 76,
+   "y": 26,
+   "s": "XPSAF5130",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 76,
+   "y": 30,
+   "s": "Preventa",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 0,
+   "x2": 100,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 100,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 44,
+   "x2": 100,
+   "y2": 42.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 100,
+   "cy": 41.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 3.5,
+   "x2": 100,
+   "y2": 19,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 25,
+   "x2": 100,
+   "y2": 40.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 25,
+   "x2": 97,
+   "y2": 18.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 0,
+   "x2": 112,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 112,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 44,
+   "x2": 112,
+   "y2": 42.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 112,
+   "cy": 41.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 3.5,
+   "x2": 112,
+   "y2": 19,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 25,
+   "x2": 112,
+   "y2": 40.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 25,
+   "x2": 109,
+   "y2": 18.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 0,
+   "x2": 124,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 124,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 44,
+   "x2": 124,
+   "y2": 42.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 124,
+   "cy": 41.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 3.5,
+   "x2": 124,
+   "y2": 19,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 25,
+   "x2": 124,
+   "y2": 40.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 25,
+   "x2": 121,
+   "y2": 18.5,
+   "lw": 0.18
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 12,
+   "y": 0,
+   "dir": "up",
+   "label": "A1",
+   "labelPos": "tl"
+  },
+  {
+   "id": "2",
+   "x": 32,
+   "y": 0,
+   "dir": "up",
+   "label": "S11",
+   "labelPos": "tl"
+  },
+  {
+   "id": "3",
+   "x": 52,
+   "y": 0,
+   "dir": "up",
+   "label": "S21",
+   "labelPos": "tl"
+  },
+  {
+   "id": "4",
+   "x": 68,
+   "y": 0,
+   "dir": "up",
+   "label": "S33",
+   "labelPos": "tl"
+  },
+  {
+   "id": "5",
+   "x": 76,
+   "y": 0,
+   "dir": "up",
+   "label": "S34",
+   "labelPos": "tl"
+  },
+  {
+   "id": "6",
+   "x": 84,
+   "y": 0,
+   "dir": "up",
+   "label": "S39",
+   "labelPos": "tl"
+  },
+  {
+   "id": "7",
+   "x": 12,
+   "y": 44,
+   "dir": "down",
+   "label": "A2",
+   "labelPos": "bl"
+  },
+  {
+   "id": "8",
+   "x": 32,
+   "y": 44,
+   "dir": "down",
+   "label": "S12",
+   "labelPos": "bl"
+  },
+  {
+   "id": "9",
+   "x": 52,
+   "y": 44,
+   "dir": "down",
+   "label": "S22",
+   "labelPos": "bl"
+  },
+  {
+   "id": "10",
+   "x": 100,
+   "y": 0,
+   "dir": "up",
+   "label": "13",
+   "labelPos": "tl"
+  },
+  {
+   "id": "11",
+   "x": 100,
+   "y": 44,
+   "dir": "down",
+   "label": "14",
+   "labelPos": "bl"
+  },
+  {
+   "id": "12",
+   "x": 112,
+   "y": 0,
+   "dir": "up",
+   "label": "23",
+   "labelPos": "tl"
+  },
+  {
+   "id": "13",
+   "x": 112,
+   "y": 44,
+   "dir": "down",
+   "label": "24",
+   "labelPos": "bl"
+  },
+  {
+   "id": "14",
+   "x": 124,
+   "y": 0,
+   "dir": "up",
+   "label": "33",
+   "labelPos": "tl"
+  },
+  {
+   "id": "15",
+   "x": 124,
+   "y": 44,
+   "dir": "down",
+   "label": "34",
+   "labelPos": "bl"
+  }
+ ],
+ "func": "rele-sicurezza",
+ "source": "Schneider XPS-AF instruction sheet (terminal marking); nota di sostituzione XPSAF → XPSUAF",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:2dd82146556a3f02"
+}

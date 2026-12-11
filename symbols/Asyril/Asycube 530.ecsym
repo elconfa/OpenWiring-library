@@ -1,0 +1,1104 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "Asycube 530",
+ "letter": "A",
+ "role": "single",
+ "description": "Asyril Asycube 530 con backlight rossa (cod. 077962). Alimentazione 24 V DC ±5% PELV su connettore Harting 09 12 005 3004 (cavo 077979 HAN 3A 5P): Power 6 A (pin 3/4), S-power 14 A (pin 1/2) per backlight e attuatori, picco 20 A (30 A per 3 s); alimentatore approvato PULS QS20.241 o Siemens 6EP1336-3BA10. Togliendo la S-power si spengono backlight, uscite digitali hopper e uscita purge (comando dal relè di sicurezza). 0V GND, GND-S ed Earth sono uniti all'interno. Fusibile interno ritardato 16 A. SYNC: M8 3P maschio, sincronismo backlight con la camera (pin 4 impulso +24 V = tempo di illuminazione). DIG IN 1/2: M8 3P femmina, avvio sequenze di vibrazione. HOPPER 1/2: M8 4P femmina, uscita analogica 0-10 V e digitale 24 V 500 mA. PURGE (punti PG.1…PG.4): M8 4P femmina, 1 = 24 V, 2 = ingresso digitale 24 V, 3 = GND, 4 = uscita 24 V 500 mA. ETH: RJ45, IP di fabbrica 192.168.127.254, porta TCP 4001. PROG: RJ12 di programmazione. (Operating Manual 000.101.151 rev. B1, pag. 14-20/50)",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 264,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 40,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 21.4,
+   "s": "POWER Harting HAN 3A",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 4.2,
+   "s": "24V S-power",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 4.2,
+   "s": "0V GND-S",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 4.2,
+   "s": "24V Power",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 0,
+   "x2": 32,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 4.2,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 0,
+   "x2": 40,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 4.2,
+   "s": "PE",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 37,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 16,
+   "y": 40.2,
+   "s": "SYNC M8-3 M",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 60,
+   "x2": 8,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 55.8,
+   "s": "n.c.",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 60,
+   "x2": 16,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 60,
+   "x2": 24,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 55.8,
+   "s": "+24V impulso",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 36,
+   "y": 37,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 48,
+   "y": 40.2,
+   "s": "DIG IN 1 M8-3",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 60,
+   "x2": 40,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 55.8,
+   "s": "+24V out",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 48,
+   "y1": 60,
+   "x2": 48,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 48,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 48.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 56,
+   "y1": 60,
+   "x2": 56,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 56,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 56.63,
+   "y": 55.8,
+   "s": "ingresso",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 68,
+   "y": 37,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 80,
+   "y": 40.2,
+   "s": "DIG IN 2 M8-3",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 72,
+   "y1": 60,
+   "x2": 72,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 72,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 72.63,
+   "y": 55.8,
+   "s": "+24V out",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 80,
+   "y1": 60,
+   "x2": 80,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 80,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 80.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 88,
+   "y1": 60,
+   "x2": 88,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 88,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 88.63,
+   "y": 55.8,
+   "s": "ingresso",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 100,
+   "y": 37,
+   "w": 32,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 116,
+   "y": 40.2,
+   "s": "HOPPER 1 M8-4",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 104,
+   "y1": 60,
+   "x2": 104,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 104,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 104.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 60,
+   "x2": 112,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 112,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 112.63,
+   "y": 55.8,
+   "s": "AO 0-10V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 120,
+   "y1": 60,
+   "x2": 120,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 120,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 120.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 128,
+   "y1": 60,
+   "x2": 128,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 128,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 128.63,
+   "y": 55.8,
+   "s": "DO 24V 0,5A",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 140,
+   "y": 37,
+   "w": 32,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 156,
+   "y": 40.2,
+   "s": "HOPPER 2 M8-4",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 144,
+   "y1": 60,
+   "x2": 144,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 144,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 144.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 152,
+   "y1": 60,
+   "x2": 152,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 152,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 152.63,
+   "y": 55.8,
+   "s": "AO 0-10V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 160,
+   "y1": 60,
+   "x2": 160,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 160,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 160.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 168,
+   "y1": 60,
+   "x2": 168,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 168,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 168.63,
+   "y": 55.8,
+   "s": "DO 24V 0,5A",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 180,
+   "y": 37,
+   "w": 32,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 196,
+   "y": 40.2,
+   "s": "PURGE M8-4",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 184,
+   "y1": 60,
+   "x2": 184,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 184,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 184.63,
+   "y": 55.8,
+   "s": "24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 192,
+   "y1": 60,
+   "x2": 192,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 192,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 192.63,
+   "y": 55.8,
+   "s": "DI 24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 60,
+   "x2": 200,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 200,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 200.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 208,
+   "y1": 60,
+   "x2": 208,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 208,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 208.63,
+   "y": 55.8,
+   "s": "DO 24V 0,5A",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 220,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 228,
+   "y": 40.2,
+   "s": "ETH",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 228,
+   "y1": 60,
+   "x2": 228,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 228,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 228.63,
+   "y": 55.8,
+   "s": "RJ45",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 244,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 252,
+   "y": 40.2,
+   "s": "PROG",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 252,
+   "y1": 60,
+   "x2": 252,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 252,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 252.63,
+   "y": 55.8,
+   "s": "RJ12",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "text",
+   "x": 132,
+   "y": 28.5,
+   "s": "ASYCUBE 530",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 132,
+   "y": 32.5,
+   "s": "Asyril - backlight rossa - fusibile interno 16 A T",
+   "size": 2.5,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.1",
+   "labelPos": "tl"
+  },
+  {
+   "id": "2",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.2",
+   "labelPos": "tl"
+  },
+  {
+   "id": "3",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.3",
+   "labelPos": "tl"
+  },
+  {
+   "id": "4",
+   "x": 32,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.4",
+   "labelPos": "tl"
+  },
+  {
+   "id": "5",
+   "x": 40,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.5",
+   "labelPos": "tl"
+  },
+  {
+   "id": "6",
+   "x": 8,
+   "y": 60,
+   "dir": "down",
+   "label": "SYNC.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "7",
+   "x": 16,
+   "y": 60,
+   "dir": "down",
+   "label": "SYNC.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "8",
+   "x": 24,
+   "y": 60,
+   "dir": "down",
+   "label": "SYNC.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "9",
+   "x": 40,
+   "y": 60,
+   "dir": "down",
+   "label": "DI1.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "10",
+   "x": 48,
+   "y": 60,
+   "dir": "down",
+   "label": "DI1.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "11",
+   "x": 56,
+   "y": 60,
+   "dir": "down",
+   "label": "DI1.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "12",
+   "x": 72,
+   "y": 60,
+   "dir": "down",
+   "label": "DI2.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "13",
+   "x": 80,
+   "y": 60,
+   "dir": "down",
+   "label": "DI2.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "14",
+   "x": 88,
+   "y": 60,
+   "dir": "down",
+   "label": "DI2.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "15",
+   "x": 104,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP1.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "16",
+   "x": 112,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP1.2",
+   "labelPos": "bl"
+  },
+  {
+   "id": "17",
+   "x": 120,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP1.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "18",
+   "x": 128,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP1.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "19",
+   "x": 144,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP2.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "20",
+   "x": 152,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP2.2",
+   "labelPos": "bl"
+  },
+  {
+   "id": "21",
+   "x": 160,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP2.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "22",
+   "x": 168,
+   "y": 60,
+   "dir": "down",
+   "label": "HOP2.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "23",
+   "x": 184,
+   "y": 60,
+   "dir": "down",
+   "label": "PG.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "24",
+   "x": 192,
+   "y": 60,
+   "dir": "down",
+   "label": "PG.2",
+   "labelPos": "bl"
+  },
+  {
+   "id": "25",
+   "x": 200,
+   "y": 60,
+   "dir": "down",
+   "label": "PG.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "26",
+   "x": 208,
+   "y": 60,
+   "dir": "down",
+   "label": "PG.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "27",
+   "x": 228,
+   "y": 60,
+   "dir": "down",
+   "label": "ETH",
+   "labelPos": "bl"
+  },
+  {
+   "id": "28",
+   "x": 252,
+   "y": 60,
+   "dir": "down",
+   "label": "PROG",
+   "labelPos": "bl"
+  }
+ ],
+ "func": "robot",
+ "maker": "ASYRIL",
+ "series": "ASYCUBE",
+ "source": "Asyril ASYCUBE 380 & 530 Operating Manual rev. B1",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:7249b8033f7bd3bb"
+}

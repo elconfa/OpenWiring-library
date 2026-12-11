@@ -1,0 +1,1434 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "YHX-HCU Host Controller Unit",
+ "letter": "U",
+ "role": "single",
+ "description": "Yamaha YHX-HCU (KEK-M4200), unità controllore. Alimentata dalla DPU attraverso il connettore di unità (nessun filo). SAFETY 12 poli Phoenix FMC0,5/12-ST-2,54 (U/M p.2-20), MODE 6 poli FMC0,5/6-ST-2,54 (p.2-22, morsetti M1…M6 = pin 1…6). IN/OUT = PROFINET con licenza YHX-NWS-PFNET; HMI = cavo del Programming Pad (senza PP: connettore di cortocircuito HMI YHX-CN-HMIS).",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 88,
+   "y": 0,
+   "w": 164,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "line",
+   "x1": 96,
+   "y1": 0,
+   "x2": 96,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 96,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 96.63,
+   "y": 4.2,
+   "s": "E-STOP11",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 104,
+   "y1": 0,
+   "x2": 104,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 104,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 104.63,
+   "y": 4.2,
+   "s": "E-STOP12",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 0,
+   "x2": 112,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 112,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 112.63,
+   "y": 4.2,
+   "s": "E-STOP21",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 120,
+   "y1": 0,
+   "x2": 120,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 120,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 120.63,
+   "y": 4.2,
+   "s": "E-STOP22",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 128,
+   "y1": 0,
+   "x2": 128,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 128,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 128.63,
+   "y": 4.2,
+   "s": "ENABLE11",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 136,
+   "y1": 0,
+   "x2": 136,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 136,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 136.63,
+   "y": 4.2,
+   "s": "ENABLE12",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 144,
+   "y1": 0,
+   "x2": 144,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 144,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 144.63,
+   "y": 4.2,
+   "s": "ENABLE21",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 152,
+   "y1": 0,
+   "x2": 152,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 152,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 152.63,
+   "y": 4.2,
+   "s": "ENABLE22",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 160,
+   "y1": 0,
+   "x2": 160,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 160,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 160.63,
+   "y": 4.2,
+   "s": "E-STOP 24V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 168,
+   "y1": 0,
+   "x2": 168,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 168,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 168.63,
+   "y": 4.2,
+   "s": "E-STOP RDY",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 0,
+   "x2": 176,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 176,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 176.63,
+   "y": 4.2,
+   "s": "n.c.",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 184,
+   "y1": 0,
+   "x2": 184,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 184,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 184.63,
+   "y": 4.2,
+   "s": "n.c.",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 92,
+   "y": 0,
+   "w": 96,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 140,
+   "y": 19.9,
+   "s": "SAFETY (12 poli)",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 0,
+   "x2": 200,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 200,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 200.63,
+   "y": 4.2,
+   "s": "CPU OK+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 208,
+   "y1": 0,
+   "x2": 208,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 208,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 208.63,
+   "y": 4.2,
+   "s": "CPU OK-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 216,
+   "y1": 0,
+   "x2": 216,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 216,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 216.63,
+   "y": 4.2,
+   "s": "MODE1+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 224,
+   "y1": 0,
+   "x2": 224,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 224,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 224.63,
+   "y": 4.2,
+   "s": "MODE1-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 232,
+   "y1": 0,
+   "x2": 232,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 232,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 232.63,
+   "y": 4.2,
+   "s": "MODE2+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 240,
+   "y1": 0,
+   "x2": 240,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 240,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 240.63,
+   "y": 4.2,
+   "s": "MODE2-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 196,
+   "y": 0,
+   "w": 48,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 220,
+   "y": 19.9,
+   "s": "MODE (6 poli)",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 60,
+   "x2": 100,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 100,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 100.63,
+   "y": 55.8,
+   "s": "GbE PoE",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 116,
+   "y1": 60,
+   "x2": 116,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 116,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 116.63,
+   "y": 55.8,
+   "s": "GbE/Master",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 132,
+   "y1": 60,
+   "x2": 132,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 132,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 132.63,
+   "y": 55.8,
+   "s": "PROFINET IN",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 148,
+   "y1": 60,
+   "x2": 148,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 148,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 148.63,
+   "y": 55.8,
+   "s": "PROFINET OUT",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 164,
+   "y1": 60,
+   "x2": 164,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 164,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 164.63,
+   "y": 55.8,
+   "s": "CC-Link",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 94,
+   "y": 37,
+   "w": 76,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 132,
+   "y": 41.7,
+   "s": "ETHERNET / RETE DI CAMPO (RJ45)",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 196,
+   "y1": 60,
+   "x2": 196,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 196,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 196.63,
+   "y": 55.8,
+   "s": "USB 2.0",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 212,
+   "y1": 60,
+   "x2": 212,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 212,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 212.63,
+   "y": 55.8,
+   "s": "USB 3.0",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 228,
+   "y1": 60,
+   "x2": 228,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 228,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 228.63,
+   "y": 55.8,
+   "s": "PROG. PAD",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 190,
+   "y": 37,
+   "w": 44,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 212,
+   "y": 41.7,
+   "s": "USB / HMI",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 170,
+   "y": 29.5,
+   "s": "YHX-HCU",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 170,
+   "y": 33.1,
+   "s": "HOST CONTROLLER UNIT",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 88,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 4.2,
+   "s": "+24V DC",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 4.2,
+   "s": "0V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 4.2,
+   "s": "non usare",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 16,
+   "y": 19.9,
+   "s": "DC INPUT",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 0,
+   "x2": 40,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 4.2,
+   "s": "L1 / L",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 48,
+   "y1": 0,
+   "x2": 48,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 48,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 48.63,
+   "y": 4.2,
+   "s": "L2 / N",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 56,
+   "y1": 0,
+   "x2": 56,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 56,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 56.63,
+   "y": 4.2,
+   "s": "L3 (no 1F)",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 36,
+   "y": 0,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 48,
+   "y": 19.9,
+   "s": "AC INPUT",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 80.63,
+   "y": 2.2,
+   "s": "PE",
+   "size": 1.8,
+   "anchor": "end"
+  },
+  {
+   "t": "rect",
+   "x": 67,
+   "y": 0,
+   "w": 18,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 76,
+   "y": 19.9,
+   "s": "TERRA",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 20,
+   "y1": 60,
+   "x2": 20,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 20,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 20.63,
+   "y": 55.8,
+   "s": "BATT. ABS",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 44,
+   "y1": 60,
+   "x2": 44,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 44,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 44.63,
+   "y": 55.8,
+   "s": "R.UNIT",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 60,
+   "x2": 68,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 68,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 68.63,
+   "y": 55.8,
+   "s": "YQ-LINK",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 14,
+   "y": 40,
+   "w": 60,
+   "h": 20,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 44,
+   "y": 45.7,
+   "s": "CONNETTORI A CAVO",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 44,
+   "y": 31,
+   "s": "YHX-DPU",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 44,
+   "y": 34.6,
+   "s": "DRIVER POWER UNIT",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 77.27,
+   "y1": 4.47,
+   "x2": 74.73,
+   "y2": 4.47,
+   "lw": 0.25
+  },
+  {
+   "t": "line",
+   "x1": 76.84,
+   "y1": 5.31,
+   "x2": 75.16,
+   "y2": 5.31,
+   "lw": 0.25
+  },
+  {
+   "t": "line",
+   "x1": 77.69,
+   "y1": 3.63,
+   "x2": 74.31,
+   "y2": 3.63,
+   "lw": 0.25
+  },
+  {
+   "t": "circle",
+   "cx": 76,
+   "cy": 4.26,
+   "r": 2.74,
+   "lw": 0.25
+  },
+  {
+   "t": "line",
+   "x1": 76,
+   "y1": 0.5,
+   "x2": 76,
+   "y2": 3.63,
+   "lw": 0.25
+  },
+  {
+   "t": "line",
+   "x1": 76,
+   "y1": 3.63,
+   "x2": 76,
+   "y2": 0,
+   "lw": 0.25
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 96,
+   "y": 0,
+   "dir": "up",
+   "label": "1",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "2",
+   "x": 104,
+   "y": 0,
+   "dir": "up",
+   "label": "2",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "3",
+   "x": 112,
+   "y": 0,
+   "dir": "up",
+   "label": "3",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "4",
+   "x": 120,
+   "y": 0,
+   "dir": "up",
+   "label": "4",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "5",
+   "x": 128,
+   "y": 0,
+   "dir": "up",
+   "label": "5",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "6",
+   "x": 136,
+   "y": 0,
+   "dir": "up",
+   "label": "6",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "7",
+   "x": 144,
+   "y": 0,
+   "dir": "up",
+   "label": "7",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "8",
+   "x": 152,
+   "y": 0,
+   "dir": "up",
+   "label": "8",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "9",
+   "x": 160,
+   "y": 0,
+   "dir": "up",
+   "label": "9",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "10",
+   "x": 168,
+   "y": 0,
+   "dir": "up",
+   "label": "10",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "11",
+   "x": 176,
+   "y": 0,
+   "dir": "up",
+   "label": "11",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "12",
+   "x": 184,
+   "y": 0,
+   "dir": "up",
+   "label": "12",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "13",
+   "x": 200,
+   "y": 0,
+   "dir": "up",
+   "label": "M1",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "14",
+   "x": 208,
+   "y": 0,
+   "dir": "up",
+   "label": "M2",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "15",
+   "x": 216,
+   "y": 0,
+   "dir": "up",
+   "label": "M3",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "16",
+   "x": 224,
+   "y": 0,
+   "dir": "up",
+   "label": "M4",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "17",
+   "x": 232,
+   "y": 0,
+   "dir": "up",
+   "label": "M5",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "18",
+   "x": 240,
+   "y": 0,
+   "dir": "up",
+   "label": "M6",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "19",
+   "x": 100,
+   "y": 60,
+   "dir": "down",
+   "label": "PoE",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "20",
+   "x": 116,
+   "y": 60,
+   "dir": "down",
+   "label": "GbE",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "21",
+   "x": 132,
+   "y": 60,
+   "dir": "down",
+   "label": "IN",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "22",
+   "x": 148,
+   "y": 60,
+   "dir": "down",
+   "label": "OUT",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "23",
+   "x": 164,
+   "y": 60,
+   "dir": "down",
+   "label": "OP",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "24",
+   "x": 196,
+   "y": 60,
+   "dir": "down",
+   "label": "USB2",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "25",
+   "x": 212,
+   "y": 60,
+   "dir": "down",
+   "label": "USB3",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "26",
+   "x": 228,
+   "y": 60,
+   "dir": "down",
+   "label": "HMI",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "27",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "24V",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "28",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "0V",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "29",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "NC",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "30",
+   "x": 40,
+   "y": 0,
+   "dir": "up",
+   "label": "L1",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "31",
+   "x": 48,
+   "y": 0,
+   "dir": "up",
+   "label": "L2",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "32",
+   "x": 56,
+   "y": 0,
+   "dir": "up",
+   "label": "L3",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "33",
+   "x": 76,
+   "y": 0,
+   "dir": "up",
+   "label": "PE",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "34",
+   "x": 20,
+   "y": 60,
+   "dir": "down",
+   "label": "BATT",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "35",
+   "x": 44,
+   "y": 60,
+   "dir": "down",
+   "label": "R.UNIT",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "36",
+   "x": 68,
+   "y": 60,
+   "dir": "down",
+   "label": "YQ-LINK",
+   "labelPos": "br",
+   "medium": "bus"
+  }
+ ],
+ "func": "plc-cpu",
+ "maker": "YAMAHA",
+ "series": "YHX",
+ "source": "Yamaha YHX U/M E V1.28",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:7ac0918728c4c77c"
+}

@@ -1,0 +1,1113 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "YK500TW Robot SCARA",
+ "letter": "M",
+ "role": "single",
+ "description": "Yamaha YK500TW (YK500TW-130-F-S-3L-RCX340-4-E-PS-EP-4), robot SCARA a 4 assi. Cavo robot 3,5 m già collegato al robot: connettori motore XM, YM, ZM, RM alle prese M1-M4 del RCX340 e connettori PI XY, ZR alle prese ROB I/O 1-2 e 3-4 (XM/YM/ZM/RM e XY/ZR hanno la stessa forma: non scambiarli). Terra: vite M4 sulla base. Cablaggio utente: 8 fili schermati 0,15 mm², 30 V, 1 A, da D-sub lato base (USR) a D-sub lato braccio (TOOL), pin 1-8 utilizzabili, pin 9 = schermo. Tubi utente 2 × ø4 (base → braccio Y).",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 224,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 146.5,
+   "y": 0,
+   "w": 73.5,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 184,
+   "y": 21.4,
+   "s": "D-SUB UTENTE lato braccio",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 152,
+   "y1": 0,
+   "x2": 152,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 152,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 152.63,
+   "y": 4.2,
+   "s": "utente 1",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 160,
+   "y1": 0,
+   "x2": 160,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 160,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 160.63,
+   "y": 4.2,
+   "s": "utente 2",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 168,
+   "y1": 0,
+   "x2": 168,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 168,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 168.63,
+   "y": 4.2,
+   "s": "utente 3",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 0,
+   "x2": 176,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 176,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 176.63,
+   "y": 4.2,
+   "s": "utente 4",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 184,
+   "y1": 0,
+   "x2": 184,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 184,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 184.63,
+   "y": 4.2,
+   "s": "utente 5",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 192,
+   "y1": 0,
+   "x2": 192,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 192,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 192.63,
+   "y": 4.2,
+   "s": "utente 6",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 0,
+   "x2": 200,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 200,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 200.63,
+   "y": 4.2,
+   "s": "utente 7",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 208,
+   "y1": 0,
+   "x2": 208,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 208,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 208.63,
+   "y": 4.2,
+   "s": "utente 8",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 216,
+   "y1": 0,
+   "x2": 216,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 216,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 216.63,
+   "y": 4.2,
+   "s": "schermo",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 2,
+   "y": 37,
+   "w": 34,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 20,
+   "y": 40.2,
+   "s": "CAVO ROBOT - MOTORI",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 60,
+   "x2": 8,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 55.8,
+   "s": "a M1",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 60,
+   "x2": 16,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 55.8,
+   "s": "a M2",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 60,
+   "x2": 24,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 55.8,
+   "s": "a M3",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 60,
+   "x2": 32,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 55.8,
+   "s": "a M4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 42,
+   "y": 37,
+   "w": 18,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 52,
+   "y": 40.2,
+   "s": "CAVO PI",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 48,
+   "y1": 60,
+   "x2": 48,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 48,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 48.63,
+   "y": 55.8,
+   "s": "a ROB I/O 12",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 56,
+   "y1": 60,
+   "x2": 56,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 56,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 56.63,
+   "y": 55.8,
+   "s": "a ROB I/O 34",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 68,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 76,
+   "y": 40.2,
+   "s": "TERRA",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 76,
+   "y1": 60,
+   "x2": 76,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 76,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 76.63,
+   "y": 55.8,
+   "s": "vite M4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 90,
+   "y": 37,
+   "w": 74,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 128,
+   "y": 40.2,
+   "s": "D-SUB UTENTE lato base",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 96,
+   "y1": 60,
+   "x2": 96,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 96,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 96.63,
+   "y": 55.8,
+   "s": "utente 1",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 104,
+   "y1": 60,
+   "x2": 104,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 104,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 104.63,
+   "y": 55.8,
+   "s": "utente 2",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 60,
+   "x2": 112,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 112,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 112.63,
+   "y": 55.8,
+   "s": "utente 3",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 120,
+   "y1": 60,
+   "x2": 120,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 120,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 120.63,
+   "y": 55.8,
+   "s": "utente 4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 128,
+   "y1": 60,
+   "x2": 128,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 128,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 128.63,
+   "y": 55.8,
+   "s": "utente 5",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 136,
+   "y1": 60,
+   "x2": 136,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 136,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 136.63,
+   "y": 55.8,
+   "s": "utente 6",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 144,
+   "y1": 60,
+   "x2": 144,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 144,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 144.63,
+   "y": 55.8,
+   "s": "utente 7",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 152,
+   "y1": 60,
+   "x2": 152,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 152,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 152.63,
+   "y": 55.8,
+   "s": "utente 8",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 160,
+   "y1": 60,
+   "x2": 160,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 160,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 160.63,
+   "y": 55.8,
+   "s": "schermo",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "text",
+   "x": 70,
+   "y": 18,
+   "s": "YK500TW",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 70,
+   "y": 22.5,
+   "s": "ROBOT SCARA YAMAHA - 4 assi",
+   "size": 3,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 152,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.1",
+   "labelPos": "tl"
+  },
+  {
+   "id": "2",
+   "x": 160,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.2",
+   "labelPos": "tl"
+  },
+  {
+   "id": "3",
+   "x": 168,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.3",
+   "labelPos": "tl"
+  },
+  {
+   "id": "4",
+   "x": 176,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.4",
+   "labelPos": "tl"
+  },
+  {
+   "id": "5",
+   "x": 184,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.5",
+   "labelPos": "tl"
+  },
+  {
+   "id": "6",
+   "x": 192,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.6",
+   "labelPos": "tl"
+  },
+  {
+   "id": "7",
+   "x": 200,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.7",
+   "labelPos": "tl"
+  },
+  {
+   "id": "8",
+   "x": 208,
+   "y": 0,
+   "dir": "up",
+   "label": "TOOL.8",
+   "labelPos": "tl"
+  },
+  {
+   "id": "9",
+   "x": 216,
+   "y": 0,
+   "dir": "up",
+   "label": "PE",
+   "labelPos": "tl"
+  },
+  {
+   "id": "10",
+   "x": 8,
+   "y": 60,
+   "dir": "down",
+   "label": "XM",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "in"
+  },
+  {
+   "id": "11",
+   "x": 16,
+   "y": 60,
+   "dir": "down",
+   "label": "YM",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "in"
+  },
+  {
+   "id": "12",
+   "x": 24,
+   "y": 60,
+   "dir": "down",
+   "label": "ZM",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "in"
+  },
+  {
+   "id": "13",
+   "x": 32,
+   "y": 60,
+   "dir": "down",
+   "label": "RM",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "in"
+  },
+  {
+   "id": "14",
+   "x": 48,
+   "y": 60,
+   "dir": "down",
+   "label": "XY",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "in"
+  },
+  {
+   "id": "15",
+   "x": 56,
+   "y": 60,
+   "dir": "down",
+   "label": "ZR",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "in"
+  },
+  {
+   "id": "16",
+   "x": 76,
+   "y": 60,
+   "dir": "down",
+   "label": "PE",
+   "labelPos": "bl",
+   "medium": "wire",
+   "kind": "in"
+  },
+  {
+   "id": "17",
+   "x": 96,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.1",
+   "labelPos": "bl"
+  },
+  {
+   "id": "18",
+   "x": 104,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.2",
+   "labelPos": "bl"
+  },
+  {
+   "id": "19",
+   "x": 112,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.3",
+   "labelPos": "bl"
+  },
+  {
+   "id": "20",
+   "x": 120,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "21",
+   "x": 128,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.5",
+   "labelPos": "bl"
+  },
+  {
+   "id": "22",
+   "x": 136,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.6",
+   "labelPos": "bl"
+  },
+  {
+   "id": "23",
+   "x": 144,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.7",
+   "labelPos": "bl"
+  },
+  {
+   "id": "24",
+   "x": 152,
+   "y": 60,
+   "dir": "down",
+   "label": "USR.8",
+   "labelPos": "bl"
+  },
+  {
+   "id": "25",
+   "x": 160,
+   "y": 60,
+   "dir": "down",
+   "label": "PE",
+   "labelPos": "bl"
+  }
+ ],
+ "orientTexts": {
+  "0": {
+   "pin:10": {
+    "x": 6,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:11": {
+    "x": 14,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:12": {
+    "x": 22,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:13": {
+    "x": 30,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:14": {
+    "x": 46,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:15": {
+    "x": 54,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:17": {
+    "x": 94,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:18": {
+    "x": 102,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:19": {
+    "x": 110,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:20": {
+    "x": 118,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:21": {
+    "x": 126,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:22": {
+    "x": 134,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:23": {
+    "x": 142,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:24": {
+    "x": 150,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:25": {
+    "x": 158,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   },
+   "pin:2": {
+    "x": 158,
+    "y": 1.5,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:3": {
+    "x": 166,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:4": {
+    "x": 174,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:5": {
+    "x": 182,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:6": {
+    "x": 190,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:7": {
+    "x": 198,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:8": {
+    "x": 206,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:9": {
+    "x": 214,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "tag": {
+    "x": -2,
+    "y": 5.5,
+    "anchor": "end"
+   },
+   "pin:1": {
+    "x": 150,
+    "y": 1,
+    "anchor": "end",
+    "rot": -90
+   },
+   "pin:16": {
+    "x": 74,
+    "y": 59,
+    "anchor": "start",
+    "rot": -90
+   }
+  }
+ },
+ "func": "robot",
+ "maker": "YAMAHA",
+ "series": "ROBOT",
+ "source": "Yamaha YK500TW installation manual E V1.01, cap. 2.4-2.5",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:f339f6a10719b640"
+}

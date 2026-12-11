@@ -1,0 +1,188 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "YHX-RU Regenerative Unit",
+ "letter": "R",
+ "role": "single",
+ "description": "Yamaha YHX-RU (KEK-M5850-0A, nel kit YHX-RU1 con il cavo KEK-M5363 da 0,5 m), unità rigenerativa. Si alimenta dal bus DC del controller (254-357 V DC) attraverso il cavo alla presa R.UNIT della DPU (U/M p.2-17, 4-8). Connettore esterno sotto: collegamento alla DPU ed espansione verso una seconda RU (cavo KEK-M5364, p.2-18). PE = vite di terra.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 0,
+   "x2": 32,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 4.2,
+   "s": "PE",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 22,
+   "y": 0,
+   "w": 20,
+   "h": 18,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 32,
+   "y": 15.9,
+   "s": "TERRA",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 20,
+   "y1": 60,
+   "x2": 20,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 20,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 20.63,
+   "y": 55.8,
+   "s": "ALLA DPU",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 44,
+   "y1": 60,
+   "x2": 44,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 44,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 44.63,
+   "y": 55.8,
+   "s": "ESPANSIONE",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 10,
+   "y": 37,
+   "w": 44,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 32,
+   "y": 42.2,
+   "s": "CONNETTORE ESTERNO",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 32,
+   "y": 28,
+   "s": "YHX-RU",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 32,
+   "y": 31.6,
+   "s": "REGENERATIVE UNIT",
+   "size": 3,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 32,
+   "y": 0,
+   "dir": "up",
+   "label": "PE",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "2",
+   "x": 20,
+   "y": 60,
+   "dir": "down",
+   "label": "R.UNIT",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "3",
+   "x": 44,
+   "y": 60,
+   "dir": "down",
+   "label": "EXP",
+   "labelPos": "br",
+   "medium": "bus"
+  }
+ ],
+ "func": "altro",
+ "maker": "YAMAHA",
+ "series": "YHX",
+ "source": "Yamaha YHX U/M E V1.28",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:6b6969cc17b9a0dd"
+}

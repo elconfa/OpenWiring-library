@@ -1,0 +1,1036 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "CS MP201M0 Modulo di sicurezza",
+ "letter": "K",
+ "role": "single",
+ "description": "Pizzato CS MP201M0, modulo di sicurezza programmabile multifunzione Gemnis (SIL CL 3, PL e, cat. 4), 24 V DC ±15%, larghezza 45 mm, connettori estraibili a vite (versione M). Alimentazione modulo A1-A2; 24V-0V alimentazione delle uscite. 8 ingressi di sicurezza I11…I24 (24 V, 5 mA; Off 0-8 V, On 12-24 V); 8 uscite di test T11…T24 (impulsi 100 Hz, da abbinare agli ingressi per i contatti a 2 canali); 4 uscite di segnalazione a semiconduttore O01…O04 (0,5 A ciascuna, 2 A in totale); 3 circuiti di sicurezza a relè NA 13-14, 23-24, 33-34 (contatti a guida forzata, 6 A max, fusibile 4 A gG, DC13 24 V 4 A). Porta USB per la programmazione con Gemnis Studio. Disposizione fisica dei morsetti (fronte): in alto 13 23 33 · T11 I11 T12 I12 / A1 A2 24V 0V · T13 I13 T14 I14; in basso O01 O02 O03 O04 · T21 I21 T22 I22 / 14 24 34 · T23 I23 T24 I24. Il simbolo segue lo schema a blocchi del costruttore.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 212,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 12,
+   "y": 21.4,
+   "s": "ALIM.",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 0,
+   "x2": 12,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 12,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 12.63,
+   "y": 4.2,
+   "s": "+24V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 24,
+   "y": 0,
+   "w": 64,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 56,
+   "y": 21.4,
+   "s": "USCITE DI TEST (Tx)",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 0,
+   "x2": 28,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 28,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 36,
+   "y1": 0,
+   "x2": 36,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 36,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 44,
+   "y1": 0,
+   "x2": 44,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 44,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 0,
+   "x2": 52,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 52,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 60,
+   "y1": 0,
+   "x2": 60,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 60,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 0,
+   "x2": 68,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 68,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 76,
+   "y1": 0,
+   "x2": 76,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 76,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 84,
+   "y1": 0,
+   "x2": 84,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 84,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "rect",
+   "x": 92,
+   "y": 0,
+   "w": 64,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 124,
+   "y": 21.4,
+   "s": "INGRESSI DI SICUREZZA (Ix)",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 96,
+   "y1": 0,
+   "x2": 96,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 96,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 104,
+   "y1": 0,
+   "x2": 104,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 104,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 112,
+   "y1": 0,
+   "x2": 112,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 112,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 120,
+   "y1": 0,
+   "x2": 120,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 120,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 128,
+   "y1": 0,
+   "x2": 128,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 128,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 136,
+   "y1": 0,
+   "x2": 136,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 136,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 144,
+   "y1": 0,
+   "x2": 144,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 144,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 152,
+   "y1": 0,
+   "x2": 152,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 152,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "rect",
+   "x": 160,
+   "y": 0,
+   "w": 8,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 164,
+   "y": 21.4,
+   "s": "",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 164,
+   "y1": 0,
+   "x2": 164,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 164,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 164.63,
+   "y": 4.2,
+   "s": "alim. uscite",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 172,
+   "y": 0,
+   "w": 36,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 188,
+   "y": 21.4,
+   "s": "",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 0,
+   "x2": 176,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 176,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 0,
+   "x2": 188,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 188,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 0,
+   "x2": 200,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 200,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 48,
+   "w": 16,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 12,
+   "y": 51.2,
+   "s": "",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 60,
+   "x2": 12,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 12,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 12.63,
+   "y": 55.8,
+   "s": "0V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 24,
+   "y": 48,
+   "w": 44,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 46.5,
+   "y": 51.2,
+   "s": "SEGNALAZIONE (Ox)",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 60,
+   "x2": 28,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 28,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 60,
+   "x2": 40,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 64,
+   "y1": 60,
+   "x2": 64,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 64,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 60,
+   "x2": 52,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 52,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "rect",
+   "x": 160,
+   "y": 44,
+   "w": 8,
+   "h": 16,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 164,
+   "y": 51.2,
+   "s": "",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 164,
+   "y1": 60,
+   "x2": 164,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 164,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 164.63,
+   "y": 55.8,
+   "s": "alim. uscite",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 60,
+   "x2": 176,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 176,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 3.5,
+   "x2": 176,
+   "y2": 27,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 33,
+   "x2": 176,
+   "y2": 56.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 176,
+   "y1": 33,
+   "x2": 173,
+   "y2": 26.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 60,
+   "x2": 188,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 188,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 3.5,
+   "x2": 188,
+   "y2": 27,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 33,
+   "x2": 188,
+   "y2": 56.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 33,
+   "x2": 185,
+   "y2": 26.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 60,
+   "x2": 200,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 200,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 3.5,
+   "x2": 200,
+   "y2": 27,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 33,
+   "x2": 200,
+   "y2": 56.5,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 200,
+   "y1": 33,
+   "x2": 197,
+   "y2": 26.5,
+   "lw": 0.18
+  },
+  {
+   "t": "rect",
+   "x": 172,
+   "y": 48,
+   "w": 36,
+   "h": 12,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 188,
+   "y": 51.2,
+   "s": "",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 124,
+   "y": 32,
+   "s": "CS MP201M0",
+   "size": 4.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 124,
+   "y": 36.5,
+   "s": "Pizzato - modulo di sicurezza programmabile - USB",
+   "size": 2.5,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 12,
+   "y": 0,
+   "dir": "up",
+   "label": "A1",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "2",
+   "x": 28,
+   "y": 0,
+   "dir": "up",
+   "label": "T11",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "3",
+   "x": 36,
+   "y": 0,
+   "dir": "up",
+   "label": "T12",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "4",
+   "x": 44,
+   "y": 0,
+   "dir": "up",
+   "label": "T13",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "5",
+   "x": 52,
+   "y": 0,
+   "dir": "up",
+   "label": "T14",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "6",
+   "x": 60,
+   "y": 0,
+   "dir": "up",
+   "label": "T21",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "7",
+   "x": 68,
+   "y": 0,
+   "dir": "up",
+   "label": "T22",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "8",
+   "x": 76,
+   "y": 0,
+   "dir": "up",
+   "label": "T23",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "9",
+   "x": 84,
+   "y": 0,
+   "dir": "up",
+   "label": "T24",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "10",
+   "x": 96,
+   "y": 0,
+   "dir": "up",
+   "label": "I11",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "11",
+   "x": 104,
+   "y": 0,
+   "dir": "up",
+   "label": "I12",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "12",
+   "x": 112,
+   "y": 0,
+   "dir": "up",
+   "label": "I13",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "13",
+   "x": 120,
+   "y": 0,
+   "dir": "up",
+   "label": "I14",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "14",
+   "x": 128,
+   "y": 0,
+   "dir": "up",
+   "label": "I21",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "15",
+   "x": 136,
+   "y": 0,
+   "dir": "up",
+   "label": "I22",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "16",
+   "x": 144,
+   "y": 0,
+   "dir": "up",
+   "label": "I23",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "17",
+   "x": 152,
+   "y": 0,
+   "dir": "up",
+   "label": "I24",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "18",
+   "x": 164,
+   "y": 0,
+   "dir": "up",
+   "label": "24V",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "19",
+   "x": 176,
+   "y": 0,
+   "dir": "up",
+   "label": "13",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "20",
+   "x": 188,
+   "y": 0,
+   "dir": "up",
+   "label": "23",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "21",
+   "x": 200,
+   "y": 0,
+   "dir": "up",
+   "label": "33",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "22",
+   "x": 12,
+   "y": 60,
+   "dir": "down",
+   "label": "A2",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "23",
+   "x": 28,
+   "y": 60,
+   "dir": "down",
+   "label": "O01",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "24",
+   "x": 40,
+   "y": 60,
+   "dir": "down",
+   "label": "O02",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "25",
+   "x": 52,
+   "y": 60,
+   "dir": "down",
+   "label": "O03",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "26",
+   "x": 64,
+   "y": 60,
+   "dir": "down",
+   "label": "O04",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "27",
+   "x": 164,
+   "y": 60,
+   "dir": "down",
+   "label": "0V",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "28",
+   "x": 176,
+   "y": 60,
+   "dir": "down",
+   "label": "14",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "29",
+   "x": 188,
+   "y": 60,
+   "dir": "down",
+   "label": "24",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "30",
+   "x": 200,
+   "y": 60,
+   "dir": "down",
+   "label": "34",
+   "labelPos": "br",
+   "medium": "wire"
+  }
+ ],
+ "func": "rele-sicurezza",
+ "maker": "PIZZATO",
+ "series": "CS",
+ "source": "Pizzato General Catalogue Safety 2021-2022, pag. 315 e 339",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:95b323a76bbdd7d9"
+}

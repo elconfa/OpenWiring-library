@@ -1,0 +1,337 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "Interruttore di manovra-sezionatore 4P",
+ "letter": "Q",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 0,
+   "x2": 0,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 16,
+   "x2": 0,
+   "y2": 11,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 11,
+   "x2": -4.5,
+   "y2": 4.5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 16,
+   "x2": 8,
+   "y2": 11,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 11,
+   "x2": 3.5,
+   "y2": 4.5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 16,
+   "x2": 16,
+   "y2": 11,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 11,
+   "x2": 11.5,
+   "y2": 4.5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": -1.2,
+   "y1": 5,
+   "x2": 1.2,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 6.8,
+   "y1": 5,
+   "x2": 9.2,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 14.8,
+   "y1": 5,
+   "x2": 17.2,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 6.4,
+   "r": 0.9
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 6.4,
+   "r": 0.9
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 6.4,
+   "r": 0.9
+  },
+  {
+   "t": "line",
+   "x1": -8,
+   "y1": 7.75,
+   "x2": 22.5,
+   "y2": 7.75,
+   "dash": true
+  },
+  {
+   "t": "line",
+   "x1": -8,
+   "y1": 5.5,
+   "x2": -8,
+   "y2": 10,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": -8,
+   "y1": 5.5,
+   "x2": -9.5,
+   "y2": 5.5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": -8,
+   "y1": 10,
+   "x2": -6.5,
+   "y2": 10,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 16,
+   "x2": 24,
+   "y2": 11,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 22.8,
+   "y1": 5,
+   "x2": 25.2,
+   "y2": 5,
+   "dash": false
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 6.4,
+   "r": 0.9
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 11,
+   "x2": 19.5,
+   "y2": 4.5,
+   "dash": false
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": 0,
+   "dir": "up",
+   "label": "1",
+   "labelPos": "tr"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 16,
+   "dir": "down",
+   "label": "2",
+   "labelPos": "br"
+  },
+  {
+   "id": "3",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "3",
+   "labelPos": "tr"
+  },
+  {
+   "id": "4",
+   "x": 8,
+   "y": 16,
+   "dir": "down",
+   "label": "4",
+   "labelPos": "br"
+  },
+  {
+   "id": "5",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "5",
+   "labelPos": "tr"
+  },
+  {
+   "id": "6",
+   "x": 16,
+   "y": 16,
+   "dir": "down",
+   "label": "6",
+   "labelPos": "br"
+  },
+  {
+   "id": "7",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "7",
+   "labelPos": "tr"
+  },
+  {
+   "id": "8",
+   "x": 24,
+   "y": 16,
+   "dir": "down",
+   "label": "8",
+   "labelPos": "br"
+  }
+ ],
+ "tagPos": {
+  "x": -11,
+  "y": 13
+ },
+ "rotations": [
+  0,
+  270
+ ],
+ "noMirror": true,
+ "orientTexts": {
+  "0": {
+   "tag": {
+    "x": -10,
+    "y": 9.5,
+    "anchor": "end"
+   }
+  },
+  "270": {
+   "pin:2": {
+    "x": 17,
+    "y": -1,
+    "anchor": "start"
+   },
+   "pin:4": {
+    "x": 17,
+    "y": -9,
+    "anchor": "start"
+   },
+   "pin:6": {
+    "x": 17,
+    "y": -17,
+    "anchor": "start"
+   },
+   "pin:8": {
+    "x": 17,
+    "y": -25,
+    "anchor": "start"
+   },
+   "pin:7": {
+    "x": 0,
+    "y": -25,
+    "anchor": "end"
+   },
+   "pin:5": {
+    "x": -0.5,
+    "y": -17,
+    "anchor": "end"
+   },
+   "pin:3": {
+    "x": -0.5,
+    "y": -9,
+    "anchor": "end"
+   },
+   "pin:1": {
+    "x": -0.5,
+    "y": -1,
+    "anchor": "end"
+   },
+   "tag": {
+    "x": 7,
+    "y": 12.5,
+    "anchor": "middle"
+   },
+   "lines": {
+    "x": 8,
+    "y": 12.5,
+    "anchor": "middle"
+   }
+  }
+ },
+ "func": "sezionatore",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:2ff4cc996dff44d7"
+}

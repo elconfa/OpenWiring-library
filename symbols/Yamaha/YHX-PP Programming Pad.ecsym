@@ -1,0 +1,445 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "YHX-PP Programming Pad",
+ "letter": "A",
+ "role": "single",
+ "description": "Yamaha YHX-PP (KEK-M5110), programming pad con fungo di emergenza a 2 contatti, pulsante di abilitazione a 3 posizioni e selettore a chiave AUTO/MANUAL. Un solo collegamento: cavo PP 6 m (KEK-M5362-60) al connettore HMI della HCU. I contatti disegnati sono interni: arrivano sui morsetti SAFETY 1…8 e MODE 3…6 della HCU (U/M p.1-9, 2-15, 2-20, 2-22).",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 120,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 6,
+   "x2": 12,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 16,
+   "x2": 12,
+   "y2": 20,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 10,
+   "x2": 15,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 16,
+   "x2": 15.6,
+   "y2": 9.4,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 13.4,
+   "y": 7.6,
+   "s": "ES11",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 13.4,
+   "y": 20,
+   "s": "ES12",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 6,
+   "x2": 28,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 16,
+   "x2": 28,
+   "y2": 20,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 10,
+   "x2": 31,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 16,
+   "x2": 31.6,
+   "y2": 9.4,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 29.4,
+   "y": 7.6,
+   "s": "ES21",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 29.4,
+   "y": 20,
+   "s": "ES22",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 6,
+   "x2": 52,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 16,
+   "x2": 52,
+   "y2": 20,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 52,
+   "y1": 16,
+   "x2": 49,
+   "y2": 10.6,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 53.4,
+   "y": 7.6,
+   "s": "EN11",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 53.4,
+   "y": 20,
+   "s": "EN12",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 6,
+   "x2": 68,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 16,
+   "x2": 68,
+   "y2": 20,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 16,
+   "x2": 65,
+   "y2": 10.6,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 69.4,
+   "y": 7.6,
+   "s": "EN21",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 69.4,
+   "y": 20,
+   "s": "EN22",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "line",
+   "x1": 92,
+   "y1": 6,
+   "x2": 92,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 92,
+   "y1": 16,
+   "x2": 92,
+   "y2": 20,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 92,
+   "y1": 16,
+   "x2": 89,
+   "y2": 10.6,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 93.4,
+   "y": 7.6,
+   "s": "MD1+",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 93.4,
+   "y": 20,
+   "s": "MD1-",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "line",
+   "x1": 108,
+   "y1": 6,
+   "x2": 108,
+   "y2": 10,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 108,
+   "y1": 16,
+   "x2": 108,
+   "y2": 20,
+   "lw": 0.18
+  },
+  {
+   "t": "line",
+   "x1": 108,
+   "y1": 16,
+   "x2": 105,
+   "y2": 10.6,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 109.4,
+   "y": 7.6,
+   "s": "MD2+",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 109.4,
+   "y": 20,
+   "s": "MD2-",
+   "size": 1.6,
+   "anchor": "start"
+  },
+  {
+   "t": "line",
+   "x1": 13.8,
+   "y1": 13,
+   "x2": 29.8,
+   "y2": 13,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "line",
+   "x1": 53.8,
+   "y1": 13,
+   "x2": 69.8,
+   "y2": 13,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "line",
+   "x1": 93.8,
+   "y1": 13,
+   "x2": 109.8,
+   "y2": 13,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 20,
+   "y": 27,
+   "s": "EMERGENZA",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 20,
+   "y": 29.6,
+   "s": "SAFETY 1-2 / 3-4",
+   "size": 2,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 60,
+   "y": 27,
+   "s": "ABILITAZIONE 3 POS.",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 60,
+   "y": 29.6,
+   "s": "SAFETY 5-6 / 7-8",
+   "size": 2,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 100,
+   "y": 27,
+   "s": "CHIAVE AUTO/MAN",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 100,
+   "y": 29.6,
+   "s": "MODE M3-M4 / M5-M6",
+   "size": 2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": 34,
+   "x2": 116,
+   "y2": 34,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "line",
+   "x1": 60,
+   "y1": 60,
+   "x2": 60,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 60,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 60.63,
+   "y": 55.8,
+   "s": "CAVO PP",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 46,
+   "y": 38.5,
+   "w": 28,
+   "h": 21.5,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 60,
+   "y": 43.7,
+   "s": "ALLA HCU (HMI)",
+   "size": 3,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 6,
+   "y": 40.5,
+   "s": "YHX-PP",
+   "size": 5,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 6,
+   "y": 43.6,
+   "s": "PROGRAMMING PAD",
+   "size": 2.2,
+   "anchor": "start"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 60,
+   "y": 60,
+   "dir": "down",
+   "label": "HMI",
+   "labelPos": "br",
+   "medium": "bus"
+  }
+ ],
+ "func": "altro",
+ "maker": "YAMAHA",
+ "series": "YHX",
+ "source": "Yamaha YHX U/M E V1.28",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:d60eabb284285f0a"
+}

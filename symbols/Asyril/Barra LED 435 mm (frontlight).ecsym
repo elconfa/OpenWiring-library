@@ -1,0 +1,232 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "Barra LED 435 mm (frontlight)",
+ "letter": "E",
+ "role": "single",
+ "description": "Asyril barra di illuminazione 435 mm rossa (cod. 077966), frontlight dell'EYE+. Si collega con il cavo M12 5 poli in dotazione alla presa FRONTLIGHT del controller EYE+, che la alimenta e la pilota: 1 = 24 V (3,5 A max), 2/3 = 0 V, 4 = impulso 24 V (1,25 A max), 5 = n.c. Il consumo è compreso nei 6,5 A dell'EYE+.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 40,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 40,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 21.4,
+   "s": "M12-5 M",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 4.2,
+   "s": "24V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 4.2,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 4.2,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 0,
+   "x2": 32,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 4.2,
+   "s": "impulso 24V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 0,
+   "x2": 40,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 4.2,
+   "s": "n.c.",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 30,
+   "s": "BARRA LED 435 mm",
+   "size": 3.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 34.5,
+   "s": "frontlight rossa",
+   "size": 2.5,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "1",
+   "labelPos": "tl"
+  },
+  {
+   "id": "2",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "2",
+   "labelPos": "tl"
+  },
+  {
+   "id": "3",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "3",
+   "labelPos": "tl"
+  },
+  {
+   "id": "4",
+   "x": 32,
+   "y": 0,
+   "dir": "up",
+   "label": "4",
+   "labelPos": "tl"
+  },
+  {
+   "id": "5",
+   "x": 40,
+   "y": 0,
+   "dir": "up",
+   "label": "5",
+   "labelPos": "tl"
+  }
+ ],
+ "func": "led",
+ "maker": "ASYRIL",
+ "series": "ASYCUBE",
+ "source": "doc.eyeplus.asyril.com 5.4 - Frontlight",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:459ad3a3d7814a25"
+}
