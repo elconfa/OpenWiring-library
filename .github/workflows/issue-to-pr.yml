@@ -4,7 +4,7 @@ name: Invio dal browser
 # controllare. Il testo dell'issue si legge solo come JSON dallo script, mai come comando.
 on:
   issues:
-    types: [opened, edited, labeled]
+    types: [opened, edited]
 
 permissions:
   contents: write
