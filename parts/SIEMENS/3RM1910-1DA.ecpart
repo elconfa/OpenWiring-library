@@ -1,0 +1,22 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "3RM1910-1DA",
+ "typeNr": "3RM1910-1DA",
+ "orderNr": "3RM1910-1DA",
+ "manufacturer": "SIEMENS",
+ "descr1": "Sbarra di collegamento SIRIUS",
+ "functionTemplates": [],
+ "kit": [
+  {
+   "partNr": "3RM1920-1AA"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:180ad382f09013d8"
+}
