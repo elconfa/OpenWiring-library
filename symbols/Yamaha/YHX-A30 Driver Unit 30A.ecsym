@@ -1,0 +1,783 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "YHX-A30 Driver Unit 30A",
+ "letter": "U",
+ "role": "single",
+ "description": "Yamaha YHX-A30 (KEK-M5800-1A), driver 30 A. Alimentazione (24 V e alta tensione) dalla DPU attraverso i connettori di unità (nessun filo). STOP 8 poli (U/M p.3-4; se non usato: connettore di cortocircuito YHX-CN-STOEN). MOTOR 6 poli del cavo robot (p.3-1). Ingresso freno 24 V 0,5 A, solo senza Brake Unit (p.3-14). ENC.A/ENC.B: cavi encoder Yamaha precablati. Funzione STOP/HWGOFF non di sicurezza (p.3-3).",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 108,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 4.2,
+   "s": "24V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 4.2,
+   "s": "GND",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 4.2,
+   "s": "HWGOFF1-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 0,
+   "x2": 32,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 4.2,
+   "s": "HWGOFF1+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 0,
+   "x2": 40,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 4.2,
+   "s": "HWGOFF2-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 48,
+   "y1": 0,
+   "x2": 48,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 48,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 48.63,
+   "y": 4.2,
+   "s": "HWGOFF2+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 56,
+   "y1": 0,
+   "x2": 56,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 56,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 56.63,
+   "y": 4.2,
+   "s": "EDM-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 64,
+   "y1": 0,
+   "x2": 64,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 64,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 64.63,
+   "y": 4.2,
+   "s": "EDM+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 64,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 36,
+   "y": 19.9,
+   "s": "STOP (8 poli)",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 80,
+   "y1": 0,
+   "x2": 80,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 80,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 80.63,
+   "y": 4.2,
+   "s": "BK+ 24V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 88,
+   "y1": 0,
+   "x2": 88,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 88,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 88.63,
+   "y": 4.2,
+   "s": "n.c.",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 96,
+   "y1": 0,
+   "x2": 96,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 96,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 96.63,
+   "y": 4.2,
+   "s": "BK- 0V",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 76,
+   "y": 0,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 88,
+   "y": 19.9,
+   "s": "FRENO IN",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 60,
+   "x2": 8,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 55.8,
+   "s": "U",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 60,
+   "x2": 16,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 55.8,
+   "s": "V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 60,
+   "x2": 24,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 55.8,
+   "s": "W",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 60,
+   "x2": 32,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 55.8,
+   "s": "BRK+",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 60,
+   "x2": 40,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 55.8,
+   "s": "BRK-",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 48,
+   "y1": 60,
+   "x2": 48,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 48,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 48.63,
+   "y": 55.8,
+   "s": "FG",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 37,
+   "w": 48,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 28,
+   "y": 43.7,
+   "s": "MOTOR (6 poli)",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 64,
+   "y1": 60,
+   "x2": 64,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 64,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 64.63,
+   "y": 55.8,
+   "s": "ENCODER",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 80,
+   "y1": 60,
+   "x2": 80,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 80,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 80.63,
+   "y": 55.8,
+   "s": "SCALA LIN.",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 96,
+   "y1": 60,
+   "x2": 96,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 96,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 96.63,
+   "y": 55.8,
+   "s": "BATT. ABS",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 58,
+   "y": 37,
+   "w": 44,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 80,
+   "y": 43.7,
+   "s": "ENCODER / BATT.",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 54,
+   "y": 29.5,
+   "s": "YHX-A30",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 54,
+   "y": 33.1,
+   "s": "DRIVER UNIT 30 A",
+   "size": 3,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "1",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "2",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "2",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "3",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "3",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "4",
+   "x": 32,
+   "y": 0,
+   "dir": "up",
+   "label": "4",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "5",
+   "x": 40,
+   "y": 0,
+   "dir": "up",
+   "label": "5",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "6",
+   "x": 48,
+   "y": 0,
+   "dir": "up",
+   "label": "6",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "7",
+   "x": 56,
+   "y": 0,
+   "dir": "up",
+   "label": "7",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "8",
+   "x": 64,
+   "y": 0,
+   "dir": "up",
+   "label": "8",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "9",
+   "x": 80,
+   "y": 0,
+   "dir": "up",
+   "label": "BK+",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "10",
+   "x": 88,
+   "y": 0,
+   "dir": "up",
+   "label": "NC",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "11",
+   "x": 96,
+   "y": 0,
+   "dir": "up",
+   "label": "BK-",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "12",
+   "x": 8,
+   "y": 60,
+   "dir": "down",
+   "label": "U",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "13",
+   "x": 16,
+   "y": 60,
+   "dir": "down",
+   "label": "V",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "14",
+   "x": 24,
+   "y": 60,
+   "dir": "down",
+   "label": "W",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "15",
+   "x": 32,
+   "y": 60,
+   "dir": "down",
+   "label": "+",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "16",
+   "x": 40,
+   "y": 60,
+   "dir": "down",
+   "label": "-",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "17",
+   "x": 48,
+   "y": 60,
+   "dir": "down",
+   "label": "FG",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "18",
+   "x": 64,
+   "y": 60,
+   "dir": "down",
+   "label": "ENC.A",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "19",
+   "x": 80,
+   "y": 60,
+   "dir": "down",
+   "label": "ENC.B",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "20",
+   "x": 96,
+   "y": 60,
+   "dir": "down",
+   "label": "BATT",
+   "labelPos": "br",
+   "medium": "wire"
+  }
+ ],
+ "func": "servoazionamento",
+ "maker": "YAMAHA",
+ "series": "YHX",
+ "source": "Yamaha YHX U/M E V1.28",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:773d43fbd8606f13"
+}
