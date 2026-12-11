@@ -1,0 +1,48 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "B08C24100",
+ "typeNr": "FR2OHH2R-450/750V 24X1 O.R. GRIGIO C BOB",
+ "orderNr": "B08C24100",
+ "manufacturer": "Berica Cavi",
+ "descr1": "FR2OHH2R 24x1 schermato",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "colors",
+  "conductors": [
+   "WH",
+   "BN",
+   "GN",
+   "YE",
+   "GY",
+   "PK",
+   "BU",
+   "RD",
+   "BK",
+   "VT",
+   "GY-PK",
+   "RD-BU",
+   "WH-GN",
+   "BN-GN",
+   "WH-YE",
+   "YE-BN",
+   "WH-GY",
+   "GY-BN",
+   "WH-PK",
+   "PK-BN",
+   "WH-BU",
+   "BN-BU",
+   "WH-RD",
+   "BN-RD"
+  ],
+  "cross": "1",
+  "shield": true
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:743911f865502eff"
+}
