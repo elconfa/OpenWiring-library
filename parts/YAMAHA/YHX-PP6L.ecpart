@@ -1,0 +1,16 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "YHX-PP6L",
+ "typeNr": "YHX-PP",
+ "orderNr": "YHX-PP6L",
+ "manufacturer": "YAMAHA",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:87074ebe26608e11"
+}
