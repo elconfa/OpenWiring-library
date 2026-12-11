@@ -1,0 +1,235 @@
+{
+ "format": "openwiring-cartiglio",
+ "version": 1,
+ "name": "Standard (copia)",
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 102.5,
+   "h": 35
+  },
+  {
+   "t": "text",
+   "x": 1.5,
+   "y": 3,
+   "s": "Ditta",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 1.5,
+   "y": 11,
+   "s": "{ditta|—}",
+   "size": 5,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 1.5,
+   "y": 15,
+   "s": "{indirizzo}",
+   "size": 1.8,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "rect",
+   "x": 1.5,
+   "y": 3,
+   "w": 99,
+   "h": 30,
+   "logo": true
+  },
+  {
+   "t": "rect",
+   "x": 102.5,
+   "y": 0,
+   "w": 57.5,
+   "h": 35
+  },
+  {
+   "t": "text",
+   "x": 104,
+   "y": 3,
+   "s": "Progetto",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 104,
+   "y": 11,
+   "s": "{progetto}",
+   "size": 5,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 104.5,
+   "y": 15.5,
+   "s": "Dis. {disegno}",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 137.5,
+   "y": 16,
+   "s": "Rev. {revisione}",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "rect",
+   "x": 160,
+   "y": 0,
+   "w": 110,
+   "h": 35
+  },
+  {
+   "t": "text",
+   "x": 161.5,
+   "y": 3,
+   "s": "Pagina",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 161.5,
+   "y": 11,
+   "s": "{titolo}",
+   "size": 6,
+   "anchor": "start"
+  },
+  {
+   "t": "rect",
+   "x": 270,
+   "y": 0,
+   "w": 50,
+   "h": 35
+  },
+  {
+   "t": "text",
+   "x": 271.5,
+   "y": 3,
+   "s": "Cliente",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 271.5,
+   "y": 11,
+   "s": "{cliente}",
+   "size": 5,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 271.5,
+   "y": 15,
+   "s": "{campo1}",
+   "size": 2.5,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 271.5,
+   "y": 18.4,
+   "s": "{campo2}",
+   "size": 3.5,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "rect",
+   "x": 320,
+   "y": 0,
+   "w": 40,
+   "h": 35
+  },
+  {
+   "t": "text",
+   "x": 321.5,
+   "y": 3,
+   "s": "Data / Autore",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 321.5,
+   "y": 11,
+   "s": "{data} {autore}",
+   "size": 3,
+   "anchor": "start"
+  },
+  {
+   "t": "rect",
+   "x": 360,
+   "y": 0,
+   "w": 30,
+   "h": 35
+  },
+  {
+   "t": "text",
+   "x": 375,
+   "y": 19.5,
+   "s": "{pagina}",
+   "size": 7,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 361,
+   "y": 12.5,
+   "s": "{pagina_prec} <<",
+   "size": 3.5,
+   "anchor": "start"
+  },
+  {
+   "t": "text",
+   "x": 389.5,
+   "y": 24.5,
+   "s": ">> {pagina_succ}",
+   "size": 3.5,
+   "anchor": "end"
+  },
+  {
+   "t": "text",
+   "x": 361.5,
+   "y": 3,
+   "s": "Foglio schema",
+   "size": 3,
+   "anchor": "start",
+   "muted": true
+  },
+  {
+   "t": "text",
+   "x": 267.5,
+   "y": 32.5,
+   "s": "{luogo_nome}",
+   "size": 4,
+   "anchor": "end"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:20b8c94e5922521b"
+}
