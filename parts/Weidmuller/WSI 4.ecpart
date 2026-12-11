@@ -1,0 +1,20 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "WSI 4",
+ "typeNr": "WSI 4",
+ "orderNr": "1886580000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto componibile portafusibile, 4 mm², 6.3 A",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:2cf87d46f0e1e544"
+}
