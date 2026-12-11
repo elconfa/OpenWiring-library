@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9F85416",
+ "typeNr": "A9F85416",
+ "orderNr": "A9F85416",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore magnetotermico iC60H 4P D 16A 10000A",
+ "descr2": "16A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:eeef72b355aba689"
+}
