@@ -1,0 +1,155 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "Camera EYE+ 6,3 MP",
+ "letter": "B",
+ "role": "single",
+ "description": "Camera Asyril EYE+ 6,3 MP, Gigabit Ethernet con alimentazione PoE dalla porta CAMERA del controller EYE+ (cavo Asyril 078108, 5 m, Cat.6 S/FTP). SYNC: ingresso di sincronismo con la backlight dell'Asycube (cavo M8 3 poli dal connettore SYNC dell'Asycube); pinout lato camera non documentato: un solo punto.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 40,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 24,
+   "w": 16,
+   "h": 16,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 17,
+   "y": 27.2,
+   "s": "ETH",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 40,
+   "x2": 12,
+   "y2": 38.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 12,
+   "cy": 37.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 12.63,
+   "y": 35.8,
+   "s": "Gigabit PoE",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 28,
+   "y": 24,
+   "w": 16,
+   "h": 16,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 40.5,
+   "y": 27.2,
+   "s": "SYNC",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 36,
+   "y1": 40,
+   "x2": 36,
+   "y2": 38.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 36,
+   "cy": 37.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 36.63,
+   "y": 35.8,
+   "s": "da Asycube",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 10,
+   "s": "CAMERA EYE+",
+   "size": 4,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 14.5,
+   "s": "6,3 MP",
+   "size": 2.5,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 12,
+   "y": 40,
+   "dir": "down",
+   "label": "ETH-PoE",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "2",
+   "x": 36,
+   "y": 40,
+   "dir": "down",
+   "label": "SYNC",
+   "labelPos": "br",
+   "medium": "bus"
+  }
+ ],
+ "func": "visione",
+ "maker": "ASYRIL",
+ "series": "ASYCUBE",
+ "source": "Asyril EYE+ Datasheet EN; dossier FN48 foglio 5",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:13eab96a48bb49a9"
+}
