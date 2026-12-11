@@ -1,0 +1,22 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "E3ZR86OMS-242471",
+ "typeNr": " E3ZR86OMS-242471",
+ "orderNr": " E3ZR86OMS-242471",
+ "manufacturer": "OMRON",
+ "descr1": "SENSORE E3Z, RETRORIF. POL.4M, PNP,",
+ "functionTemplates": [],
+ "kit": [
+  {
+   "partNr": "E39R1S-149695000"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:72c0f4693c2bb834"
+}
