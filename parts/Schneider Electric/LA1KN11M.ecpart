@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "LA1KN11M",
+ "typeNr": "LA1KN11M",
+ "orderNr": "LA1KN11M",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Contatto ausiliario - 1NO + 1NC per LP1K09004BD",
+ "productGroup": "TELERUTTORE",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:788a7e73f73aa56f"
+}
