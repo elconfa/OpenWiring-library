@@ -1,0 +1,1853 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "RCX340 Robot Controller",
+ "letter": "A",
+ "role": "single",
+ "description": "Yamaha RCX340, controller robot a 4 assi. AC IN: potenza L/N 200-230 V AC (2,0 mm²), controllo L1/N1 (1,25 mm²) (U/M p.3-4). PE M4, 2,0 mm², 1,4 N·m. BK24V: 24 V freno esterno, solo con 2 o più assi con freno (p.3-15, connettore KCX-M6500-10). SAFETY 24 poli KCX-M5370-00, linea A e B (p.5-1): E-STOP RDY 45 mA, ENABLE solo con PBX-E, AUTO solo versione CE, MP RDY MOSFET 30 V/300 mA. M1-M4 e ROB I/O: cavi del robot. PB: pulsantiera o terminatore KFR-M5163-00. OP.1-OP.4: schede opzionali (I/O, rete di campo). Il RCX340 attuale non ha il connettore R.UNIT.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 292,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 4.2,
+   "s": "L potenza",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 4.2,
+   "s": "N potenza",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 4.2,
+   "s": "L1 contr.",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 0,
+   "x2": 32,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 4.2,
+   "s": "N1 contr.",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 32,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 20,
+   "y": 21.4,
+   "s": "AC IN",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 44,
+   "y1": 0,
+   "x2": 44,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 44,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 44.63,
+   "y": 4.2,
+   "s": "PE",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 38,
+   "y": 0,
+   "w": 12,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 44,
+   "y": 21.4,
+   "s": "TERRA",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 60,
+   "y1": 0,
+   "x2": 60,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 60,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 60.63,
+   "y": 4.2,
+   "s": "24V freno",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 68,
+   "y1": 0,
+   "x2": 68,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 68,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 68.63,
+   "y": 4.2,
+   "s": "GND freno",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 56,
+   "y": 0,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 64,
+   "y": 21.4,
+   "s": "BK24V",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 84,
+   "y1": 0,
+   "x2": 84,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 84,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 84.63,
+   "y": 4.2,
+   "s": "E-STOP1+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 92,
+   "y1": 0,
+   "x2": 92,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 92,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 92.63,
+   "y": 4.2,
+   "s": "E-STOP11",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 0,
+   "x2": 100,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 100,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 100.63,
+   "y": 4.2,
+   "s": "E-STOP12",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 108,
+   "y1": 0,
+   "x2": 108,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 108,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 108.63,
+   "y": 4.2,
+   "s": "E-STOP RDY1",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 116,
+   "y1": 0,
+   "x2": 116,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 116,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 116.63,
+   "y": 4.2,
+   "s": "E-STOP COM1",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 0,
+   "x2": 124,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 124,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 124.63,
+   "y": 4.2,
+   "s": "E-STOP1-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 132,
+   "y1": 0,
+   "x2": 132,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 132,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 132.63,
+   "y": 4.2,
+   "s": "ENABLE1+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 140,
+   "y1": 0,
+   "x2": 140,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 140,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 140.63,
+   "y": 4.2,
+   "s": "ENABLE1-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 148,
+   "y1": 0,
+   "x2": 148,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 148,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 148.63,
+   "y": 4.2,
+   "s": "AUTO1+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 156,
+   "y1": 0,
+   "x2": 156,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 156,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 156.63,
+   "y": 4.2,
+   "s": "AUTO COM1",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 164,
+   "y1": 0,
+   "x2": 164,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 164,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 164.63,
+   "y": 4.2,
+   "s": "MP RDY1+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 172,
+   "y1": 0,
+   "x2": 172,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 172,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 172.63,
+   "y": 4.2,
+   "s": "MP RDY1-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 80,
+   "y": 0,
+   "w": 96,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 128,
+   "y": 21.4,
+   "s": "SAFETY linea A (A1-A12)",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 0,
+   "x2": 188,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 188,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 188.63,
+   "y": 4.2,
+   "s": "E-STOP2+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 196,
+   "y1": 0,
+   "x2": 196,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 196,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 196.63,
+   "y": 4.2,
+   "s": "E-STOP21",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 204,
+   "y1": 0,
+   "x2": 204,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 204,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 204.63,
+   "y": 4.2,
+   "s": "E-STOP22",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 212,
+   "y1": 0,
+   "x2": 212,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 212,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 212.63,
+   "y": 4.2,
+   "s": "E-STOP RDY2",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 220,
+   "y1": 0,
+   "x2": 220,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 220,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 220.63,
+   "y": 4.2,
+   "s": "E-STOP COM2",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 228,
+   "y1": 0,
+   "x2": 228,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 228,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 228.63,
+   "y": 4.2,
+   "s": "E-STOP2-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 236,
+   "y1": 0,
+   "x2": 236,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 236,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 236.63,
+   "y": 4.2,
+   "s": "ENABLE2+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 244,
+   "y1": 0,
+   "x2": 244,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 244,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 244.63,
+   "y": 4.2,
+   "s": "ENABLE2-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 252,
+   "y1": 0,
+   "x2": 252,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 252,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 252.63,
+   "y": 4.2,
+   "s": "AUTO2+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 260,
+   "y1": 0,
+   "x2": 260,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 260,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 260.63,
+   "y": 4.2,
+   "s": "AUTO COM2",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 268,
+   "y1": 0,
+   "x2": 268,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 268,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 268.63,
+   "y": 4.2,
+   "s": "MP RDY2+",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 276,
+   "y1": 0,
+   "x2": 276,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 276,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 276.63,
+   "y": 4.2,
+   "s": "MP RDY2-",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 184,
+   "y": 0,
+   "w": 96,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 232,
+   "y": 21.4,
+   "s": "SAFETY linea B (B1-B12)",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 12,
+   "y1": 60,
+   "x2": 12,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 12,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 12.63,
+   "y": 55.8,
+   "s": "MOTORE ASSE 1",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 28,
+   "y1": 60,
+   "x2": 28,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 28,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 28.63,
+   "y": 55.8,
+   "s": "MOTORE ASSE 2",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 44,
+   "y1": 60,
+   "x2": 44,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 44,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 44.63,
+   "y": 55.8,
+   "s": "MOTORE ASSE 3",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 60,
+   "y1": 60,
+   "x2": 60,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 60,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 60.63,
+   "y": 55.8,
+   "s": "MOTORE ASSE 4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 6,
+   "y": 37,
+   "w": 60,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 36,
+   "y": 40.2,
+   "s": "MOTORI",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 76,
+   "y1": 60,
+   "x2": 76,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 76,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 76.63,
+   "y": 55.8,
+   "s": "ROB I/O 1-2",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 92,
+   "y1": 60,
+   "x2": 92,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 92,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 92.63,
+   "y": 55.8,
+   "s": "ROB I/O 3-4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 70,
+   "y": 37,
+   "w": 28,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 84,
+   "y": 40.2,
+   "s": "ROB I/O",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 108,
+   "y1": 60,
+   "x2": 108,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 108,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 108.63,
+   "y": 55.8,
+   "s": "PULSANTIERA",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 60,
+   "x2": 124,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 124,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 124.63,
+   "y": 55.8,
+   "s": "RS-232C",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 140,
+   "y1": 60,
+   "x2": 140,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 140,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 140.63,
+   "y": 55.8,
+   "s": "ETHERNET",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 156,
+   "y1": 60,
+   "x2": 156,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 156,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 156.63,
+   "y": 55.8,
+   "s": "USB",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 102,
+   "y": 37,
+   "w": 60,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 132,
+   "y": 40.2,
+   "s": "PB / COM / RJ45 / USB",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 172,
+   "y1": 60,
+   "x2": 172,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 172,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 172.63,
+   "y": 55.8,
+   "s": "OPZIONE 1",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 188,
+   "y1": 60,
+   "x2": 188,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 188,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 188.63,
+   "y": 55.8,
+   "s": "OPZIONE 2",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 204,
+   "y1": 60,
+   "x2": 204,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 204,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 204.63,
+   "y": 55.8,
+   "s": "OPZIONE 3",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 220,
+   "y1": 60,
+   "x2": 220,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 220,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 220.63,
+   "y": 55.8,
+   "s": "OPZIONE 4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 166,
+   "y": 37,
+   "w": 60,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 196,
+   "y": 40.2,
+   "s": "SCHEDE OPZIONALI",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 236,
+   "y1": 60,
+   "x2": 236,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 236,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 236.63,
+   "y": 55.8,
+   "s": "BATT. ASSE 1",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 252,
+   "y1": 60,
+   "x2": 252,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 252,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 252.63,
+   "y": 55.8,
+   "s": "BATT. ASSE 2",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 268,
+   "y1": 60,
+   "x2": 268,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 268,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 268.63,
+   "y": 55.8,
+   "s": "BATT. ASSE 3",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 284,
+   "y1": 60,
+   "x2": 284,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 284,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 284.63,
+   "y": 55.8,
+   "s": "BATT. ASSE 4",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 230,
+   "y": 37,
+   "w": 60,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 260,
+   "y": 40.2,
+   "s": "BATTERIE ABS",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 146,
+   "y": 29.5,
+   "s": "RCX340",
+   "size": 5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 146,
+   "y": 33.1,
+   "s": "CONTROLLER ROBOT 4 ASSI",
+   "size": 3,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "L",
+   "labelPos": "tl",
+   "medium": "wire",
+   "kind": "in"
+  },
+  {
+   "id": "2",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "N",
+   "labelPos": "tl",
+   "medium": "wire",
+   "kind": "in"
+  },
+  {
+   "id": "3",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "L1",
+   "labelPos": "tl",
+   "medium": "wire",
+   "kind": "in"
+  },
+  {
+   "id": "4",
+   "x": 32,
+   "y": 0,
+   "dir": "up",
+   "label": "N1",
+   "labelPos": "tl",
+   "medium": "wire",
+   "kind": "in"
+  },
+  {
+   "id": "5",
+   "x": 44,
+   "y": 0,
+   "dir": "up",
+   "label": "PE",
+   "labelPos": "tl",
+   "medium": "wire",
+   "kind": "in"
+  },
+  {
+   "id": "6",
+   "x": 60,
+   "y": 0,
+   "dir": "up",
+   "label": "BK+",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "7",
+   "x": 68,
+   "y": 0,
+   "dir": "up",
+   "label": "BK-",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "8",
+   "x": 84,
+   "y": 0,
+   "dir": "up",
+   "label": "A1",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "9",
+   "x": 92,
+   "y": 0,
+   "dir": "up",
+   "label": "A2",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "10",
+   "x": 100,
+   "y": 0,
+   "dir": "up",
+   "label": "A3",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "11",
+   "x": 108,
+   "y": 0,
+   "dir": "up",
+   "label": "A4",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "12",
+   "x": 116,
+   "y": 0,
+   "dir": "up",
+   "label": "A5",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "13",
+   "x": 124,
+   "y": 0,
+   "dir": "up",
+   "label": "A6",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "14",
+   "x": 132,
+   "y": 0,
+   "dir": "up",
+   "label": "A7",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "15",
+   "x": 140,
+   "y": 0,
+   "dir": "up",
+   "label": "A8",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "16",
+   "x": 148,
+   "y": 0,
+   "dir": "up",
+   "label": "A9",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "17",
+   "x": 156,
+   "y": 0,
+   "dir": "up",
+   "label": "A10",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "18",
+   "x": 164,
+   "y": 0,
+   "dir": "up",
+   "label": "A11",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "19",
+   "x": 172,
+   "y": 0,
+   "dir": "up",
+   "label": "A12",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "20",
+   "x": 188,
+   "y": 0,
+   "dir": "up",
+   "label": "B1",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "21",
+   "x": 196,
+   "y": 0,
+   "dir": "up",
+   "label": "B2",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "22",
+   "x": 204,
+   "y": 0,
+   "dir": "up",
+   "label": "B3",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "23",
+   "x": 212,
+   "y": 0,
+   "dir": "up",
+   "label": "B4",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "24",
+   "x": 220,
+   "y": 0,
+   "dir": "up",
+   "label": "B5",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "25",
+   "x": 228,
+   "y": 0,
+   "dir": "up",
+   "label": "B6",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "26",
+   "x": 236,
+   "y": 0,
+   "dir": "up",
+   "label": "B7",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "27",
+   "x": 244,
+   "y": 0,
+   "dir": "up",
+   "label": "B8",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "28",
+   "x": 252,
+   "y": 0,
+   "dir": "up",
+   "label": "B9",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "29",
+   "x": 260,
+   "y": 0,
+   "dir": "up",
+   "label": "B10",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "30",
+   "x": 268,
+   "y": 0,
+   "dir": "up",
+   "label": "B11",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "31",
+   "x": 276,
+   "y": 0,
+   "dir": "up",
+   "label": "B12",
+   "labelPos": "tl",
+   "medium": "wire"
+  },
+  {
+   "id": "32",
+   "x": 12,
+   "y": 60,
+   "dir": "down",
+   "label": "M1",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "out"
+  },
+  {
+   "id": "33",
+   "x": 28,
+   "y": 60,
+   "dir": "down",
+   "label": "M2",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "out"
+  },
+  {
+   "id": "34",
+   "x": 44,
+   "y": 60,
+   "dir": "down",
+   "label": "M3",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "out"
+  },
+  {
+   "id": "35",
+   "x": 60,
+   "y": 60,
+   "dir": "down",
+   "label": "M4",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "out"
+  },
+  {
+   "id": "36",
+   "x": 76,
+   "y": 60,
+   "dir": "down",
+   "label": "RIO12",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "out"
+  },
+  {
+   "id": "37",
+   "x": 92,
+   "y": 60,
+   "dir": "down",
+   "label": "RIO34",
+   "labelPos": "bl",
+   "medium": "bus",
+   "kind": "out"
+  },
+  {
+   "id": "38",
+   "x": 108,
+   "y": 60,
+   "dir": "down",
+   "label": "PB",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "39",
+   "x": 124,
+   "y": 60,
+   "dir": "down",
+   "label": "COM",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "40",
+   "x": 140,
+   "y": 60,
+   "dir": "down",
+   "label": "EN",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "41",
+   "x": 156,
+   "y": 60,
+   "dir": "down",
+   "label": "USB",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "42",
+   "x": 172,
+   "y": 60,
+   "dir": "down",
+   "label": "OP1",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "43",
+   "x": 188,
+   "y": 60,
+   "dir": "down",
+   "label": "OP2",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "44",
+   "x": 204,
+   "y": 60,
+   "dir": "down",
+   "label": "OP3",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "45",
+   "x": 220,
+   "y": 60,
+   "dir": "down",
+   "label": "OP4",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "46",
+   "x": 236,
+   "y": 60,
+   "dir": "down",
+   "label": "BAT1",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "47",
+   "x": 252,
+   "y": 60,
+   "dir": "down",
+   "label": "BAT2",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "48",
+   "x": 268,
+   "y": 60,
+   "dir": "down",
+   "label": "BAT3",
+   "labelPos": "bl",
+   "medium": "bus"
+  },
+  {
+   "id": "49",
+   "x": 284,
+   "y": 60,
+   "dir": "down",
+   "label": "BAT4",
+   "labelPos": "bl",
+   "medium": "bus"
+  }
+ ],
+ "func": "robot",
+ "maker": "YAMAHA",
+ "series": "RCX",
+ "source": "Yamaha RCX3 U/M E V3.16",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:799d7feacd2b43fe"
+}
