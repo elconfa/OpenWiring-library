@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "NG 2D5D412V-F31 K603",
+ "typeNr": "NG 2D5D412V-F31 K603",
+ "orderNr": "NG 2D5D412V-F31 K603",
+ "manufacturer": "PIZZATO",
+ "descr1": "Interruttore di sicurezza con blocco serie NG con dispositivi di comando integrati",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:ba328ca986ba6df7"
+}
