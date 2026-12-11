@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7223-1BL32-0XB0",
+ "typeNr": " 6ES7223-1BL32-0XB0",
+ "orderNr": " 6ES7223-1BL32-0XB0",
+ "manufacturer": "SIEMENS",
+ "descr1": "SIMATIC S7-1200, Digital I/O SM 1223, 16 DI/16 DO",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:1239ab749eae14bd"
+}
