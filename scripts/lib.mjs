@@ -1,4 +1,5 @@
-// Regole comuni dei simboli della comunità OpenWiring (controllo, impronta, nomi dei file).
+// Regole comuni della libreria della comunità OpenWiring: simboli (symbols/), cartigli (titleblocks/) e
+// articoli (parts/): controllo, impronta, nomi dei file.
 // La funzione canonicalHash deve dare lo stesso risultato di quella dell'app (src/model/community.ts).
 import { createHash } from 'node:crypto';
 
@@ -7,7 +8,18 @@ export const MAX_BYTES = 200 * 1024;
 export const MAX_PRIMS = 3000;
 export const MAX_PINS = 400;
 /** Provenienze che si possono condividere (assente = disegnato dall'autore) */
-export const ALLOWED_SOURCES = ['Formato testo', 'OpenWiring-symbols', 'DXF (disegno proprio)'];
+export const ALLOWED_SOURCES = ['Formato testo', 'OpenWiring-symbols', 'OpenWiring-library', 'DXF (disegno proprio)'];
+/** Provenienze degli articoli che si possono condividere (assente = scritto dall'autore) */
+export const PART_SOURCES = ['inserimento manuale', 'OpenWiring', 'OpenWiring-library'];
+/** Le tre cartelle della libreria */
+export const KINDS = {
+  symbols: { dir: 'symbols', ext: '.ecsym', format: 'elettrocad-simbolo' },
+  titleblocks: { dir: 'titleblocks', ext: '.ectb', format: 'openwiring-cartiglio' },
+  parts: { dir: 'parts', ext: '.ecpart', format: 'openwiring-articolo' },
+};
+export const kindOfRel = rel => Object.keys(KINDS).find(k => rel.startsWith(`${KINDS[k].dir}/`));
+/** Campi di un articolo che si condividono (niente prezzi, fornitori, foto, documenti, attributi dei cataloghi) */
+export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'source', 'community'];
 const ROOT_CATEGORY = 'Simboli personali';
 
 /** Campi che non fanno parte del simbolo vero e proprio (non contano nell'impronta) */
@@ -84,6 +96,66 @@ export function symbolProblems(rel, text) {
   if (CTRL.test(text)) out.push('caratteri di controllo nel file');
   if (/<\s*script|javascript:|data:[a-z]+\/[a-z+.-]+;base64/i.test(text)) out.push('contenuto non ammesso (script o immagini incorporate)');
   return out;
+}
+
+function communityProblems(c) {
+  const out = [];
+  if (!c || typeof c !== 'object') return ['dati della comunità mancanti (community)'];
+  if (c.license !== LICENSE_ID) out.push(`licenza deve essere ${LICENSE_ID}`);
+  if (typeof c.author !== 'string' || !c.author.trim() || c.author.length > 80) out.push('autore mancante');
+  if (c.declaration !== true) out.push('manca la dichiarazione dell\'autore (community.declaration)');
+  return out;
+}
+const textChecks = text => [
+  ...(CTRL.test(text) ? ['caratteri di controllo nel file'] : []),
+  ...(/<\s*script|javascript:|data:[a-z]+\/[a-z+.-]+;base64/i.test(text) ? ['contenuto non ammesso (script o immagini incorporate)'] : []),
+];
+const safePath = rel => rel.split('/').every(p => p === safeName(p.replace(/\.[a-z]+$/, '')) + (p.match(/\.[a-z]+$/)?.[0] ?? ''));
+
+/** Problemi di un cartiglio (titleblocks/<nome>.ectb) */
+export function titleBlockProblems(rel, text) {
+  const out = [];
+  if (!/^titleblocks\/[^/]+\.ectb$/.test(rel) || !safePath(rel)) out.push('percorso non valido: titleblocks/<nome>.ectb');
+  if (Buffer.byteLength(text) > MAX_BYTES) out.push(`file troppo grande (massimo ${MAX_BYTES / 1024} KB)`);
+  let t;
+  try { t = JSON.parse(text); } catch (e) { return [...out, `JSON non valido: ${e.message}`]; }
+  if (!t || typeof t !== 'object' || Array.isArray(t)) return [...out, 'il file non contiene un cartiglio'];
+  if (t.format !== KINDS.titleblocks.format) out.push(`format deve essere "${KINDS.titleblocks.format}"`);
+  if (typeof t.id !== 'string' || !/^comm:[a-z0-9-]{6,64}$/.test(t.id)) out.push('id mancante o non valido (comm:…)');
+  if (typeof t.name !== 'string' || !t.name.trim() || t.name.length > 120) out.push('nome mancante o troppo lungo');
+  if (!Array.isArray(t.prims) || !t.prims.length || t.prims.length > MAX_PRIMS) out.push('grafica mancante o troppo grande (prims)');
+  else if (t.prims.some(p => !p || !['line', 'rect', 'circle', 'arc', 'text', 'ellipse', 'poly'].includes(p.t))) out.push('primitiva sconosciuta');
+  if (t.builtin) out.push('un cartiglio incluso nel programma non si invia');
+  return [...out, ...communityProblems(t.community), ...textChecks(text)];
+}
+
+/** Problemi di un articolo (parts/<produttore>/<codice>.ecpart) */
+export function partProblems(rel, text) {
+  const out = [];
+  if (!/^parts\/[^/]+\/[^/]+\.ecpart$/.test(rel) || !safePath(rel)) out.push('percorso non valido: parts/<produttore>/<codice>.ecpart');
+  if (Buffer.byteLength(text) > MAX_BYTES) out.push(`file troppo grande (massimo ${MAX_BYTES / 1024} KB)`);
+  let p;
+  try { p = JSON.parse(text); } catch (e) { return [...out, `JSON non valido: ${e.message}`]; }
+  if (!p || typeof p !== 'object' || Array.isArray(p)) return [...out, 'il file non contiene un articolo'];
+  if (p.format !== KINDS.parts.format) out.push(`format deve essere "${KINDS.parts.format}"`);
+  if (typeof p.id !== 'string' || !/^comm:[a-z0-9-]{6,64}$/.test(p.id)) out.push('id mancante o non valido (comm:…)');
+  if (typeof p.partNr !== 'string' || !p.partNr.trim() || p.partNr.length > 80) out.push('codice articolo mancante o troppo lungo');
+  const extra = Object.keys(p).filter(k => !PART_FIELDS.includes(k));
+  if (extra.length) out.push(`campi non ammessi: ${extra.join(', ')} (niente prezzi, fornitori, foto, documenti o attributi dei cataloghi)`);
+  if (p.functionTemplates !== undefined && !Array.isArray(p.functionTemplates)) out.push('functionTemplates deve essere un elenco');
+  if (p.symbolId !== undefined && (typeof p.symbolId !== 'string' || /^(user:|file:|bb:)/.test(p.symbolId))) out.push('simbolo collegato non condiviso: invialo insieme all\'articolo');
+  for (const k of ['width', 'height', 'depth', 'weight', 'powerLoss']) if (p[k] !== undefined && !num(p[k])) out.push(`${k} non valido`);
+  if (p.source !== undefined && !PART_SOURCES.includes(p.source)) out.push(`provenienza non condivisibile: «${p.source}» (articoli importati da EDZ, XML, listini o Excel non si accettano)`);
+  return [...out, ...communityProblems(p.community), ...textChecks(text)];
+}
+
+/** Problemi di un file della libreria, secondo la cartella */
+export function fileProblems(rel, text) {
+  const k = kindOfRel(rel);
+  if (k === 'symbols') return symbolProblems(rel, text);
+  if (k === 'titleblocks') return titleBlockProblems(rel, text);
+  if (k === 'parts') return partProblems(rel, text);
+  return ['file fuori dalle cartelle symbols/, titleblocks/ e parts/'];
 }
 
 /** Testo del file come lo scrive il repository */

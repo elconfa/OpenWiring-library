@@ -1,7 +1,7 @@
 name: Controllo simboli
 
 # A ogni pull request: i simboli devono essere validi (formato, licenza, dichiarazione, provenienza, doppioni).
-# Chi non è il responsabile del progetto può cambiare solo i file in symbols/.
+# Chi non è il responsabile del progetto può cambiare solo i file in symbols/, titleblocks/ e parts/.
 on:
   pull_request:
   push:
@@ -20,13 +20,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Solo file in symbols/
+      - name: Solo file della libreria
         if: github.event_name == 'pull_request' && github.event.pull_request.user.login != github.repository_owner
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          other="$(git diff --name-only "$BASE"...HEAD | grep -v '^symbols/' || true)"
-          if [ -n "$other" ]; then echo "File fuori da symbols/ (non ammessi in un invio):"; echo "$other"; exit 1; fi
+          other="$(git diff --name-only "$BASE"...HEAD | grep -Ev '^(symbols|titleblocks|parts)/' || true)"
+          if [ -n "$other" ]; then echo "File fuori da symbols/, titleblocks/ e parts/ (non ammessi in un invio):"; echo "$other"; exit 1; fi
       - run: node scripts/validate.mjs --report report.md
       - if: always()
         run: cat report.md >> "$GITHUB_STEP_SUMMARY" || true

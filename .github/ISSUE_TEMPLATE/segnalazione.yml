@@ -1,5 +1,5 @@
-name: Segnalare un simbolo · Report a symbol
-description: Un simbolo viola i tuoi diritti o è sbagliato · A symbol infringes your rights or is wrong
+name: Segnalare un elemento · Report an item
+description: Un simbolo, cartiglio o articolo viola i tuoi diritti o è sbagliato · A symbol, title block or part infringes your rights or is wrong
 title: "Segnalazione: "
 labels: [segnalazione]
 body:
@@ -11,7 +11,7 @@ body:
   - type: input
     id: symbol
     attributes:
-      label: Simbolo (percorso o nome) · Symbol (path or name)
+      label: Elemento (percorso o nome) · Item (path or name)
     validations:
       required: true
   - type: dropdown
@@ -19,8 +19,8 @@ body:
     attributes:
       label: Motivo · Reason
       options:
-        - Diritto d'autore o marchio · Copyright or trademark
-        - Simbolo sbagliato o non conforme · Wrong or non-compliant symbol
+        - Diritto d'autore, marchio o banca dati · Copyright, trademark or database right
+        - Elemento sbagliato o non conforme · Wrong or non-compliant item
         - Altro · Other
     validations:
       required: true

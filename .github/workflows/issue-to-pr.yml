@@ -1,6 +1,6 @@
 name: Invio dal browser
 
-# L'issue «Nuovo simbolo» (inviata dall'app senza account collegato) diventa una pull request da
+# L'issue «Nuovo invio» con simboli, cartigli o articoli (inviata dall'app senza account collegato) diventa una pull request da
 # controllare. Il testo dell'issue si legge solo come JSON dallo script, mai come comando.
 on:
   issues:
@@ -45,15 +45,15 @@ jobs:
           git config user.email "${UID_}+${LOGIN}@users.noreply.github.com"
           git checkout -B "$branch"
           xargs -d '\n' git add -- < out/files.txt
-          git commit -m "Simboli dall'issue #$N" -m "Inviati da @$LOGIN con la dichiarazione dell'autore (licenza CC BY 4.0)."
+          git commit -m "Invio dall'issue #$N" -m "Inviato da @$LOGIN con la dichiarazione dell'autore (licenza CC BY 4.0)."
           git push -f origin "$branch"
-          body="$(printf 'Simboli inviati dal browser con l issue #%s da @%s.\n\n%s\n\nCloses #%s' "$N" "$LOGIN" "$(cat out/report.md)" "$N")"
+          body="$(printf 'Invio dal browser con l issue #%s da @%s.\n\n%s\n\nCloses #%s' "$N" "$LOGIN" "$(cat out/report.md)" "$N")"
           if gh pr view "$branch" >/dev/null 2>&1; then
             gh pr edit "$branch" --body "$body"
           else
-            gh pr create --head "$branch" --base main --title "Simboli dall'issue #$N" --body "$body"
+            gh pr create --head "$branch" --base main --title "Invio dall'issue #$N" --body "$body"
           fi
           url="$(gh pr view "$branch" --json url -q .url)"
-          thanks="Grazie! I simboli sono nella pull request $url: entrano nella libreria dopo il controllo del responsabile. · Thanks! The symbols are in the pull request above and join the library after review."
+          thanks="Grazie! L'invio è nella pull request $url: entra nella libreria dopo il controllo del responsabile. · Thanks! The submission is in the pull request above and joins the library after review."
           printf '%s\n\n%s\n' "$(cat out/report.md)" "$thanks" > out/comment.md
           gh issue comment "$N" --body-file out/comment.md

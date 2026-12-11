@@ -1,17 +1,17 @@
-name: Nuovo simbolo · New symbol
-description: Simboli inviati dall'app OpenWiring (Libreria ▸ Simboli della comunità ▸ Condividi) · Symbols sent from the OpenWiring app
-title: "Simboli: "
+name: Nuovo invio (simboli, cartigli, articoli) · New submission
+description: Simboli, cartigli e articoli inviati dall'app OpenWiring (Libreria della comunità ▸ Condividi) · Symbols, title blocks and parts sent from the OpenWiring app
+title: "Invio: "
 labels: [simbolo]
 body:
   - type: markdown
     attributes:
       value: |
-        **IT** — In OpenWiring scegli *Condividi ▸ Dal browser*: l'app copia i simboli negli appunti. Incollali qui sotto, spunta la dichiarazione e invia. Diventano una pull request che il responsabile controlla prima di aggiungerli.
-        **EN** — In OpenWiring choose *Share ▸ From the browser*: the app copies the symbols to the clipboard. Paste them below, tick the declaration and submit. They become a pull request that the maintainer reviews before adding them.
+        **IT** — In OpenWiring scegli *Condividi ▸ Dal browser*: l'app copia simboli, cartigli o articoli negli appunti. Incollali qui sotto, spunta la dichiarazione e invia. Diventano una pull request che il responsabile controlla prima di aggiungerli.
+        **EN** — In OpenWiring choose *Share ▸ From the browser*: the app copies the symbols, title blocks or parts to the clipboard. Paste them below, tick the declaration and submit. They become a pull request that the maintainer reviews before adding them.
   - type: textarea
     id: symbols
     attributes:
-      label: Simboli · Symbols
+      label: Testo copiato dall'app · Text copied from the app
       description: Testo copiato dall'app (non modificarlo) · Text copied from the app (do not edit it)
       render: json
     validations:
@@ -21,7 +21,7 @@ body:
     attributes:
       label: Dichiarazione dell'autore · Author declaration
       options:
-        - label: "Dichiaro di aver disegnato io questi simboli o di avere il diritto di condividerli; non li ho copiati da EPLAN, da cataloghi di produttori o da altre librerie protette. Li rilascio con licenza CC BY 4.0 e ne rispondo personalmente. · I declare that I drew these symbols or have the right to share them; I did not copy them from EPLAN, manufacturer catalogues or other protected libraries. I release them under CC BY 4.0 and I am personally responsible for them."
+        - label: "Dichiaro di aver disegnato io questi simboli, cartigli e articoli (o di averli scritti io) o di avere il diritto di condividerli; non li ho copiati da EPLAN, da cataloghi o listini di produttori o da altre librerie protette. Li rilascio con licenza CC BY 4.0 e ne rispondo personalmente. · I declare that I drew or wrote these symbols, title blocks and parts or have the right to share them; I did not copy them from EPLAN, manufacturer catalogues or price lists, or other protected libraries. I release them under CC BY 4.0 and I am personally responsible for them."
           required: true
   - type: textarea
     id: notes
