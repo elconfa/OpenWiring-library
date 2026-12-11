@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "3RM1920-1AA",
+ "typeNr": "3RM1920-1AA",
+ "orderNr": "3RM1920-1AA",
+ "manufacturer": "SIEMENS",
+ "descr1": "Terminali di alimentazione SIRIUS",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:8a31b251a277c653"
+}
