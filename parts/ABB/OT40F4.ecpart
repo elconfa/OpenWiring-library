@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "OT40F4",
+ "typeNr": "OT40F4",
+ "orderNr": "OT40F4",
+ "manufacturer": "ABB",
+ "descr1": "Sezionatore Generale 40A 4P",
+ "descr2": "40A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:c6c5192498e51ead"
+}
