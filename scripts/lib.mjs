@@ -4,11 +4,15 @@
 import { createHash } from 'node:crypto';
 
 export const LICENSE_ID = 'CC-BY-4.0';
-export const MAX_BYTES = 200 * 1024;
+export const MAX_BYTES = 1024 * 1024;
 export const MAX_PRIMS = 3000;
 export const MAX_PINS = 400;
 /** Provenienze che si possono condividere (assente = disegnato dall'autore) */
-export const ALLOWED_SOURCES = ['Formato testo', 'OpenWiring-symbols', 'OpenWiring-library', 'DXF (disegno proprio)'];
+/**
+ * Provenienze degli import che non si accettano (EPLAN, EDZ, Data Portal, QElectroTech, PDF, DXF di
+ * produttori); ogni altro testo è un riferimento dell'autore (es. il manuale usato). Uguale a IMPORTED_SOURCE dell'app.
+ */
+export const IMPORTED = /EPLAN|\bEDZ\b|Data Portal|QElectroTech|^Import PDF$|^DXF$/i;
 /** Provenienze degli articoli che si possono condividere (assente = scritto dall'autore) */
 export const PART_SOURCES = ['inserimento manuale', 'OpenWiring', 'OpenWiring-library'];
 /** Le tre cartelle della libreria */
@@ -92,7 +96,7 @@ export function symbolProblems(rel, text) {
     if (typeof c.author !== 'string' || !c.author.trim() || c.author.length > 80) out.push('autore mancante');
     if (c.declaration !== true) out.push('manca la dichiarazione dell\'autore (community.declaration)');
   }
-  if (s.source !== undefined && !ALLOWED_SOURCES.includes(s.source)) out.push(`provenienza non condivisibile: «${s.source}» (simboli importati da EPLAN, produttori, QElectroTech o PDF non si accettano)`);
+  if (s.source !== undefined && (typeof s.source !== 'string' || s.source.length > 300 || IMPORTED.test(s.source))) out.push(`provenienza non condivisibile: «${s.source}» (simboli importati da EPLAN, produttori, QElectroTech o PDF non si accettano)`);
   if (CTRL.test(text)) out.push('caratteri di controllo nel file');
   if (/<\s*script|javascript:|data:[a-z]+\/[a-z+.-]+;base64/i.test(text)) out.push('contenuto non ammesso (script o immagini incorporate)');
   return out;
