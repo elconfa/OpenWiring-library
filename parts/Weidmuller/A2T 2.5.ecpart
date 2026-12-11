@@ -1,0 +1,20 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A2T 2.5",
+ "typeNr": "A2T 2.5",
+ "orderNr": "1547610000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto passante a due piani, PUSH IN, 2.5 mm²",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 2
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:2c7864e0db5499e6"
+}
