@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9F75306",
+ "typeNr": "A9F75306",
+ "orderNr": "A9F75306",
+ "manufacturer": "Schneider Electric",
+ "descr2": "iC60N 3P D 6A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:f9bfbeca602a5c28"
+}
