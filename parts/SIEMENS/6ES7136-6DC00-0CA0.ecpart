@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7136-6DC00-0CA0",
+ "typeNr": "6ES7136-6DC00-0CA0",
+ "orderNr": "6ES7136-6DC00-0CA0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - F-DQ 8x24VDC/0.5A PP HF",
+ "descr2": "F-DQ 8x",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:9bb074fb4ae6a542"
+}
