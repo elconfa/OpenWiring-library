@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9F79325",
+ "typeNr": "A9F79325",
+ "orderNr": "A9F79325",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore magnetotermico iC60N 3P C 25A",
+ "descr2": "25A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:24fab729a2970313"
+}
