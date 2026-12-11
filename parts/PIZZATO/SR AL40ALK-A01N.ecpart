@@ -1,0 +1,22 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SR AL40ALK-A01N",
+ "typeNr": "SR AL40ALK-A01N",
+ "orderNr": "SR AL40ALK-A01N",
+ "manufacturer": "PIZZATO",
+ "descr1": "Sensore magnetico di sicurezza completo di azionatore",
+ "functionTemplates": [],
+ "kit": [
+  {
+   "partNr": "XZCP0941L10"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:a048571dd4a05f1e"
+}
