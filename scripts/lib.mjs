@@ -23,7 +23,7 @@ export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orde
 const ROOT_CATEGORY = 'Simboli personali';
 
 /** Campi che non fanno parte del simbolo vero e proprio (non contano nell'impronta) */
-const NOT_CONTENT = new Set(['id', 'category', 'community', 'aliases', 'textDef', 'format', 'version', 'replaces', 'source', 'modified']);
+const NOT_CONTENT = new Set(['id', 'category', 'community', 'aliases', 'textDef', 'format', 'version', 'replaces', 'source', 'modified', 'builtin']);
 
 function stable(v) {
   if (Array.isArray(v)) return `[${v.map(stable).join(',')}]`;
