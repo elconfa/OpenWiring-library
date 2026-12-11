@@ -1,0 +1,59 @@
+name: Invio dal browser
+
+# L'issue «Nuovo simbolo» (inviata dall'app senza account collegato) diventa una pull request da
+# controllare. Il testo dell'issue si legge solo come JSON dallo script, mai come comando.
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: issue-${{ github.event.issue.number }}
+
+jobs:
+  pr:
+    if: contains(github.event.issue.labels.*.name, 'simbolo') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: read
+        run: node scripts/issue-to-pr.mjs
+        continue-on-error: true
+      - name: Esito negativo
+        if: steps.read.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: gh issue comment "$N" --body-file out/report.md
+      - name: Pull request
+        if: steps.read.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+          LOGIN: ${{ github.event.issue.user.login }}
+          UID_: ${{ github.event.issue.user.id }}
+        run: |
+          branch="simbolo/issue-$N"
+          git config user.name "$LOGIN"
+          git config user.email "${UID_}+${LOGIN}@users.noreply.github.com"
+          git checkout -B "$branch"
+          xargs -d '\n' git add -- < out/files.txt
+          git commit -m "Simboli dall'issue #$N" -m "Inviati da @$LOGIN con la dichiarazione dell'autore (licenza CC BY 4.0)."
+          git push -f origin "$branch"
+          body="$(printf 'Simboli inviati dal browser con l issue #%s da @%s.\n\n%s\n\nCloses #%s' "$N" "$LOGIN" "$(cat out/report.md)" "$N")"
+          if gh pr view "$branch" >/dev/null 2>&1; then
+            gh pr edit "$branch" --body "$body"
+          else
+            gh pr create --head "$branch" --base main --title "Simboli dall'issue #$N" --body "$body"
+          fi
+          url="$(gh pr view "$branch" --json url -q .url)"
+          gh issue comment "$N" --body "$(cat out/report.md)
+
+Grazie! I simboli sono nella pull request $url: entrano nella libreria dopo il controllo del responsabile. · Thanks! The symbols are in the pull request above and join the library after review."
