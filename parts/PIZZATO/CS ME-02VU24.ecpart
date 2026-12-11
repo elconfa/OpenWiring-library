@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "CS ME-02VU24",
+ "typeNr": "CS ME-02VU24",
+ "orderNr": "CS ME-02VU24",
+ "manufacturer": "PIZZATO",
+ "descr1": "Modulo di espansione 4NO+2NC+(1NC Retroazione)",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:23fa2bf973a30008"
+}
