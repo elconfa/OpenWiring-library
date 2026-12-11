@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7193-6BP00-0BA0",
+ "typeNr": "6ES7193-6BP00-0BA0",
+ "orderNr": "6ES7193-6BP00-0BA0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - BASE DARK",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:f12df5c5e6e956c6"
+}
