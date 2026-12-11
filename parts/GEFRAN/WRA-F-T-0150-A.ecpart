@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "WRA-F-T-0150-A",
+ "typeNr": "WRA-F-T-0150-A",
+ "orderNr": "WRA-F-T-0150-A",
+ "manufacturer": "GEFRAN",
+ "descr1": "Magnetostrittivo avanzato senza contatto",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:903bc7194313ee02"
+}
