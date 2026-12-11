@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9A26904",
+ "typeNr": "A9A26904",
+ "orderNr": "A9A26904",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Contatto ausiliario Acti9 iOF per iC40/iC60/iID/iSW-NA/RCA/ARA",
+ "symbolId": "co",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:ddbc2e38c1747c6a"
+}

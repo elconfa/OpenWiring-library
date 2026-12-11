@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "PR2PE-LV-P-1",
+ "typeNr": "PR2PE-LV-P-1",
+ "orderNr": "PR2PE-LV-P-1",
+ "manufacturer": "ALFAMATIC",
+ "descr1": "Controllore presse",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:5b7089d2757e01ed"
+}

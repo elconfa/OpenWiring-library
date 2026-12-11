@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "FPF12KUD24B-110",
+ "typeNr": "F12KUD24B-110",
+ "orderNr": "F12KUD24B-110",
+ "manufacturer": "FANDIS",
+ "descr1": "Filtro con ventola 24 Vd.c.",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:5a6defaacc514899"
+}

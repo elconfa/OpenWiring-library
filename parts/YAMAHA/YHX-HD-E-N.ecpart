@@ -1,0 +1,16 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "YHX-HD-E-N",
+ "typeNr": "YHX-DPU",
+ "orderNr": "YHX-HD-E-N",
+ "manufacturer": "YAMAHA",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:ea8e87da97a27f50"
+}

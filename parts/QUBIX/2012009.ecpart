@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "2012009",
+ "typeNr": " 2012009",
+ "orderNr": " 2012009",
+ "manufacturer": "QUBIX",
+ "descr1": "Spina plug EASY CRIMP Cat. 6A schermata STP per cavi solidi e flessibili",
+ "descr2": "RJ45",
+ "functionTemplates": [],
+ "connectorType": "rj45-sh",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:a688d6e9db2c823c"
+}

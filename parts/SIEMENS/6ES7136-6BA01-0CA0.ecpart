@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7136-6BA01-0CA0",
+ "typeNr": "6ES7136-6BA01-0CA0",
+ "orderNr": "6ES7136-6BA01-0CA0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - F-DI 8x 24 V DC HF",
+ "descr2": "F-DI 8x",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:04f8ee54ff7d3cc3"
+}

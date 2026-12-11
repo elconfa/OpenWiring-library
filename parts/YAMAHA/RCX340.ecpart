@@ -1,0 +1,16 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "RCX340",
+ "typeNr": "RCX340",
+ "orderNr": "RCX340",
+ "manufacturer": "YAMAHA",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:5a7f40f79dd38dce"
+}

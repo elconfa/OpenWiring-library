@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "E2 1RJ451AAK",
+ "typeNr": "E2 1RJ451AAK",
+ "orderNr": "E2 1RJ451AAK",
+ "manufacturer": "PIZZATO",
+ "descr1": "Presa RJ45 serie EROUND",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:2ce6d22a73177e1f"
+}

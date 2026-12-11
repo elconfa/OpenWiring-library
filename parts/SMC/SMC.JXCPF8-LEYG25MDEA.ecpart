@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SMC.JXCPF8-LEYG25MDEA",
+ "typeNr": "JXCPF8-LEYG25MDEA",
+ "orderNr": "JXCPF8-LEYG25MDEA",
+ "manufacturer": "SMC",
+ "descr1": "Controllore per motore passo-passo con sottofunzione STO",
+ "symbolId": "comm:ed5573277e3b6c62",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:97759a95afde0665"
+}

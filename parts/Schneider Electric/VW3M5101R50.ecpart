@@ -1,0 +1,32 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "VW3M5101R50",
+ "typeNr": "VW3M5101R50",
+ "orderNr": "VW3M5101R50",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Cavo alimentazione - Tra servomot. servoaz. - 4x1,5mm²+2x1mm² - 5 m",
+ "productGroup": "CAVO",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "numbers",
+  "conductors": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "GNYE"
+  ],
+  "cross": "1.5",
+  "shield": true,
+  "pieces": true
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:73e5938cde326516"
+}

@@ -1,0 +1,20 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A2C 2.5 PE",
+ "typeNr": "A2C 2.5 PE",
+ "orderNr": "1521680000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto di terra, PUSH IN, 2.5 mm²",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:8923cff0df3a6fa9"
+}

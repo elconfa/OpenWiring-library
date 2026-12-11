@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "WB12M4D2-009-A",
+ "typeNr": "WB12M4D2-009-A",
+ "orderNr": "46800-002",
+ "manufacturer": "MIN-TEC",
+ "descr1": "Connettore M12 Maschio Ethernet schermato_4 poli 'D' code_a cablare_PG9",
+ "descr2": "M",
+ "functionTemplates": [],
+ "connectorType": "m12-d-4",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:3ea28efdfb794836"
+}

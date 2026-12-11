@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "E12672",
+ "typeNr": "E12672",
+ "orderNr": "E12672",
+ "manufacturer": "IFM",
+ "descr1": "Connettore femmina a cablare - 1 x M12, diritto, codifica: L, Contatti: 5",
+ "productGroup": "CAVO",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:446df8fd51536048"
+}

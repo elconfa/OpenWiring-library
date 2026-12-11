@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "RevPi Connect 5",
+ "typeNr": "PR 100416",
+ "orderNr": "PR 100416",
+ "manufacturer": "REVOLUTION PI",
+ "descr1": "The Industrial Raspberry Pi",
+ "symbolId": "comm:3d2527f716865f76",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:6b30eabe7855a578"
+}

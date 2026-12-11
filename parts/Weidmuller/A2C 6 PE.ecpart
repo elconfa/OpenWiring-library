@@ -1,0 +1,20 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A2C 6 PE",
+ "typeNr": "A2C 6 PE",
+ "orderNr": "1991810000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto di terra, PUSH IN, 6 mm²",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:342097ea9d2d64df"
+}

@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "AEP 4C 2.5",
+ "typeNr": "AEP 4C 2.5",
+ "orderNr": "1521530000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Piastra divisoria per A4C 2.5",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:3871cd19ed4aacbe"
+}

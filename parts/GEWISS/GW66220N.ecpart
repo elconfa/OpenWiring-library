@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "GW66220N",
+ "typeNr": "GW66220N",
+ "orderNr": "GW66220N",
+ "manufacturer": "GEWISS",
+ "descr1": "Presa fissa interbloccata verticale - 3P+N+T 32A",
+ "descr2": "32A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:25a902c753a69d07"
+}

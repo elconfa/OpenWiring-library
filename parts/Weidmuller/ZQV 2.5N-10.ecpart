@@ -1,0 +1,21 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "ZQV 2.5N/10",
+ "typeNr": "ZQV 2.5N/10",
+ "orderNr": "1527690000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Collegamento trasversale, arancione, 24 A",
+ "descr2": "24A",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:b0daab42eb99776e"
+}

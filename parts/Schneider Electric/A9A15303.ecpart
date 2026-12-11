@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9A15303",
+ "typeNr": "A9A15303",
+ "orderNr": "A9A15303",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Presa iPC 2P+T 16A 250Vca italiana",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:ae105f16e01f011c"
+}

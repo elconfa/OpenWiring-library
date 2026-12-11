@@ -1,0 +1,29 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "FG16OR16",
+ "typeNr": "FG16OR165G2.5",
+ "orderNr": "FF2FG16OR165G2.5",
+ "manufacturer": "FF2",
+ "descr1": "Cavo FG16OR16 5G2.5",
+ "descr2": "5G2.5",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "colors",
+  "conductors": [
+   "BN",
+   "BK",
+   "GY",
+   "BU",
+   "GNYE"
+  ],
+  "cross": "2.5"
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:2b168fbf951c6d28"
+}

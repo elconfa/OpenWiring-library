@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "BMH1403P17F2A",
+ "typeNr": "BMH1403P17F2A",
+ "orderNr": "BMH1403P17F2A",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Servomotore BMH140 22,5Nm",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:c847909dceca5fad"
+}

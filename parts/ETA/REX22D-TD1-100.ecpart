@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "REX22D-TD1-100",
+ "typeNr": "ETA.REX22D-TD1-100-DC24V-12A/16A/20A",
+ "orderNr": "ETA.REX22D-TD1-100-DC24V-12A/16A/20A",
+ "manufacturer": "ETA",
+ "descr1": "Interruttore magnetotermico elettronico 12A/16A/20A",
+ "descr2": "16A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:730875f0c7cffec2"
+}

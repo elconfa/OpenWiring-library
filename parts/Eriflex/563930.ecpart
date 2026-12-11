@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "563930",
+ "typeNr": "TD-80-100AL",
+ "orderNr": "563930",
+ "manufacturer": "Eriflex",
+ "descr1": "Distribuzione di potenza 4P, 80/100 A",
+ "descr2": "80A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:25dafb735146c2ea"
+}

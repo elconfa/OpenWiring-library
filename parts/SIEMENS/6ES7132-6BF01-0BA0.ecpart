@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7132-6BF01-0BA0",
+ "typeNr": "6ES7132-6BF01-0BA0",
+ "orderNr": "6ES7132-6BF01-0BA0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - DQ 8x 24V DC/0,5A Standard (PNP)",
+ "descr2": "DQ 8x",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:62d2329a83cf9502"
+}

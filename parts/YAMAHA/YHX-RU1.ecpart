@@ -1,0 +1,16 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "YHX-RU1",
+ "typeNr": "YHX-RU",
+ "orderNr": "YHX-RU1",
+ "manufacturer": "YAMAHA",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:61f4437c89e5bb0f"
+}

@@ -1,0 +1,31 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "EVC621",
+ "typeNr": "EVC621",
+ "orderNr": "EVC621",
+ "manufacturer": "IFM",
+ "descr1": "Cavo per connessione a Y - 1 x M12, diritto, codifica: A, Contatti: 4 - 2 x M12, ad angolo, codifica: A, Contatti: 4",
+ "descr2": "5",
+ "productGroup": "CAVO",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "numbers",
+  "conductors": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "pieces": true,
+  "cross": "0.34"
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:39d6ee0dd5f0fd44"
+}

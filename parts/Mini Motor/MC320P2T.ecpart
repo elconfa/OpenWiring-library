@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "MC320P2T",
+ "typeNr": " MC320P2T",
+ "orderNr": " MC320P2T",
+ "manufacturer": "Mini Motor",
+ "descr1": "Motoriduttore a vite senza fine",
+ "descr2": "74W",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:dc091f8f38a4cf73"
+}

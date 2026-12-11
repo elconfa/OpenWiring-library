@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9F75216",
+ "typeNr": "A9F75216",
+ "orderNr": "A9F75216",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore magnetotermico iC60N 2P D 16A",
+ "descr2": "16A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:98b16e2134b64011"
+}

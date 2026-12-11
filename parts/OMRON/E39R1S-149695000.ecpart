@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "E39R1S-149695000",
+ "typeNr": " E39R1S-149695000",
+ "orderNr": " E39R1S-149695000",
+ "manufacturer": "OMRON",
+ "descr1": "CATARIFRANGENTE E39-R1S, 40.3 X 59.9 MM",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:ca08b9567634c8bb"
+}

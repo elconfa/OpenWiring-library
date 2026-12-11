@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7193-6BP00-0DA0",
+ "typeNr": "6ES7193-6BP00-0DA0",
+ "orderNr": "6ES7193-6BP00-0DA0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - BASE LIGHT",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:0078ca599db4f6d8"
+}

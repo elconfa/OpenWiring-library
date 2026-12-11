@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "PFA10-T-01-3-960-DC24V-40A",
+ "typeNr": "PFA10-T-01-3-960-DC24V-40A",
+ "orderNr": "PFA10-T-01-3-960-DC24V-40A",
+ "manufacturer": "ETA",
+ "descr1": "Alimentatore 24V DC 40A",
+ "descr2": "40A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:20224adcb24bc1b6"
+}

@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "DB100-6/4",
+ "typeNr": "DB100-6/4",
+ "orderNr": "DB100-6/4",
+ "manufacturer": "Cembre",
+ "descr1": "Distribuzione di potenza 4P Dblock",
+ "descr2": "100A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:cebcc0fbf96a51f1"
+}

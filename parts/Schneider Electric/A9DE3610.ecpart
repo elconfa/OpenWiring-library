@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9DE3610",
+ "typeNr": "A9DE3610",
+ "orderNr": "A9DE3610",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore differenziale, 1P+N, 10 A, curva C, 30 mA",
+ "descr2": "10A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:d54de74288b5b414"
+}

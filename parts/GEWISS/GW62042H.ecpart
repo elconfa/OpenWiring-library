@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "GW62042H",
+ "typeNr": " GW62042H",
+ "orderNr": " GW62042H",
+ "manufacturer": "GEWISS",
+ "descr1": "PRESA MOBILE DIRITTA HP - 3P+N+T 32A - ROSSO - 6H - CABLAGGIO A VITE",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:c18fceebf47f4891"
+}

@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "34.51.7.024.0010",
+ "typeNr": "34.51.7.024.0010",
+ "orderNr": "34.51.7.024.0010",
+ "manufacturer": "FINDER",
+ "descr1": "Relè elettromeccanico per circuito stampato 6 A",
+ "symbolId": "comm:4a952b8a86a0f812",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:39d9616ca2919fa7"
+}

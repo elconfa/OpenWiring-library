@@ -1,0 +1,19 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "6ES7155-6AA02-0BN0",
+ "typeNr": "6ES7155-6AA02-0BN0",
+ "orderNr": "6ES7155-6AA02-0BN0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET200SP - bundle PROFINET interface module IM",
+ "productGroup": "PLC",
+ "symbolId": "comm:f05d9970e63cb393",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:e628fa5f1b0ff7df"
+}

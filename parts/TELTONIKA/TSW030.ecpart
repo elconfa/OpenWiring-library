@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "TSW030",
+ "typeNr": "TSW030",
+ "orderNr": "TSW030",
+ "manufacturer": "TELTONIKA",
+ "descr1": "8 x ETH ports, 10/100 Mbps",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:8c811fd7aa2c5752"
+}
