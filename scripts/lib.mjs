@@ -13,8 +13,12 @@ export const MAX_PINS = 400;
  * produttori); ogni altro testo è un riferimento dell'autore (es. il manuale usato). Uguale a IMPORTED_SOURCE dell'app.
  */
 export const IMPORTED = /EPLAN|\bEDZ\b|Data Portal|QElectroTech|^Import PDF$|^DXF$/i;
-/** Provenienze degli articoli che si possono condividere (assente = scritto dall'autore) */
-export const PART_SOURCES = ['inserimento manuale', 'OpenWiring', 'OpenWiring-library'];
+/**
+ * Provenienze degli articoli importati, che non si accettano: file dei produttori (XML, EDZ, ZIP, HTML),
+ * listini (CSV), Excel, EPLAN Data Portal. Le altre (vuota, «ElettroCAD», «OpenWiring», «inserimento
+ * manuale»…) sono articoli scritti dall'autore. Uguale a IMPORTED_PART dell'app.
+ */
+export const IMPORTED_PART = /\.(xml|edz|zip|csv|xlsx?|html?)\b|EPLAN|Data Portal|\bEDZ\b|^Excel$/i;
 /** Le tre cartelle della libreria */
 export const KINDS = {
   symbols: { dir: 'symbols', ext: '.ecsym', format: 'elettrocad-simbolo' },
@@ -149,7 +153,7 @@ export function partProblems(rel, text) {
   if (p.functionTemplates !== undefined && !Array.isArray(p.functionTemplates)) out.push('functionTemplates deve essere un elenco');
   if (p.symbolId !== undefined && (typeof p.symbolId !== 'string' || /^(user:|file:|bb:)/.test(p.symbolId))) out.push('simbolo collegato non condiviso: invialo insieme all\'articolo');
   for (const k of ['width', 'height', 'depth', 'weight', 'powerLoss']) if (p[k] !== undefined && !num(p[k])) out.push(`${k} non valido`);
-  if (p.source !== undefined && !PART_SOURCES.includes(p.source)) out.push(`provenienza non condivisibile: «${p.source}» (articoli importati da EDZ, XML, listini o Excel non si accettano)`);
+  if (p.source !== undefined && (typeof p.source !== 'string' || p.source.length > 300 || IMPORTED_PART.test(p.source))) out.push(`provenienza non condivisibile: «${p.source}» (articoli importati da EDZ, XML, listini o Excel non si accettano)`);
   return [...out, ...communityProblems(p.community), ...textChecks(text)];
 }
 
