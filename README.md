@@ -3,7 +3,7 @@
 Libreria di simboli elettrici condivisa dalla comunità di [OpenWiring](https://github.com/elconfa/OpenWiring).
 *Community-shared electrical symbol library for OpenWiring — [English below](#english).*
 
-**Galleria:** https://elconfa.github.io/OpenWiring-symbols/ · **Licenza dei simboli:** [CC BY 4.0](LICENSE)
+**Galleria:** https://elconfa.com/OpenWiring-symbols/ · **Licenza dei simboli:** [CC BY 4.0](LICENSE)
 
 ## Scaricare i simboli
 In OpenWiring: *Libreria dei simboli ▸ Simboli della comunità*. L'app mostra i simboli nuovi e quelli
@@ -47,7 +47,7 @@ creano in automatico sul sito della libreria.
 
 ## English
 
-**Gallery:** https://elconfa.github.io/OpenWiring-symbols/ · **Symbol licence:** [CC BY 4.0](LICENSE)
+**Gallery:** https://elconfa.com/OpenWiring-symbols/ · **Symbol licence:** [CC BY 4.0](LICENSE)
 
 **Download** — In OpenWiring: *Symbol library ▸ Community symbols*. New and updated symbols are listed with a
 preview; *Install* puts them in the **Community** folder of your library. No GitHub account needed.
