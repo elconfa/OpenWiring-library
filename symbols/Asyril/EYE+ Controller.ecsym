@@ -1,0 +1,702 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "EYE+ Controller",
+ "letter": "A",
+ "role": "single",
+ "description": "Asyril EYE+ controller (kit 111035 distanza 900 mm per Asycube 530). Alimentazione 24 V DC PELV ±5%, 6,5 A max con frontlight (2,5 A senza), connettore XLR3 maschio: 1 = 24 V, 2 = GND, 3 = EARTH. FRONTLIGHT: M12 5 poli femmina, 1 = 24 V (3,5 A max), 2/3 = 0 V, 4 = impulso 24 V (1,25 A max), 5 = n.c. GPIO: uscite hopper OUT1-OUT4 24 V 500 mA ciascuna, 1,25 A in totale; i pin 1, 3, 5 (24/12/5 V) e 8, 10, 12, 14, 15 sono riservati e non vanno collegati. Ethernet Gigabit (cover rev. 1): COMM 192.168.1.50 (PLC/robot/PC, anche DHCP), ASYCUBE 192.168.127.1, ASYFILL 192.168.0.50 (solo cover rev. 1, richiede EYE+ 4.3+; su rev. 0 usare la porta Robot), CAMERA 192.168.21.1 con PoE.",
+ "rotations": [
+  0
+ ],
+ "noMirror": true,
+ "tagPos": {
+  "x": -2,
+  "y": 3
+ },
+ "prims": [
+  {
+   "t": "rect",
+   "x": 0,
+   "y": 0,
+   "w": 184,
+   "h": 60,
+   "lw": 0.35
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 0,
+   "w": 24,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 16,
+   "y": 21.4,
+   "s": "POWER XLR3 M",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 4.2,
+   "s": "24V PELV",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 4.2,
+   "s": "GND",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 0,
+   "x2": 24,
+   "y2": 1.2,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2.2,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 4.2,
+   "s": "EARTH",
+   "size": 1.8,
+   "anchor": "end",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 4,
+   "y": 37,
+   "w": 40,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 24,
+   "y": 40.2,
+   "s": "FRONTLIGHT M12-5 F",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 60,
+   "x2": 8,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 8.63,
+   "y": 55.8,
+   "s": "24V 3,5A",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 60,
+   "x2": 16,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 16.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 60,
+   "x2": 24,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 24.63,
+   "y": 55.8,
+   "s": "0V GND",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": 60,
+   "x2": 32,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 32.63,
+   "y": 55.8,
+   "s": "impulso 24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": 60,
+   "x2": 40,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 40,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 40.63,
+   "y": 55.8,
+   "s": "n.c.",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 52,
+   "y": 37,
+   "w": 32,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 68,
+   "y": 40.2,
+   "s": "GPIO uscite hopper",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 56,
+   "y1": 60,
+   "x2": 56,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 56,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 56.63,
+   "y": 55.8,
+   "s": "OUT4 24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 64,
+   "y1": 60,
+   "x2": 64,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 64,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 64.63,
+   "y": 55.8,
+   "s": "OUT3 24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 72,
+   "y1": 60,
+   "x2": 72,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 72,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 72.63,
+   "y": 55.8,
+   "s": "OUT2 24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "line",
+   "x1": 80,
+   "y1": 60,
+   "x2": 80,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 80,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 80.63,
+   "y": 55.8,
+   "s": "OUT1 24V",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 92,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 100,
+   "y": 40.2,
+   "s": "COMM",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 100,
+   "y1": 60,
+   "x2": 100,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 100,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 100.63,
+   "y": 55.8,
+   "s": "PLC/robot",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 116,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 124,
+   "y": 40.2,
+   "s": "ASYCUBE",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 124,
+   "y1": 60,
+   "x2": 124,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 124,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 124.63,
+   "y": 55.8,
+   "s": "RJ45",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 140,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 148,
+   "y": 40.2,
+   "s": "ASYFILL",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 148,
+   "y1": 60,
+   "x2": 148,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 148,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 148.63,
+   "y": 55.8,
+   "s": "RJ45",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "rect",
+   "x": 164,
+   "y": 37,
+   "w": 16,
+   "h": 23,
+   "lw": 0.18,
+   "lt": "dash"
+  },
+  {
+   "t": "text",
+   "x": 172,
+   "y": 40.2,
+   "s": "CAMERA",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 172,
+   "y1": 60,
+   "x2": 172,
+   "y2": 58.8,
+   "lw": 0.18
+  },
+  {
+   "t": "circle",
+   "cx": 172,
+   "cy": 57.8,
+   "r": 1,
+   "lw": 0.18
+  },
+  {
+   "t": "text",
+   "x": 172.63,
+   "y": 55.8,
+   "s": "PoE",
+   "size": 1.8,
+   "anchor": "start",
+   "rot": -90
+  },
+  {
+   "t": "text",
+   "x": 92,
+   "y": 28.5,
+   "s": "EYE+ CONTROLLER",
+   "size": 4.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 92,
+   "y": 32.5,
+   "s": "Asyril - sistema di visione",
+   "size": 2.5,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.1",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "2",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.2",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "3",
+   "x": 24,
+   "y": 0,
+   "dir": "up",
+   "label": "PWR.3",
+   "labelPos": "tr",
+   "medium": "wire"
+  },
+  {
+   "id": "4",
+   "x": 8,
+   "y": 60,
+   "dir": "down",
+   "label": "FL.1",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "5",
+   "x": 16,
+   "y": 60,
+   "dir": "down",
+   "label": "FL.2",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "6",
+   "x": 24,
+   "y": 60,
+   "dir": "down",
+   "label": "FL.3",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "7",
+   "x": 32,
+   "y": 60,
+   "dir": "down",
+   "label": "FL.4",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "8",
+   "x": 40,
+   "y": 60,
+   "dir": "down",
+   "label": "FL.5",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "9",
+   "x": 56,
+   "y": 60,
+   "dir": "down",
+   "label": "GPIO.7",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "10",
+   "x": 64,
+   "y": 60,
+   "dir": "down",
+   "label": "GPIO.9",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "11",
+   "x": 72,
+   "y": 60,
+   "dir": "down",
+   "label": "GPIO.11",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "12",
+   "x": 80,
+   "y": 60,
+   "dir": "down",
+   "label": "GPIO.13",
+   "labelPos": "br",
+   "medium": "wire"
+  },
+  {
+   "id": "13",
+   "x": 100,
+   "y": 60,
+   "dir": "down",
+   "label": "COMM",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "14",
+   "x": 124,
+   "y": 60,
+   "dir": "down",
+   "label": "ASYCUBE",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "15",
+   "x": 148,
+   "y": 60,
+   "dir": "down",
+   "label": "ASYFILL",
+   "labelPos": "br",
+   "medium": "bus"
+  },
+  {
+   "id": "16",
+   "x": 172,
+   "y": 60,
+   "dir": "down",
+   "label": "CAMERA",
+   "labelPos": "br",
+   "medium": "bus"
+  }
+ ],
+ "func": "visione",
+ "maker": "ASYRIL",
+ "series": "ASYCUBE",
+ "source": "doc.eyeplus.asyril.com 5.2/5.4 - Power supply, Frontlight, GPIO, Ethernet connections",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:4ae03c3df36c76cf"
+}
