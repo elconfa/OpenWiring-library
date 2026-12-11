@@ -70,11 +70,12 @@ const entries = symbols.map(({ rel, sym, h }) => {
   return {
     id: sym.id, path: rel, preview: pv, name: sym.name, category: categoryOfRel(rel), func: sym.func,
     letter: sym.letter ?? '', role: sym.role ?? 'single', pins: sym.pins.length, description: sym.description ?? '',
+    ...(sym.keywords?.length ? { keywords: sym.keywords } : {}), ...(sym.maker ? { maker: sym.maker } : {}), ...(sym.series ? { series: sym.series } : {}),
     author: sym.community.author, license: sym.community.license, h, updated: gitDate(rel),
   };
 });
 writeFileSync(join(OUT, 'index.json'), JSON.stringify({ format: 'openwiring-symbols-index', version: 1, generated: new Date().toISOString(), symbols: entries }, null, 1));
-const cards = entries.map(e => `<figure title="${esc(e.description || e.name)}"><img src="${e.preview}" alt="" loading="lazy"><figcaption><b>${esc(e.name)}</b><span>${esc(e.category)} · ${esc(e.author)}</span><a href="${esc(e.path)}" download>.ecsym</a></figcaption></figure>`).join('\n');
+const cards = entries.map(e => `<figure title="${esc(e.description || e.name)}"><img src="${e.preview}" alt="" loading="lazy"><figcaption><b>${esc(e.name)}</b><span>${esc(e.category)} · ${esc(e.author)}</span>${e.maker ? `<span>${esc([e.maker, e.series].filter(Boolean).join(' · '))}</span>` : ''}${e.keywords ? `<span hidden>${esc(e.keywords.join(' '))}</span>` : ''}<a href="${esc(e.path)}" download>.ecsym</a></figcaption></figure>`).join('\n');
 writeFileSync(join(OUT, 'index.html'), `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OpenWiring Symbols</title><style>
 body{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#f6f8fa;color:#1f2328}h1{margin:0 0 4px}p{margin:4px 0 16px;color:#59636e}

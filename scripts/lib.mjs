@@ -11,7 +11,7 @@ export const ALLOWED_SOURCES = ['Formato testo', 'OpenWiring-symbols', 'DXF (dis
 const ROOT_CATEGORY = 'Simboli personali';
 
 /** Campi che non fanno parte del simbolo vero e proprio (non contano nell'impronta) */
-const NOT_CONTENT = new Set(['id', 'category', 'community', 'aliases', 'textDef', 'format', 'version', 'replaces', 'source']);
+const NOT_CONTENT = new Set(['id', 'category', 'community', 'aliases', 'textDef', 'format', 'version', 'replaces', 'source', 'modified']);
 
 function stable(v) {
   if (Array.isArray(v)) return `[${v.map(stable).join(',')}]`;
@@ -71,6 +71,8 @@ export function symbolProblems(rel, text) {
   for (const p of Array.isArray(s.prims) ? s.prims : []) {
     if (!p || !['line', 'rect', 'circle', 'arc', 'text', 'ellipse', 'poly'].includes(p.t)) { out.push(`primitiva sconosciuta: ${p?.t}`); break; }
   }
+  if (s.keywords !== undefined && (!Array.isArray(s.keywords) || s.keywords.length > 20 || s.keywords.some(k => typeof k !== 'string' || !k.trim() || k.length > 40))) out.push('parole chiave non valide (massimo 20, di 40 caratteri)');
+  for (const k of ['maker', 'series']) if (s[k] !== undefined && (typeof s[k] !== 'string' || s[k].length > 80)) out.push(`${k} non valido (massimo 80 caratteri)`);
   const c = s.community;
   if (!c || typeof c !== 'object') out.push('dati della comunità mancanti (community)');
   else {
