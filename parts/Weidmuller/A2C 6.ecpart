@@ -1,0 +1,20 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A2C 6",
+ "typeNr": "A2C 6",
+ "orderNr": "1992110000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto passante, PUSH IN, 6 mm²",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:babfb9e0108cee1c"
+}
