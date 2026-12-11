@@ -1,0 +1,21 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A4C 2.5",
+ "typeNr": "A4C 2.5",
+ "orderNr": "1521690000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto passante, PUSH IN, 2.5 mm²",
+ "descr2": "4 fori",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:f6b973fb9f940403"
+}
