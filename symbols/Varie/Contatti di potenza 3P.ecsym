@@ -1,0 +1,227 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "name": "Contatti di potenza 3P",
+ "letter": "K",
+ "role": "aux",
+ "contact": "power",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 6,
+     "y": 4
+    },
+    {
+     "x": 8,
+     "y": 12
+    },
+    {
+     "x": 8,
+     "y": 16
+    }
+   ],
+   "closed": false,
+   "fill": false,
+   "dash": false
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 14,
+     "y": 4
+    },
+    {
+     "x": 16,
+     "y": 12
+    },
+    {
+     "x": 16,
+     "y": 16
+    }
+   ],
+   "closed": false,
+   "fill": false,
+   "dash": false
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -2,
+     "y": 4
+    },
+    {
+     "x": 0,
+     "y": 12
+    },
+    {
+     "x": 0,
+     "y": 16
+    }
+   ],
+   "closed": false,
+   "fill": false,
+   "dash": false
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 0,
+   "x2": 0,
+   "y2": 4,
+   "dash": false
+  },
+  {
+   "t": "arc",
+   "cx": 0,
+   "cy": 3.2,
+   "r": 1,
+   "a0": -270,
+   "a1": -90
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 8,
+   "y2": 4,
+   "dash": false
+  },
+  {
+   "t": "arc",
+   "cx": 8,
+   "cy": 3.2,
+   "r": 1,
+   "a0": -270,
+   "a1": -90
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 16,
+   "y2": 4,
+   "dash": false
+  },
+  {
+   "t": "arc",
+   "cx": 16,
+   "cy": 3.2,
+   "r": 1,
+   "a0": -270,
+   "a1": -90
+  },
+  {
+   "t": "line",
+   "x1": 15,
+   "y1": 8,
+   "x2": -0.8,
+   "y2": 8,
+   "dash": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": 0,
+   "dir": "up",
+   "label": "1",
+   "labelPos": "tl"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 16,
+   "dir": "down",
+   "label": "2",
+   "labelPos": "bl"
+  },
+  {
+   "id": "3",
+   "x": 8,
+   "y": 0,
+   "dir": "up",
+   "label": "3",
+   "labelPos": "tl"
+  },
+  {
+   "id": "4",
+   "x": 8,
+   "y": 16,
+   "dir": "down",
+   "label": "4",
+   "labelPos": "bl"
+  },
+  {
+   "id": "5",
+   "x": 16,
+   "y": 0,
+   "dir": "up",
+   "label": "5",
+   "labelPos": "tl"
+  },
+  {
+   "id": "6",
+   "x": 16,
+   "y": 16,
+   "dir": "down",
+   "label": "6",
+   "labelPos": "bl"
+  }
+ ],
+ "tagPos": {
+  "x": -7,
+  "y": 9
+ },
+ "rotations": [
+  0,
+  270
+ ],
+ "noMirror": true,
+ "orientTexts": {
+  "270": {
+   "pin:1": {
+    "x": 0.5,
+    "y": 2.5,
+    "anchor": "end"
+   },
+   "pin:3": {
+    "x": 0.5,
+    "y": -5.5,
+    "anchor": "end"
+   },
+   "pin:5": {
+    "x": 0.5,
+    "y": -13.5,
+    "anchor": "end"
+   },
+   "pin:6": {
+    "x": 15.5,
+    "y": -13.5,
+    "anchor": "start"
+   },
+   "pin:4": {
+    "x": 15.5,
+    "y": -5.5,
+    "anchor": "start"
+   },
+   "pin:2": {
+    "x": 15.5,
+    "y": 2.5,
+    "anchor": "start"
+   }
+  }
+ },
+ "func": "contatti-potenza",
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:491c04a46bc022cb"
+}
