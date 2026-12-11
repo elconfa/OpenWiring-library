@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "GW60442",
+ "typeNr": "GW60442",
+ "orderNr": "GW60442",
+ "manufacturer": "GEWISS",
+ "descr1": "Spina fissa da parete a 90° - 3P+N+T 32A",
+ "descr2": "32A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:83e9574f8e0652e7"
+}
