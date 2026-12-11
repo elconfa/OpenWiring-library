@@ -1,0 +1,20 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "ALO 6",
+ "typeNr": "ALO 6",
+ "orderNr": "1991780000",
+ "manufacturer": "Weidmuller",
+ "descr1": "Morsetto di alimentazione, PUSH IN, 6 mm²",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:6de8a84869eb39c8"
+}
