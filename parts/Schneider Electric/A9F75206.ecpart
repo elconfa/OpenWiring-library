@@ -1,0 +1,18 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "A9F75206",
+ "typeNr": "A9F75206",
+ "orderNr": "A9F75206",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore magnetotermico iC60N 2P D 6A",
+ "descr2": "6A",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:4848e069c0ef3c9b"
+}
