@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "OHBS2AJ",
+ "typeNr": "OHBS2AJ",
+ "orderNr": "OHBS2AJ",
+ "manufacturer": "ABB",
+ "descr1": "Maniglia sezionatore generale NERA",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:27a94f271bd1f530"
+}
