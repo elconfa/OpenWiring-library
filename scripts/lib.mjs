@@ -7,7 +7,7 @@ export const MAX_BYTES = 200 * 1024;
 export const MAX_PRIMS = 3000;
 export const MAX_PINS = 400;
 /** Provenienze che si possono condividere (assente = disegnato dall'autore) */
-export const ALLOWED_SOURCES = ['Formato testo', 'OpenWiring-symbols'];
+export const ALLOWED_SOURCES = ['Formato testo', 'OpenWiring-symbols', 'DXF (disegno proprio)'];
 const ROOT_CATEGORY = 'Simboli personali';
 
 /** Campi che non fanno parte del simbolo vero e proprio (non contano nell'impronta) */
