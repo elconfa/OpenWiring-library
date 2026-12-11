@@ -1,0 +1,30 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "EVC407",
+ "typeNr": "EVC407",
+ "orderNr": "EVC407",
+ "manufacturer": "IFM",
+ "descr1": "Cavo di interconnessione - 1 x M12, diritto; codifica: A; Contatti: 4 - 1 x M8, diritto; codifica: A; Contatti: 4",
+ "descr2": "3.5",
+ "productGroup": "CAVO",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "numbers",
+  "conductors": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cross": "0.34",
+  "pieces": true
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:3b2705f8b9e830c3"
+}
