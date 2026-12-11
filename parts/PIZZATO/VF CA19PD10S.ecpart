@@ -1,0 +1,42 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "VF CA19PD10S",
+ "typeNr": "VF CA19PD10S",
+ "orderNr": "VF CA19PD10S",
+ "manufacturer": "PIZZATO",
+ "descr1": "Connettore femmina M23 19 poli dritto cablato con cavo 10m",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "colors",
+  "conductors": [
+   "WH",
+   "BN",
+   "GN",
+   "YE",
+   "GY",
+   "PK",
+   "BU",
+   "RD",
+   "BK",
+   "VT",
+   "GY-PK",
+   "RD-BU",
+   "WH-GN",
+   "BN-GN",
+   "WH-YE",
+   "YE-BN",
+   "WH-GY",
+   "GY-BN",
+   "WH-PK"
+  ],
+  "cross": "1"
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:562f977b8fbe0a2d"
+}
