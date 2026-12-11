@@ -1,0 +1,30 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "XZCP1141L5",
+ "typeNr": "XZCP1141L5",
+ "orderNr": "XZCP1141L5",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Cavo con connettore precablato XZ, diritto femmina, M12, 4 poli",
+ "descr2": "5m",
+ "productGroup": "CAVO",
+ "functionTemplates": [],
+ "cable": {
+  "marking": "colors",
+  "conductors": [
+   "WH",
+   "BN",
+   "GN",
+   "YE"
+  ],
+  "cross": "0.2",
+  "pieces": true
+ },
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:a8e01303d54498c1"
+}
