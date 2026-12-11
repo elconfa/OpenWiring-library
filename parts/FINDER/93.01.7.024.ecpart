@@ -1,0 +1,17 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "93.01.7.024",
+ "typeNr": "93.01.7.024",
+ "orderNr": "93.01.7.024",
+ "manufacturer": "FINDER",
+ "descr1": "Porta relè, guida DIN, con viti, 5 Pin, 6 A, 250 V",
+ "functionTemplates": [],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ },
+ "id": "comm:0871b95e67d576e3"
+}
