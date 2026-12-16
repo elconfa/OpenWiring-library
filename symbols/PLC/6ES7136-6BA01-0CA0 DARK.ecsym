@@ -343,7 +343,8 @@
    "cx": 7.04,
    "cy": 82.46,
    "r": 0.36,
-   "lw": 0.18
+   "lw": 0.18,
+   "fill": true
   },
   {
    "t": "line",
@@ -366,21 +367,24 @@
    "cx": 8.46,
    "cy": 76.78,
    "r": 0.36,
-   "lw": 0.18
+   "lw": 0.18,
+   "fill": true
   },
   {
    "t": "circle",
    "cx": 12.72,
    "cy": 82.46,
    "r": 0.36,
-   "lw": 0.18
+   "lw": 0.18,
+   "fill": true
   },
   {
    "t": "circle",
    "cx": 11.3,
    "cy": 79.62,
    "r": 0.36,
-   "lw": 0.18
+   "lw": 0.18,
+   "fill": true
   },
   {
    "t": "line",
@@ -1992,11 +1996,11 @@
   0
  ],
  "noMirror": true,
+ "id": "comm:540d8a6450e20f3d",
  "community": {
   "author": "elconfa",
   "github": "elconfa",
   "license": "CC-BY-4.0",
   "declaration": true
- },
- "id": "comm:540d8a6450e20f3d"
+ }
 }
