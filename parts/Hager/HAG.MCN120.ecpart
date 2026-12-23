@@ -1,0 +1,38 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-bd459f850eff3a61",
+ "partNr": "HAG.MCN120",
+ "typeNr": "MCN120",
+ "orderNr": "MCN120",
+ "manufacturer": "Hager",
+ "descr1": "Miniature circuit breaker 1P C20, 6 kA, 230/400 V AC, 1 module",
+ "descr2": "Circuit breaker · 230/400 V AC · 20 A",
+ "productGroup": "Safety devices",
+ "width": 17.5,
+ "height": 83,
+ "depth": 69,
+ "weight": 0.12,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=MCN120",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/MCN120.json"
+ }
+}

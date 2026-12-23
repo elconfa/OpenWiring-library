@@ -1,0 +1,24 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "ABB.OXS6X330",
+ "typeNr": "OXS6X330",
+ "orderNr": "OXS6X330",
+ "manufacturer": "ABB",
+ "descr1": "Prolunga per maniglia (300mm)",
+ "functionTemplates": [],
+ "id": "comm:f162bf59b40d469b",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/1SCA101661R1001",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

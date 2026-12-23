@@ -1,0 +1,38 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-1ff0c994dbd2a64d",
+ "partNr": "HAG.HXW042H",
+ "typeNr": "HXW042H",
+ "orderNr": "HXW042H",
+ "manufacturer": "Hager",
+ "descr1": "Motor operator for x630 / P630, 100 - 240 V AC, with automatic reset",
+ "descr2": "Motor operator · 100 - 240 V AC",
+ "productGroup": "Safety devices",
+ "width": 185,
+ "height": 275,
+ "depth": 120,
+ "weight": 3,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Bobina",
+   "connections": [
+    "A1",
+    "A2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=HXW042H",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/HXW042H.json"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-82e03aaad8bd88c3",
+ "partNr": "THEB.4940255",
+ "typeNr": "JM 8 T KNX",
+ "orderNr": "4940255",
+ "manufacturer": "Theben",
+ "descr1": "KNX blind actuator 8-channel FIX2, potential-free up / down contacts, 6 A, DIN rail",
+ "descr2": "KNX actuator · 110-240 V AC · 6 A",
+ "productGroup": "Installation devices",
+ "width": 144,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Contatto in scambio",
+   "connections": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Contatto in scambio",
+   "connections": [
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Contatto in scambio",
+   "connections": [
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Contatto in scambio",
+   "connections": [
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "pos": 6,
+   "description": "Contatto in scambio",
+   "connections": [
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "pos": 7,
+   "description": "Contatto in scambio",
+   "connections": [
+    "16",
+    "17",
+    "18"
+   ]
+  },
+  {
+   "pos": 8,
+   "description": "Contatto in scambio",
+   "connections": [
+    "19",
+    "20",
+    "21"
+   ]
+  },
+  {
+   "pos": 9,
+   "description": "Contatto in scambio",
+   "connections": [
+    "22",
+    "23",
+    "24"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Datasheet",
+   "path": "https://www.theben.de/product/4940255/datasheet",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/theben/parts/THEB/4940255.json"
+ }
+}

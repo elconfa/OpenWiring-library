@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "YAM.YHX-HD-E-N",
+ "typeNr": "YHX-DPU",
+ "orderNr": "YHX-HD-E-N",
+ "manufacturer": "YAMAHA",
+ "functionTemplates": [],
+ "id": "comm:ea8e87da97a27f50",
+ "docs": [
+  {
+   "name": "Dati tecnici YHX",
+   "path": "https://global.yamaha-motor.com/business/robot/lineup/controller/yhx/spec/",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Catalogo YHX",
+   "path": "https://global.yamaha-motor.com/business/robot/lineup/controller/yhx/pdf/yhx.pdf",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-d9ae91544e786e34",
+ "partNr": "COSMO.CVS2",
+ "typeNr": "CVS2",
+ "orderNr": "CVS2",
+ "manufacturer": "COSMO",
+ "descr1": "Stainless steel heating circuit manifold Standard for 2 circuits, with flow indicators, without ball valves",
+ "descr2": "Heating circuit manifold",
+ "productGroup": "Fluid power components",
+ "width": 250,
+ "height": 420,
+ "depth": 90,
+ "weight": 1.8,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Componente fluidico",
+   "connections": [
+    "F",
+    "R"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Componente fluidico",
+   "connections": [
+    "F1",
+    "R1"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Componente fluidico",
+   "connections": [
+    "F2",
+    "R2"
+   ]
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/cosmo/parts/COSMO/CVS2.json"
+ }
+}

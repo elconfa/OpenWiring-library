@@ -2088,5 +2088,6 @@
   "github": "elconfa",
   "license": "CC-BY-4.0",
   "declaration": true
- }
+ },
+ "datasheet": "https://sieportal.siemens.com/en-ww/products-services/detail/6ES7132-6BF01-0BA0"
 }

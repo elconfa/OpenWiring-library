@@ -1,0 +1,62 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-c0970c2332cb71b5",
+ "partNr": "HAG.HNW401DR",
+ "typeNr": "HNW401DR",
+ "orderNr": "HNW401DR",
+ "manufacturer": "Hager",
+ "descr1": "Circuit breaker h3+ P630, thermal-magnetic trip unit, 4P, 400 A, 40 kA",
+ "descr2": "Circuit breaker · 690 V AC · 400 A",
+ "productGroup": "Safety devices",
+ "width": 185,
+ "height": 275,
+ "depth": 110,
+ "weight": 6.2,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Polo interruttore",
+   "connections": [
+    "N",
+    "N'"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=HNW401DR",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/HNW401DR.json"
+ }
+}

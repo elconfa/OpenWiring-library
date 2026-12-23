@@ -1,0 +1,33 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-41362ba380a50fd7",
+ "partNr": "HAG.ZB51S",
+ "typeNr": "ZB51S",
+ "orderNr": "ZB51S",
+ "manufacturer": "Hager",
+ "descr1": "Meter cabinet univers Z, empty, 1 field width, 9 rows, 1400 x 300 x 205 mm, IP44, protection class II, for meter, distribution and media panels",
+ "descr2": "Enclosure",
+ "productGroup": "Mounting",
+ "width": 300,
+ "height": 1400,
+ "depth": 205,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://hager.com/de/katalog/zaehlerplatzsysteme/zaehlerschraenke-univers-z/zaehlerschraenke",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=ZB51S",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/ZB51S.json"
+ }
+}

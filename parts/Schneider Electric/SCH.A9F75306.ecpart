@@ -1,0 +1,24 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SCH.A9F75306",
+ "typeNr": "A9F75306",
+ "orderNr": "A9F75306",
+ "manufacturer": "Schneider Electric",
+ "descr2": "iC60N 3P D 6A",
+ "functionTemplates": [],
+ "id": "comm:f9bfbeca602a5c28",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/it/it/product/A9F75306/",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

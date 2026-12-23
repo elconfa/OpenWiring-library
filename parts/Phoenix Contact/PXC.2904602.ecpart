@@ -1,0 +1,41 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-aaf15872dcec527e",
+ "partNr": "PXC.2904602",
+ "typeNr": "QUINT4-PS/1AC/24DC/20",
+ "orderNr": "2904602",
+ "manufacturer": "Phoenix Contact",
+ "descr1": "Power supply QUINT4-PS/1AC/24DC/20, 1-phase input, 24 V DC / 20 A",
+ "descr2": "Power supply · 24 V DC · 20 A",
+ "productGroup": "Power supplies, transformers",
+ "width": 50,
+ "height": 130,
+ "depth": 125,
+ "weight": 0.9,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Alimentatore",
+   "connections": [
+    "L",
+    "N",
+    "PE",
+    "+",
+    "-"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.phoenixcontact.com/product/2904602",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/phoenix_contact/parts/PXC/2904602.json"
+ }
+}

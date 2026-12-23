@@ -1,0 +1,23 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SCH.A9DE2606",
+ "typeNr": "A9DE2606",
+ "orderNr": "A9DE2606",
+ "manufacturer": "Schneider Electric",
+ "functionTemplates": [],
+ "id": "comm:50d8e76cef8e079b",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/it/it/product/A9DE2606/",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

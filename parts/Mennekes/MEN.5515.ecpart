@@ -1,0 +1,41 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-74bfeca7de8b297c",
+ "partNr": "MEN.5515",
+ "typeNr": "5515",
+ "orderNr": "5515",
+ "manufacturer": "Mennekes",
+ "descr1": "CEE wall socket 16 A 5-pole 400 V 6 h, IP67, screw terminals, large connection space for looping through",
+ "descr2": "Socket outlet · 400 V AC · 16 A",
+ "productGroup": "Installation devices",
+ "width": 118,
+ "height": 253,
+ "depth": 152,
+ "weight": 0.74,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Presa",
+   "connections": [
+    "L1",
+    "L2",
+    "L3",
+    "N",
+    "PE"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.mennekes.org/industry/product-details/5515/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/mennekes/parts/MEN/5515.json"
+ }
+}

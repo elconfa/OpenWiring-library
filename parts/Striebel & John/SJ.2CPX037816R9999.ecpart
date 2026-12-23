@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-19f105dc2c6343fa",
+ "partNr": "SJ.2CPX037816R9999",
+ "typeNr": "ED91SA",
+ "orderNr": "2CPX037816R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Combination set with 40 mm busbars, 5 poles, and a mounting rail, 3 rows, 1 field width",
+ "descr2": "Combination set",
+ "productGroup": "Mounting",
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX037816R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX037816R9999.json"
+ }
+}

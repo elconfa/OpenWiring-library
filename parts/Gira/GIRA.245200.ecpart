@@ -1,0 +1,43 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-810875910dfdae72",
+ "partNr": "GIRA.245200",
+ "typeNr": "2452 00",
+ "orderNr": "245200",
+ "manufacturer": "Gira",
+ "descr1": "Network outlet insert Cat.6A 2-gang, shielded, 2 x RJ45 (8/8), insulation displacement, 45° outlet, up to 10 Gbit Ethernet",
+ "descr2": "Data outlet",
+ "productGroup": "Installation devices",
+ "width": 81,
+ "height": 81,
+ "depth": 14,
+ "weight": 0.07,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "P1",
+    "P2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://katalog.gira.de/en-INT/datenblatt/245200",
+   "kind": "other"
+  },
+  {
+   "name": "Datasheet (German)",
+   "path": "https://api.katalog.gira.de/api/datasheet/getPDF/de_DE/245200",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/gira/parts/GIRA/245200.json"
+ }
+}

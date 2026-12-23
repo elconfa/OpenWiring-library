@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-5d3cfa9e6ecf2f1b",
+ "partNr": "SJ.2CPX052366R9999",
+ "typeNr": "CTT27S",
+ "orderNr": "2CPX052366R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Transparent door for ComfortLine A cabinets, 2 field widths, 7 rows, with lock, 1071 x 521 mm",
+ "descr2": "Door",
+ "productGroup": "Mounting",
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX052366R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX052366R9999.json"
+ }
+}

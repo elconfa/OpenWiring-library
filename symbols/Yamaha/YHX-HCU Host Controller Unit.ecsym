@@ -1430,5 +1430,6 @@
   "license": "CC-BY-4.0",
   "declaration": true
  },
- "id": "comm:7ac0918728c4c77c"
+ "id": "comm:7ac0918728c4c77c",
+ "datasheet": "https://global.yamaha-motor.com/business/robot/lineup/controller/yhx/spec/"
 }

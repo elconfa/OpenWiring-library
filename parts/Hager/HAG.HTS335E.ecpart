@@ -1,0 +1,58 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-2d1ab816e1cb7349",
+ "partNr": "HAG.HTS335E",
+ "typeNr": "HTS335E",
+ "orderNr": "HTS335E",
+ "manufacturer": "Hager",
+ "descr1": "Selective main circuit breaker, 3-pole, characteristic E, 35 A, for 40 mm busbar system (QuickConnect)",
+ "descr2": "Selective main circuit breaker · 230/400 V AC · 35 A",
+ "productGroup": "Safety devices",
+ "width": 81,
+ "height": 158,
+ "depth": 116,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://hager.com/de/katalog/produkt/hts335e-sls-schalter-3p-e-35a-sammelschiene-qc",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=HTS335E",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/HTS335E.json"
+ }
+}

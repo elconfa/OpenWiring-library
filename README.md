@@ -3,7 +3,7 @@
 Libreria condivisa dalla comunità di [OpenWiring](https://github.com/elconfa/OpenWiring): **simboli**, **cartigli** e **articoli**.
 *Community library for OpenWiring: symbols, title blocks and parts — [English below](#english).*
 
-**Galleria:** https://elconfa.com/OpenWiring-library/ · **Licenza:** [CC BY 4.0](LICENSE)
+**Galleria:** https://elconfa.com/OpenWiring-library/ · **Licenza:** [CC BY 4.0](LICENSE) (gli articoli presi da OpenECraft: [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt))
 
 | Cartella | Contenuto | File |
 |---|---|---|
@@ -32,10 +32,26 @@ doppioni, e l'elemento entra nella libreria solo dopo l'approvazione del respons
 - **Cartigli** disegnati da chi li invia, **senza logo né dati di ditte o clienti**: solo la grafica e i
   segnaposto (`{progetto}`, `{pagina}`…).
 - **Articoli** scritti da chi li invia: codice, produttore, tipo, descrizione, dimensioni, simbolo collegato,
-  uso dei morsetti. **Niente prezzi, fornitori, foto, schede tecniche o attributi copiati dai cataloghi**;
-  non si accettano gli articoli importati da EDZ, XML, listini o Excel dei produttori.
+  uso dei morsetti, e il **link alla scheda tecnica pubblica del produttore** da cui sono scritti (la fonte dei
+  dati). **Niente prezzi, fornitori, foto, file PDF o attributi copiati dai cataloghi**; non si accettano gli
+  articoli importati da EDZ, XML, listini o Excel dei produttori.
+- I codici degli articoli hanno il **prefisso del produttore** (`ABB.OT40F4`, `SIE.3RV2011-1KA10`,
+  `SCH.A9F79206`, `WEI.A2C 2.5`), gli stessi dei cataloghi di OpenECraft.
 
 L'app blocca da sola l'invio degli elementi importati.
+
+## Aggiornamenti
+Un elemento già nella libreria si aggiorna inviandolo di nuovo dall'app (stesso `id`). Ogni pull request
+mostra le **differenze campo per campo** (`node scripts/diff.mjs <base> HEAD`), e l'app le mostra prima di
+installare un aggiornamento (*Differenze*): un articolo che hai già si aggiorna solo se lo scegli, e restano
+prezzo, fornitore, foto e attributi tuoi.
+
+## Articoli di OpenECraft
+La cartella `parts/` contiene anche gli articoli dei cataloghi di [OpenECraft](https://github.com/nilres/OpenECraft)
+(© OpenECraft contributors, licenza [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)), compilati dalle schede
+tecniche pubbliche dei produttori. Ogni file ha `"license": "Apache-2.0"` e in `community.upstream` il file di
+origine; `scripts/import-openecraft.mjs` li aggiorna ogni settimana con una pull request. Un articolo con lo
+stesso produttore e codice di uno degli utenti non si importa.
 
 ## Responsabilità
 - **Chi invia un elemento ne è l'unico responsabile.** Con l'invio dichiara di averlo disegnato o scritto o
@@ -54,7 +70,9 @@ una [segnalazione](../../issues/new?template=segnalazione.yml). L'elemento viene
 mentre la segnalazione si verifica, e sparisce anche dall'elenco dell'app.
 
 ## Formato
-File JSON con i dati della comunità: `"community": { "author": "…", "license": "CC-BY-4.0", "declaration": true }`.
+File JSON con i dati della comunità: `"community": { "author": "…", "license": "CC-BY-4.0", "declaration": true }`
+(articoli di OpenECraft: `"license": "Apache-2.0", "upstream": "<file di origine>"`). Gli articoli possono avere
+`docs` (al massimo 10 indirizzi `https://` con `name` e `kind`), i simboli `datasheet` (un indirizzo `https://`).
 `index.json`, le anteprime e la galleria si creano in automatico sul sito della libreria
 (`node scripts/validate.mjs` controlla tutto in locale).
 
@@ -62,7 +80,7 @@ File JSON con i dati della comunità: `"community": { "author": "…", "license"
 
 ## English
 
-**Gallery:** https://elconfa.com/OpenWiring-library/ · **Licence:** [CC BY 4.0](LICENSE)
+**Gallery:** https://elconfa.com/OpenWiring-library/ · **Licence:** [CC BY 4.0](LICENSE) (parts taken from OpenECraft: [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt))
 
 Folders: `symbols/` (by category, `.ecsym`), `titleblocks/` (`.ectb`), `parts/` (by manufacturer, `.ecpart`).
 
@@ -75,8 +93,18 @@ copies the text and opens the «New submission» form) or **with your GitHub acc
 app opens the pull request). Every submission is a pull request, checked automatically and added only after
 the maintainer's approval. Accepted: symbols and title blocks **drawn by the submitter** (title blocks
 without logos or company/customer data) and parts **written by the submitter** — no prices, suppliers,
-pictures, datasheets or attributes copied from catalogues; nothing imported from EPLAN, EDZ, manufacturer
-catalogues or price lists, QElectroTech or other people's PDF schematics.
+pictures, PDF files or attributes copied from catalogues, but with the link to the manufacturer's public
+datasheet they were written from; nothing imported from EPLAN, EDZ, manufacturer catalogues or price lists,
+QElectroTech or other people's PDF schematics. Part numbers carry the manufacturer prefix (`ABB.OT40F4`),
+as in the OpenECraft catalogs.
+
+**Updates** — An item is updated by sending it again from the app (same `id`). Every pull request shows the
+field-by-field changes (`scripts/diff.mjs`), and the app shows them before installing an update.
+
+**OpenECraft parts** — `parts/` also holds the parts of the [OpenECraft](https://github.com/nilres/OpenECraft)
+catalogs (© OpenECraft contributors, [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)), compiled from public
+manufacturer data sheets; each file states its licence and its source file (`community.upstream`), and
+`scripts/import-openecraft.mjs` refreshes them weekly through a pull request.
 
 **Responsibility** — **The submitter is solely responsible for each item.** By submitting they declare that
 they drew or wrote it or have the right to share it, that they release it under CC BY 4.0 and that they are

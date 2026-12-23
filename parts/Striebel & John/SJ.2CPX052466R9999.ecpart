@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-3d499ec2eca391a1",
+ "partNr": "SJ.2CPX052466R9999",
+ "typeNr": "CZC4",
+ "orderNr": "2CPX052466R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Busbar connector between two ComfortLine A cabinets, 5 poles, Cu 12 x 5 mm, with insulating frame",
+ "descr2": "Busbar connector",
+ "productGroup": "Mounting",
+ "width": 232,
+ "height": 75,
+ "depth": 115,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX052466R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX052466R9999.json"
+ }
+}

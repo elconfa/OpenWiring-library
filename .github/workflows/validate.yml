@@ -30,3 +30,9 @@ jobs:
       - run: node scripts/validate.mjs --report report.md
       - if: always()
         run: cat report.md >> "$GITHUB_STEP_SUMMARY" || true
+      # Differenze campo per campo degli elementi cambiati, da guardare prima di approvare
+      - name: Differenze
+        if: always() && github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/diff.mjs "$BASE" HEAD --report diff.md && cat diff.md >> "$GITHUB_STEP_SUMMARY"

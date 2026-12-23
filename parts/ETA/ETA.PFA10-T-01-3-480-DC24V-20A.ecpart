@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "ETA.PFA10-T-01-3-480-DC24V-20A",
+ "typeNr": "PFA10-T-01-3-480-DC24V-20A",
+ "orderNr": "PFA10-T-01-3-480-DC24V-20A",
+ "manufacturer": "ETA",
+ "descr1": "Alimentatore 24V DC 20A",
+ "descr2": "20A",
+ "functionTemplates": [],
+ "id": "comm:131cfe8e4dc4f8cc",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.e-t-a.com/products/power_supplies/3_phase_switch_mode_power_supply_units/p/pfa10_t_20_a_dc_24_v/",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

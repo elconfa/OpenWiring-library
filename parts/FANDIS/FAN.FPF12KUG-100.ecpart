@@ -1,0 +1,24 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "FAN.FPF12KUG-100",
+ "typeNr": "FPF12KUG-100",
+ "orderNr": "FPF12KUG-100",
+ "manufacturer": "FANDIS",
+ "descr1": "Gruppo filtro",
+ "functionTemplates": [],
+ "id": "comm:ce77a89e8a101f3e",
+ "docs": [
+  {
+   "name": "Ventilatori con filtro (famiglia)",
+   "path": "https://www.fandis.com/en/tech/VI03/filter-fans-and-roof-exhaust-units",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

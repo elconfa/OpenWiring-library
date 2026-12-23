@@ -4,6 +4,11 @@
 import { createHash } from 'node:crypto';
 
 export const LICENSE_ID = 'CC-BY-4.0';
+/**
+ * Dati presi da altri progetti aperti, con la loro licenza: si accettano solo con la fonte (community.upstream)
+ * e arrivano dagli script del repository (es. scripts/import-openecraft.mjs), non dagli invii dell'app
+ */
+export const UPSTREAM_LICENSES = { 'Apache-2.0': ['https://github.com/nilres/OpenECraft'] };
 export const MAX_BYTES = 1024 * 1024;
 export const MAX_PRIMS = 3000;
 export const MAX_PINS = 400;
@@ -26,8 +31,25 @@ export const KINDS = {
   parts: { dir: 'parts', ext: '.ecpart', format: 'openwiring-articolo' },
 };
 export const kindOfRel = rel => Object.keys(KINDS).find(k => rel.startsWith(`${KINDS[k].dir}/`));
-/** Campi di un articolo che si condividono (niente prezzi, fornitori, foto, documenti, attributi dei cataloghi) */
-export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'source', 'community'];
+/**
+ * Campi di un articolo che si condividono (niente prezzi, fornitori, foto, file o attributi dei cataloghi);
+ * docs: solo indirizzi web (scheda tecnica e manuali pubblici del produttore, la fonte dei dati)
+ */
+export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'docs', 'source', 'community'];
+const DOC_KINDS = ['datasheet', 'ce', 'ul', 'decl', 'manual', 'other'];
+const webUrl = v => typeof v === 'string' && v.length <= 500 && /^https:\/\/[^\s"'<>]+$/i.test(v);
+/** Problemi dei documenti di un articolo: al massimo 10 indirizzi https con nome e tipo */
+function docsProblems(docs) {
+  if (docs === undefined) return [];
+  if (!Array.isArray(docs) || docs.length > 10) return ['docs deve essere un elenco di al massimo 10 documenti'];
+  for (const d of docs) {
+    if (!d || typeof d !== 'object' || Object.keys(d).some(k => !['name', 'path', 'kind'].includes(k))) return ['documento non valido: { name, path, kind }'];
+    if (!webUrl(d.path)) return [`documento non valido: «${String(d.path).slice(0, 80)}» (solo indirizzi https://, niente file)`];
+    if (typeof d.name !== 'string' || !d.name.trim() || d.name.length > 120) return ['documento senza nome (o nome troppo lungo)'];
+    if (d.kind !== undefined && !DOC_KINDS.includes(d.kind)) return [`tipo di documento sconosciuto: ${d.kind}`];
+  }
+  return [];
+}
 const ROOT_CATEGORY = 'Simboli personali';
 
 /** Campi che non fanno parte del simbolo vero e proprio (non contano nell'impronta) */
@@ -93,13 +115,8 @@ export function symbolProblems(rel, text) {
   }
   if (s.keywords !== undefined && (!Array.isArray(s.keywords) || s.keywords.length > 20 || s.keywords.some(k => typeof k !== 'string' || !k.trim() || k.length > 40))) out.push('parole chiave non valide (massimo 20, di 40 caratteri)');
   for (const k of ['maker', 'series']) if (s[k] !== undefined && (typeof s[k] !== 'string' || s[k].length > 80)) out.push(`${k} non valido (massimo 80 caratteri)`);
-  const c = s.community;
-  if (!c || typeof c !== 'object') out.push('dati della comunità mancanti (community)');
-  else {
-    if (c.license !== LICENSE_ID) out.push(`licenza deve essere ${LICENSE_ID}`);
-    if (typeof c.author !== 'string' || !c.author.trim() || c.author.length > 80) out.push('autore mancante');
-    if (c.declaration !== true) out.push('manca la dichiarazione dell\'autore (community.declaration)');
-  }
+  if (s.datasheet !== undefined && !webUrl(s.datasheet)) out.push('datasheet deve essere un indirizzo https:// (scheda tecnica o manuale pubblico)');
+  out.push(...communityProblems(s.community));
   if (s.source !== undefined && (typeof s.source !== 'string' || s.source.length > 300 || IMPORTED.test(s.source))) out.push(`provenienza non condivisibile: «${s.source}» (simboli importati da EPLAN, produttori, QElectroTech o PDF non si accettano)`);
   if (CTRL.test(text)) out.push('caratteri di controllo nel file');
   if (/<\s*script|javascript:|data:[a-z]+\/[a-z+.-]+;base64/i.test(text)) out.push('contenuto non ammesso (script o immagini incorporate)');
@@ -109,11 +126,19 @@ export function symbolProblems(rel, text) {
 function communityProblems(c) {
   const out = [];
   if (!c || typeof c !== 'object') return ['dati della comunità mancanti (community)'];
-  if (c.license !== LICENSE_ID) out.push(`licenza deve essere ${LICENSE_ID}`);
   if (typeof c.author !== 'string' || !c.author.trim() || c.author.length > 80) out.push('autore mancante');
+  const up = UPSTREAM_LICENSES[c.license];
+  if (up) {
+    // Dati di un altro progetto: con la sua licenza e la fonte esatta, senza la dichiarazione dell'autore
+    if (!webUrl(c.upstream) || !up.some(u => c.upstream.startsWith(`${u}/`))) out.push(`fonte mancante o non ammessa per la licenza ${c.license} (community.upstream)`);
+    return out;
+  }
+  if (c.license !== LICENSE_ID) out.push(`licenza deve essere ${LICENSE_ID}`);
   if (c.declaration !== true) out.push('manca la dichiarazione dell\'autore (community.declaration)');
   return out;
 }
+/** Licenze che un invio dall'app (issue o pull request di un utente) può avere */
+export const isUpstream = c => !!c && !!UPSTREAM_LICENSES[c.license];
 const textChecks = text => [
   ...(CTRL.test(text) ? ['caratteri di controllo nel file'] : []),
   ...(/<\s*script|javascript:|data:[a-z]+\/[a-z+.-]+;base64/i.test(text) ? ['contenuto non ammesso (script o immagini incorporate)'] : []),
@@ -151,6 +176,7 @@ export function partProblems(rel, text) {
   const extra = Object.keys(p).filter(k => !PART_FIELDS.includes(k));
   if (extra.length) out.push(`campi non ammessi: ${extra.join(', ')} (niente prezzi, fornitori, foto, documenti o attributi dei cataloghi)`);
   if (p.functionTemplates !== undefined && !Array.isArray(p.functionTemplates)) out.push('functionTemplates deve essere un elenco');
+  out.push(...docsProblems(p.docs));
   if (p.symbolId !== undefined && (typeof p.symbolId !== 'string' || /^(user:|file:|bb:)/.test(p.symbolId))) out.push('simbolo collegato non condiviso: invialo insieme all\'articolo');
   for (const k of ['width', 'height', 'depth', 'weight', 'powerLoss']) if (p[k] !== undefined && !num(p[k])) out.push(`${k} non valido`);
   if (p.source !== undefined && (typeof p.source !== 'string' || p.source.length > 300 || IMPORTED_PART.test(p.source))) out.push(`provenienza non condivisibile: «${p.source}» (articoli importati da EDZ, XML, listini o Excel non si accettano)`);

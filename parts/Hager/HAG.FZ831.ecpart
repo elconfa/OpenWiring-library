@@ -1,0 +1,29 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-cefea65643c7465b",
+ "partNr": "HAG.FZ831",
+ "typeNr": "FZ831",
+ "orderNr": "FZ831",
+ "manufacturer": "Hager",
+ "descr1": "Lifting eye M8 for univers floor-standing cabinets, 140 kg per eye",
+ "descr2": "Lifting eye",
+ "productGroup": "Mounting",
+ "width": 40,
+ "height": 40,
+ "depth": 10,
+ "weight": 0.1,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=FZ831",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/FZ831.json"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-3bddfda55b3c993f",
+ "partNr": "DEH.952510",
+ "typeNr": "DG M YPV SCI 1000",
+ "orderNr": "952510",
+ "manufacturer": "DEHN",
+ "descr1": "Surge arrester DEHNguard M YPV SCI 1000, type 2, for PV generators up to 1000 V DC",
+ "descr2": "Surge protection · 1000 V DC · 12.5 kA (8/20 µs)",
+ "productGroup": "Safety devices",
+ "width": 54,
+ "height": 90,
+ "depth": 66,
+ "weight": 0.45,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Scaricatore di sovratensione",
+   "connections": [
+    "L+",
+    "PE"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Scaricatore di sovratensione",
+   "connections": [
+    "L-",
+    "PE"
+   ]
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/dehn/parts/DEH/952510.json"
+ }
+}

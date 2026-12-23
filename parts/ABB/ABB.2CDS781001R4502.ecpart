@@ -1,0 +1,55 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-114c7b3610f53808",
+ "partNr": "ABB.2CDS781001R4502",
+ "typeNr": "S751/3-E50",
+ "orderNr": "2CDS781001R4502",
+ "manufacturer": "ABB",
+ "descr1": "Selective main circuit breaker S750, 3x1-pole block, characteristic E, 50 A, 25 kA, for 40 mm busbar system",
+ "descr2": "Selective main circuit breaker · 230/400 V AC · 50 A",
+ "productGroup": "Safety devices",
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.elektro-wandelt.de/ABB-S751-3-E50-sel-Haupt-LS-SHU-E-Char-25kA-50A-3x1P-2CDS781001R4502.html",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CDS781001R4502",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDS781001R4502.json"
+ }
+}

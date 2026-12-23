@@ -1,0 +1,58 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-bed85906bfa527e7",
+ "partNr": "HAG.EU400",
+ "typeNr": "EU400",
+ "orderNr": "EU400",
+ "manufacturer": "Hager",
+ "descr1": "Voltage and frequency relay for grid and system protection (NA protection) after VDE-AR-N 4105 / 4110, 3-phase, 2 output relays",
+ "descr2": "System monitoring · 3 x 230/400 V AC",
+ "productGroup": "Measuring instruments",
+ "width": 70,
+ "height": 90,
+ "depth": 65,
+ "weight": 0.3,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "L1",
+    "L2",
+    "L3",
+    "N"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Contatto in scambio",
+   "connections": [
+    "11",
+    "12",
+    "14"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Contatto in scambio",
+   "connections": [
+    "21",
+    "22",
+    "24"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=EU400",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/EU400.json"
+ }
+}

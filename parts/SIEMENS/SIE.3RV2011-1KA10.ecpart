@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SIE.3RV2011-1KA10",
+ "typeNr": "3RV2011-1KA10",
+ "orderNr": "3RV2011-1KA10",
+ "manufacturer": "SIEMENS",
+ "descr1": "Circuit breaker for motor protection, release 9...12,5 A",
+ "descr2": "9-12,5A",
+ "functionTemplates": [],
+ "id": "comm:283d9b9ed5ba9257",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://sieportal.siemens.com/en-ww/products-services/detail/3RV2011-1KA10",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

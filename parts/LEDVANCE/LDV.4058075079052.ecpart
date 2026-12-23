@@ -1,0 +1,38 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-ab26821049f2efe8",
+ "partNr": "LDV.4058075079052",
+ "typeNr": "DL SLIM DN 155 12 W 4000 K WT",
+ "orderNr": "4058075079052",
+ "manufacturer": "LEDVANCE",
+ "descr1": "LED downlight DOWNLIGHT SLIM ROUND 155, 12 W, 1020 lm, 4000 K, IP20, round 169 mm, white, for recessed mounting in ceilings",
+ "descr2": "Downlight · 220 - 240 V AC",
+ "productGroup": "Installation devices",
+ "width": 169,
+ "height": 169,
+ "depth": 30,
+ "weight": 0.272,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Segnalazione",
+   "connections": [
+    "L",
+    "N"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Documents of the product",
+   "path": "https://www.ledvance.com/docs/4058075079052",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/ledvance/parts/LDV/4058075079052.json"
+ }
+}

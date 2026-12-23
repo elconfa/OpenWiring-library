@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "WEIN.cMT3218XP",
+ "typeNr": "cMT3218XP",
+ "orderNr": "cMT3218XP",
+ "manufacturer": "WEINTEK",
+ "descr1": "HMI with 21.5\" WVA Display",
+ "symbolId": "comm:dacf3f545de8ada9",
+ "functionTemplates": [],
+ "id": "comm:820902a924dd41ad",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.weintek.com/Product/Model/cMT3218XP",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

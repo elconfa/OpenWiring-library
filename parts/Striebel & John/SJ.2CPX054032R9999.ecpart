@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-f7e61b88dede4912",
+ "partNr": "SJ.2CPX054032R9999",
+ "typeNr": "FM19PA2",
+ "orderNr": "2CPX054032R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Media panel with perforated mounting plates, device and wire holders, patch panel for Keystone / E-Dat modules and a triple socket outlet, with connection point zone (APZ), 1 field width, 9 rows, 1350 x 250 x 215 mm",
+ "descr2": "Media panel",
+ "productGroup": "Mounting",
+ "width": 250,
+ "height": 1350,
+ "depth": 215,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX054032R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054032R9999.json"
+ }
+}

@@ -47,7 +47,8 @@ jobs:
           xargs -d '\n' git add -- < out/files.txt
           git commit -m "Invio dall'issue #$N" -m "Inviato da @$LOGIN con la dichiarazione dell'autore (licenza CC BY 4.0)."
           git push -f origin "$branch"
-          body="$(printf 'Invio dal browser con l issue #%s da @%s.\n\n%s\n\nCloses #%s' "$N" "$LOGIN" "$(cat out/report.md)" "$N")"
+          node scripts/diff.mjs HEAD~1 HEAD --report out/diff.md || echo '' > out/diff.md
+          body="$(printf 'Invio dal browser con l issue #%s da @%s.\n\n%s\n\n%s\n\nCloses #%s' "$N" "$LOGIN" "$(cat out/report.md)" "$(head -c 50000 out/diff.md)" "$N")"
           if gh pr view "$branch" >/dev/null 2>&1; then
             gh pr edit "$branch" --body "$body"
           else

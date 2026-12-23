@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-f2305c6f68575de0",
+ "partNr": "SJ.2CPX037820R9999",
+ "typeNr": "ED61MA",
+ "orderNr": "2CPX037820R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Combination set with mounting plate, up to 178 mm to the cover, 2 rows, 1 field width",
+ "descr2": "Combination set",
+ "productGroup": "Mounting",
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX037820R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX037820R9999.json"
+ }
+}

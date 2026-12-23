@@ -1,0 +1,58 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-430aeab45bc97d3c",
+ "partNr": "HAG.HTS363E",
+ "typeNr": "HTS363E",
+ "orderNr": "HTS363E",
+ "manufacturer": "Hager",
+ "descr1": "Selective main circuit breaker, 3-pole, characteristic E, 63 A, for 40 mm busbar system (QuickConnect)",
+ "descr2": "Selective main circuit breaker · 230/400 V AC · 63 A",
+ "productGroup": "Safety devices",
+ "width": 81,
+ "height": 158,
+ "depth": 116,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://hager.com/de/katalog/produkt/hts363e-sls-schalter-3p-e-63a-sammelschiene-qc",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=HTS363E",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/HTS363E.json"
+ }
+}

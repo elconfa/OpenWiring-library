@@ -1,0 +1,36 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-dc5d0432ce98a7f4",
+ "partNr": "SCH.MTN6500-0103",
+ "typeNr": "SpaceLogic KNX IP Router",
+ "orderNr": "MTN6500-0103",
+ "manufacturer": "Schneider Electric",
+ "descr1": "SpaceLogic KNX IP router Secure, bus powered, DIN rail",
+ "descr2": "KNX system device",
+ "productGroup": "Installation devices",
+ "width": 18,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-",
+    "LAN"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/MTN6500-0103/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/schneider_electric/parts/SCH/MTN6500-0103.json"
+ }
+}

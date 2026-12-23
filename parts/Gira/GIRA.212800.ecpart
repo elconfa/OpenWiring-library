@@ -1,0 +1,104 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-30f1ca1245adf8d4",
+ "partNr": "GIRA.212800",
+ "typeNr": "2128 00",
+ "orderNr": "212800",
+ "manufacturer": "Gira",
+ "descr1": "KNX binary input 8-gang 12-48 V AC/DC, DIN rail",
+ "descr2": "KNX sensor · 12-48 V AC/DC",
+ "productGroup": "Installation devices",
+ "width": 72,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Funzione generica",
+   "connections": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Funzione generica",
+   "connections": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Funzione generica",
+   "connections": [
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "pos": 6,
+   "description": "Funzione generica",
+   "connections": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "pos": 7,
+   "description": "Funzione generica",
+   "connections": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "pos": 8,
+   "description": "Funzione generica",
+   "connections": [
+    "G1",
+    "G2"
+   ]
+  },
+  {
+   "pos": 9,
+   "description": "Funzione generica",
+   "connections": [
+    "H1",
+    "H2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://katalog.gira.de/en-INT/datenblatt/212800",
+   "kind": "other"
+  },
+  {
+   "name": "Datasheet (German)",
+   "path": "https://api.katalog.gira.de/api/datasheet/getPDF/de_DE/212800",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/gira/parts/GIRA/212800.json"
+ }
+}

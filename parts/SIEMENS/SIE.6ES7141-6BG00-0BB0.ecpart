@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SIE.6ES7141-6BG00-0BB0",
+ "typeNr": "6ES7141-6BG00-0BB0",
+ "orderNr": "6ES7141-6BG00-0BB0",
+ "manufacturer": "SIEMENS",
+ "descr1": "ET 200eco PN, DI 8x 24 V DC, M12-L, 8x M12, single and double assignment",
+ "productGroup": "PLC",
+ "functionTemplates": [],
+ "id": "comm:a29d0623e1e49331",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://sieportal.siemens.com/en-ww/products-services/detail/6ES7141-6BG00-0BB0",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

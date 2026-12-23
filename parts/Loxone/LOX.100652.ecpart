@@ -1,0 +1,49 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-040f441d2c18b97a",
+ "partNr": "LOX.100652",
+ "typeNr": "Energy Meter 1/5A CT Tree",
+ "orderNr": "100652",
+ "manufacturer": "Loxone",
+ "descr1": "Energy meter 3-phase for 1 A / 5 A current transformers, Tree, MID, both directions, DIN rail",
+ "descr2": "Energy meter · 3 x 230/400 V AC · 1 A / 5 A (transformer)",
+ "productGroup": "Measuring instruments",
+ "width": 70,
+ "height": 90,
+ "depth": 62,
+ "weight": 0.25,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Contatore di energia",
+   "connections": [
+    "1S1",
+    "1S2",
+    "2S1",
+    "2S2",
+    "3S1",
+    "3S2",
+    "V1",
+    "V2",
+    "V3",
+    "N"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "24V",
+    "GND",
+    "T+",
+    "T-"
+   ]
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/loxone/parts/LOX/100652.json"
+ }
+}

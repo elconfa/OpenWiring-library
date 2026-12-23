@@ -1308,5 +1308,6 @@
   "license": "CC-BY-4.0",
   "declaration": true
  },
- "id": "comm:3d2527f716865f76"
+ "id": "comm:3d2527f716865f76",
+ "datasheet": "https://revolutionpi.com/en/products/revpi-connect-5"
 }

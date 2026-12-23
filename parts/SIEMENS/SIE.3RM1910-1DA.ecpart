@@ -1,0 +1,29 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SIE.3RM1910-1DA",
+ "typeNr": "3RM1910-1DA",
+ "orderNr": "3RM1910-1DA",
+ "manufacturer": "SIEMENS",
+ "descr1": "Sbarra di collegamento SIRIUS",
+ "functionTemplates": [],
+ "kit": [
+  {
+   "partNr": "SIE.3RM1920-1AA"
+  }
+ ],
+ "id": "comm:180ad382f09013d8",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://sieportal.siemens.com/en-ww/products-services/detail/3RM1910-1DA",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

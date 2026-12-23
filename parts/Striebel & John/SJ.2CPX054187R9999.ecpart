@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-4682cce8ee79924d",
+ "partNr": "SJ.2CPX054187R9999",
+ "typeNr": "DF19A1XXT",
+ "orderNr": "2CPX054187R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Meter panel, complete and wired, 1 meter place with 3-point mounting, direct connection, wiring 16 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, duct for control wiring, 1 field width, 9 rows, 1350 x 250 x 160 mm",
+ "descr2": "Meter panel",
+ "productGroup": "Mounting",
+ "width": 250,
+ "height": 1350,
+ "depth": 160,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX054187R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054187R9999.json"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-eac502341a6e9231",
+ "partNr": "SIE.5SY6116-7",
+ "typeNr": "5SY6116-7",
+ "orderNr": "5SY6116-7",
+ "manufacturer": "Siemens",
+ "descr1": "Miniature circuit breaker 1P C16, 6 kA, 230/400 V AC",
+ "descr2": "Circuit breaker · 230/400 V AC · 16 A",
+ "productGroup": "Safety devices",
+ "width": 18,
+ "height": 90,
+ "depth": 70,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://sieportal.siemens.com/en-ww/products-services/detail/5SY6116-7",
+   "kind": "other"
+  },
+  {
+   "name": "Siemens Industry Online Support",
+   "path": "https://support.industry.siemens.com/cs/ww/en/pv/5SY6116-7",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/siemens/parts/SIE/5SY6116-7.json"
+ }
+}

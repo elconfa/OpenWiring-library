@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SCH.83159",
+ "typeNr": "83159",
+ "orderNr": "83159",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Presa fissa BT da parete IP67 16A 380V 3P+N+T",
+ "descr2": "16A",
+ "functionTemplates": [],
+ "id": "comm:f97a12c35e56ca33",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/it/it/product/83159/",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

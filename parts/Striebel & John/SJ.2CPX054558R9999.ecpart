@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-5a343a6c2844dd22",
+ "partNr": "SJ.2CPX054558R9999",
+ "typeNr": "DF27P2Q",
+ "orderNr": "2CPX054558R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Meter panel, complete and wired, 2 meter places with 3-point mounting, meter plug-in terminals and plug pins, wiring 16 mm², 63 A, prepared for selective main circuit breakers, lockable switch 63 A, 3 poles, and main line branch terminal after the meter, 2 field widths, 7 rows, 1050 x 500 x 160 mm",
+ "descr2": "Meter panel",
+ "productGroup": "Mounting",
+ "width": 500,
+ "height": 1050,
+ "depth": 160,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX054558R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054558R9999.json"
+ }
+}

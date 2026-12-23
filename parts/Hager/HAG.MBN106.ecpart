@@ -1,0 +1,38 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-502ac4a19a09b9b8",
+ "partNr": "HAG.MBN106",
+ "typeNr": "MBN106",
+ "orderNr": "MBN106",
+ "manufacturer": "Hager",
+ "descr1": "Miniature circuit breaker 1P B6, 6 kA, 230/400 V AC, 1 module",
+ "descr2": "Circuit breaker · 230/400 V AC · 6 A",
+ "productGroup": "Safety devices",
+ "width": 17.5,
+ "height": 83,
+ "depth": 69,
+ "weight": 0.12,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=MBN106",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/MBN106.json"
+ }
+}

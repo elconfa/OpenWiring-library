@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-58530a155db848fc",
+ "partNr": "SJ.2CPX052039R9999",
+ "typeNr": "A58",
+ "orderNr": "2CPX052039R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Wall cabinet ComfortLine A, empty, with double door, 5 field widths, 8 rows, 1250 x 1300 x 215 mm, IP44, protection class II, for meter, distribution and media panels",
+ "descr2": "Enclosure",
+ "productGroup": "Mounting",
+ "width": 1300,
+ "height": 1250,
+ "depth": 215,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX052039R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX052039R9999.json"
+ }
+}

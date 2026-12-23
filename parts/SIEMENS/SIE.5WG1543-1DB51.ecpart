@@ -1,0 +1,112 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-9e5e45e29b1940e8",
+ "partNr": "SIE.5WG1543-1DB51",
+ "typeNr": "N 543D51",
+ "orderNr": "5WG1543-1DB51",
+ "manufacturer": "Siemens",
+ "descr1": "KNX blind actuator 8-fold, AC 230 V, 6 A, end position detection, DIN rail",
+ "descr2": "KNX actuator · 230 V AC · 6 A",
+ "productGroup": "Installation devices",
+ "width": 144,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Contatto in scambio",
+   "connections": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Contatto in scambio",
+   "connections": [
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Contatto in scambio",
+   "connections": [
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Contatto in scambio",
+   "connections": [
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "pos": 6,
+   "description": "Contatto in scambio",
+   "connections": [
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "pos": 7,
+   "description": "Contatto in scambio",
+   "connections": [
+    "16",
+    "17",
+    "18"
+   ]
+  },
+  {
+   "pos": 8,
+   "description": "Contatto in scambio",
+   "connections": [
+    "19",
+    "20",
+    "21"
+   ]
+  },
+  {
+   "pos": 9,
+   "description": "Contatto in scambio",
+   "connections": [
+    "22",
+    "23",
+    "24"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://sieportal.siemens.com/en-ww/products-services/detail/5WG1543-1DB51",
+   "kind": "other"
+  },
+  {
+   "name": "Siemens Industry Online Support",
+   "path": "https://support.industry.siemens.com/cs/ww/en/pv/5WG1543-1DB51",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/siemens/parts/SIE/5WG1543-1DB51.json"
+ }
+}

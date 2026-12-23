@@ -1,0 +1,24 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SIE.3RV29011E",
+ "typeNr": "3RV29011E",
+ "orderNr": "3RV29011E",
+ "manufacturer": "SIEMENS",
+ "descr1": "Auxiliary switch transverse 1 NO+1 NC",
+ "functionTemplates": [],
+ "id": "comm:93f7cd90a972e71a",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://sieportal.siemens.com/en-ww/products-services/detail/3RV2901-1E",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

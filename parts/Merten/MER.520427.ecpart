@@ -1,0 +1,41 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-3484f79b3b6d2d19",
+ "partNr": "MER.520427",
+ "typeNr": "520427",
+ "orderNr": "520427",
+ "manufacturer": "Merten",
+ "descr1": "Cooker connection box, flush-mounted, flat, five double terminals 2.5 mm², for 70 mm flush boxes with extension claws, polar white, 86 x 86 x 42 mm",
+ "descr2": "Device connection box · 400 V AC · 16 A",
+ "productGroup": "Installation devices",
+ "width": 86,
+ "height": 86,
+ "depth": 42,
+ "weight": 0.09,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "L1",
+    "L2",
+    "L3",
+    "N",
+    "PE"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/de/de/product/520427/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/merten/parts/MER/520427.json"
+ }
+}

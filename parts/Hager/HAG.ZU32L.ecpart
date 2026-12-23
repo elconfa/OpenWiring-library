@@ -1,0 +1,32 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-664d1b91b5d49c6b",
+ "partNr": "HAG.ZU32L",
+ "typeNr": "ZU32L",
+ "orderNr": "ZU32L",
+ "manufacturer": "Hager",
+ "descr1": "Meter panel mounting kit univers Z without wiring, 1 meter place for 3-point mounting (single deck), for busbars, 1 field width, 7 rows, 1050 x 250 mm",
+ "descr2": "Meter panel",
+ "productGroup": "Mounting",
+ "width": 250,
+ "height": 1050,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://hager.com/de/katalog/produkt/zu32l-einbausatz-univ-z-1050mm-1zp-1-feldig",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=ZU32L",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/ZU32L.json"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-be385330501103d9",
+ "partNr": "WEI.1010000000",
+ "typeNr": "WPE 2.5",
+ "orderNr": "1010000000",
+ "manufacturer": "Weidmüller",
+ "descr1": "PE terminal WPE 2.5, screw, 2.5 mm², green-yellow",
+ "descr2": "PE terminal",
+ "productGroup": "Terminals",
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/1010000000",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1010000000/downloads",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1010000000.json"
+ }
+}

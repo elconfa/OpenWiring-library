@@ -1,0 +1,37 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-c8e498850e0e008e",
+ "partNr": "ABB.2CDS251001R0165",
+ "typeNr": "S201-B16",
+ "orderNr": "2CDS251001R0165",
+ "manufacturer": "ABB",
+ "descr1": "Miniature circuit breaker S201-B16, 1P B16, 6 kA, 230/400 V AC",
+ "descr2": "Circuit breaker · 230/400 V AC · 16 A",
+ "productGroup": "Safety devices",
+ "width": 17.5,
+ "height": 88,
+ "depth": 69,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CDS251001R0165",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDS251001R0165.json"
+ }
+}

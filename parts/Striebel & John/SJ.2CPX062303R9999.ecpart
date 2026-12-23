@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-fccd77d1a01ab78b",
+ "partNr": "SJ.2CPX062303R9999",
+ "typeNr": "ED31P2",
+ "orderNr": "2CPX062303R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Lowering connectors for EDF profiles, for deeper mounting levels (busbar and mounting plate panels), 2 pieces",
+ "descr2": "Panel extension",
+ "productGroup": "Mounting",
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX062303R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX062303R9999.json"
+ }
+}

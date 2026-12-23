@@ -1,0 +1,70 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-c6386485172a8252",
+ "partNr": "HAG.ESC440",
+ "typeNr": "ESC440",
+ "orderNr": "ESC440",
+ "manufacturer": "Hager",
+ "descr1": "Installation contactor 40 A, 4 NO, coil 230 V AC, 3 modules",
+ "descr2": "Power contactor · 230 V AC · 40 A (AC-1)",
+ "productGroup": "Relays, contactors",
+ "width": 52.5,
+ "height": 83,
+ "depth": 69,
+ "weight": 0.36,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Bobina",
+   "connections": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Contatto di potenza",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Contatto di potenza",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Contatto di potenza",
+   "connections": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Contatto di potenza",
+   "connections": [
+    "7",
+    "8"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=ESC440",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/ESC440.json"
+ }
+}

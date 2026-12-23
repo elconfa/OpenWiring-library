@@ -1,0 +1,67 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-baef4ae3a258c841",
+ "partNr": "HAG.TXA304",
+ "typeNr": "TXA304",
+ "orderNr": "TXA304",
+ "manufacturer": "Hager",
+ "descr1": "KNX binary input 4-fold 230 V AC, separate N per input, DIN rail",
+ "descr2": "KNX sensor · 230 V AC",
+ "productGroup": "Installation devices",
+ "width": 72,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Funzione generica",
+   "connections": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Funzione generica",
+   "connections": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Funzione generica",
+   "connections": [
+    "D1",
+    "D2"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Hager download center",
+   "path": "https://hager.com/de/download-center/suchen?q=TXA304",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/TXA304.json"
+ }
+}

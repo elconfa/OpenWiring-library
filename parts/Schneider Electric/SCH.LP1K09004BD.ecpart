@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "SCH.LP1K09004BD",
+ "typeNr": "LP1K09004BD",
+ "orderNr": "LP1K09004BD",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Contattore TeSys LP1-K - 4 poli - AC1 440V 20 A - 24 V CC",
+ "productGroup": "TELERUTTORE",
+ "functionTemplates": [],
+ "id": "comm:dca5455f700f28db",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/it/it/product/LP1K09004BD/",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

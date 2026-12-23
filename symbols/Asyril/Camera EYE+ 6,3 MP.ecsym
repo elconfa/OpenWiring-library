@@ -151,5 +151,6 @@
   "license": "CC-BY-4.0",
   "declaration": true
  },
- "id": "comm:13eab96a48bb49a9"
+ "id": "comm:13eab96a48bb49a9",
+ "datasheet": "https://doc.eyeplus.asyril.com/"
 }

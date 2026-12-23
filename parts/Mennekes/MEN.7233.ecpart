@@ -1,0 +1,41 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-b6d93ab6f6fc9a59",
+ "partNr": "MEN.7233",
+ "typeNr": "7233",
+ "orderNr": "7233",
+ "manufacturer": "Mennekes",
+ "descr1": "CEE wall socket 32 A 5-pole 400 V 6 h, IP44, switched, with circuit breaker K and residual current device 30 mA, lockable",
+ "descr2": "Socket outlet · 400 V AC · 32 A",
+ "productGroup": "Installation devices",
+ "width": 134,
+ "height": 411,
+ "depth": 168,
+ "weight": 2.812,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Presa",
+   "connections": [
+    "L1",
+    "L2",
+    "L3",
+    "N",
+    "PE"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.mennekes.org/industry/product-details/7233/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/mennekes/parts/MEN/7233.json"
+ }
+}

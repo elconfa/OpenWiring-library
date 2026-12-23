@@ -1,0 +1,45 @@
+name: Articoli di OpenECraft
+
+# Ogni lunedì (o a mano): gli articoli dei cataloghi di OpenECraft (Apache-2.0) aggiornati in parts/, con la
+# fonte di ogni articolo. Le modifiche arrivano come pull request, con le differenze, da approvare.
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cataloghi di OpenECraft
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nilres/OpenECraft.git ../oec
+          git -C ../oec sparse-checkout set crates/openecraft-parts/catalogs
+          echo "OEC=$(git -C ../oec rev-parse HEAD)" >> "$GITHUB_ENV"
+      - run: node scripts/import-openecraft.mjs ../oec/crates/openecraft-parts/catalogs "$OEC" | tee out.txt
+      - run: node scripts/validate.mjs
+      - name: Pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain parts)" ]; then echo "Nessuna modifica"; exit 0; fi
+          branch="openecraft/sync"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add -A parts
+          git commit -q -m "Articoli di OpenECraft (${OEC:0:7})" -m "$(cat out.txt)"
+          git push -f origin "$branch"
+          node scripts/diff.mjs origin/main HEAD --report diff.md
+          body="$(printf 'Articoli dei cataloghi di [OpenECraft](https://github.com/nilres/OpenECraft/tree/%s/crates/openecraft-parts/catalogs), licenza Apache-2.0.\n\n%s\n\n%s' "$OEC" "$(cat out.txt)" "$(head -c 50000 diff.md)")"
+          if gh pr view "$branch" >/dev/null 2>&1; then gh pr edit "$branch" --body "$body"; else gh pr create --head "$branch" --base main --title "Articoli di OpenECraft" --body "$body"; fi

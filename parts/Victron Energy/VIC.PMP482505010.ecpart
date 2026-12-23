@@ -1,0 +1,52 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-2f0025c5a43f0c71",
+ "partNr": "VIC.PMP482505010",
+ "typeNr": "MultiPlus-II 48/5000/70-50",
+ "orderNr": "PMP482505010",
+ "manufacturer": "Victron Energy",
+ "descr1": "Inverter / charger MultiPlus-II 48/5000/70-50, 230 V, with 50 A transfer switch, parallel and 3-phase operation",
+ "descr2": "Inverter / charger · 48 V DC / 230 V AC · 70 A charge, 50 A transfer",
+ "productGroup": "Power supplies, transformers",
+ "width": 275,
+ "height": 565,
+ "depth": 147,
+ "weight": 30,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Alimentatore",
+   "connections": [
+    "ACin-L",
+    "ACin-N",
+    "PE",
+    "ACout1-L",
+    "ACout1-N",
+    "DC+",
+    "DC-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "ACout2-L",
+    "ACout2-N"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Funzione generica",
+   "connections": [
+    "VE.Bus1",
+    "VE.Bus2"
+   ]
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/victron/parts/VIC/PMP482505010.json"
+ }
+}

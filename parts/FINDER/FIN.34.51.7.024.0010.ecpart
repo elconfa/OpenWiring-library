@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "FIN.34.51.7.024.0010",
+ "typeNr": "34.51.7.024.0010",
+ "orderNr": "34.51.7.024.0010",
+ "manufacturer": "FINDER",
+ "descr1": "Relè elettromeccanico per circuito stampato 6 A",
+ "symbolId": "comm:4a952b8a86a0f812",
+ "functionTemplates": [],
+ "id": "comm:39d9616ca2919fa7",
+ "docs": [
+  {
+   "name": "Scheda tecnica (serie 34)",
+   "path": "https://cdn.findernet.com/app/uploads/S34IT.pdf",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

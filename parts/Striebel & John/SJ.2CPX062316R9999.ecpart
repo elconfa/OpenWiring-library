@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-d47ce075f9d549f4",
+ "partNr": "SJ.2CPX062316R9999",
+ "typeNr": "ED13P20",
+ "orderNr": "2CPX062316R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Vertical EDF profile rails for 7 rows, 1050 mm, 20 pieces",
+ "descr2": "EDF profile",
+ "productGroup": "Mounting",
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX062316R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX062316R9999.json"
+ }
+}

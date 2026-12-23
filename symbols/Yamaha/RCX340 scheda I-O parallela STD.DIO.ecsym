@@ -1822,5 +1822,6 @@
   "license": "CC-BY-4.0",
   "declaration": true
  },
- "id": "comm:c2bb398f00a2a65b"
+ "id": "comm:c2bb398f00a2a65b",
+ "datasheet": "https://global.yamaha-motor.com/business/robot/lineup/controller/rcx340/"
 }

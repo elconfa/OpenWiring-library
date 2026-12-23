@@ -1,0 +1,100 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-da84f9c770673656",
+ "partNr": "JUNG.2508REGHE",
+ "typeNr": "2508 REGHE",
+ "orderNr": "2508REGHE",
+ "manufacturer": "Jung",
+ "descr1": "KNX blinds actuator 8-gang AC 110-230 V / 4-gang DC 12-48 V, DIN rail",
+ "descr2": "KNX actuator · 110-230 V AC",
+ "productGroup": "Installation devices",
+ "width": 144,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Contatto in scambio",
+   "connections": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Contatto in scambio",
+   "connections": [
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Contatto in scambio",
+   "connections": [
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Contatto in scambio",
+   "connections": [
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "pos": 6,
+   "description": "Contatto in scambio",
+   "connections": [
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "pos": 7,
+   "description": "Contatto in scambio",
+   "connections": [
+    "16",
+    "17",
+    "18"
+   ]
+  },
+  {
+   "pos": 8,
+   "description": "Contatto in scambio",
+   "connections": [
+    "19",
+    "20",
+    "21"
+   ]
+  },
+  {
+   "pos": 9,
+   "description": "Contatto in scambio",
+   "connections": [
+    "22",
+    "23",
+    "24"
+   ]
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/jung/parts/JUNG/2508REGHE.json"
+ }
+}

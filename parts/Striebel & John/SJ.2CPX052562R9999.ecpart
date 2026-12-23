@@ -1,0 +1,25 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-cca2f9af399ce1d1",
+ "partNr": "SJ.2CPX052562R9999",
+ "typeNr": "ZK19A",
+ "orderNr": "2CPX052562R9999",
+ "manufacturer": "Striebel & John",
+ "descr1": "Extension of the carrier ZK19 by 13 units",
+ "descr2": "N/PE terminals",
+ "productGroup": "Mounting",
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/2CPX052562R9999",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX052562R9999.json"
+ }
+}

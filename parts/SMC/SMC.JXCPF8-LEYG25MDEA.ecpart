@@ -8,11 +8,18 @@
  "descr1": "Controllore per motore passo-passo con sottofunzione STO",
  "symbolId": "comm:ed5573277e3b6c62",
  "functionTemplates": [],
+ "id": "comm:97759a95afde0665",
+ "docs": [
+  {
+   "name": "Manuale di installazione JXCPF (PROFINET)",
+   "path": "https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_jxcpf_profinet_en.pdf",
+   "kind": "manual"
+  }
+ ],
  "community": {
   "author": "elconfa",
   "github": "elconfa",
   "license": "CC-BY-4.0",
   "declaration": true
- },
- "id": "comm:97759a95afde0665"
+ }
 }

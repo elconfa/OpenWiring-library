@@ -1,0 +1,41 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-9207d17f7629482c",
+ "partNr": "PYL.US3000C",
+ "typeNr": "US3000C",
+ "orderNr": "US3000C",
+ "manufacturer": "Pylontech",
+ "descr1": "Lithium iron phosphate battery module US3000C, 48 V, 74 Ah, 3.55 kWh, 19-inch, 3 U",
+ "descr2": "Battery · 48 V DC (44.5 - 53.5 V) · 37 A",
+ "productGroup": "Power supplies, transformers",
+ "width": 482.6,
+ "height": 133.35,
+ "depth": 420,
+ "weight": 32,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Batteria",
+   "connections": [
+    "+",
+    "-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "CAN",
+    "RS485",
+    "Link0",
+    "Link1"
+   ]
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/pylontech/parts/PYL/US3000C.json"
+ }
+}

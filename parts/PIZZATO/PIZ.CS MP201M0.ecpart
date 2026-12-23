@@ -1,0 +1,23 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "PIZ.CS MP201M0",
+ "typeNr": "CS MP201M0",
+ "orderNr": "CS MP201M0",
+ "manufacturer": "PIZZATO",
+ "functionTemplates": [],
+ "id": "comm:fa39638e2319fb60",
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://product.pizzato.com/it/articolo/CSMP201M0",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

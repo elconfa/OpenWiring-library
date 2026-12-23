@@ -1898,5 +1898,6 @@
   "license": "CC-BY-4.0",
   "declaration": true
  },
- "id": "comm:ed5573277e3b6c62"
+ "id": "comm:ed5573277e3b6c62",
+ "datasheet": "https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_jxcpf_profinet_en.pdf"
 }

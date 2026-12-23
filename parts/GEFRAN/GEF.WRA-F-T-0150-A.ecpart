@@ -1,0 +1,24 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "GEF.WRA-F-T-0150-A",
+ "typeNr": "WRA-F-T-0150-A",
+ "orderNr": "WRA-F-T-0150-A",
+ "manufacturer": "GEFRAN",
+ "descr1": "Magnetostrittivo avanzato senza contatto",
+ "functionTemplates": [],
+ "id": "comm:903bc7194313ee02",
+ "docs": [
+  {
+   "name": "Configuratore WRA-F",
+   "path": "https://cpq.gefran.com/store/gefran/en/hyperwave-advanced/wra-f/p/CONF-WRA-F/configuratorPage/CPQCONFIGURATOR",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}

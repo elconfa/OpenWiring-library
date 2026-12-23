@@ -1100,5 +1100,6 @@
   "license": "CC-BY-4.0",
   "declaration": true
  },
- "id": "comm:7249b8033f7bd3bb"
+ "id": "comm:7249b8033f7bd3bb",
+ "datasheet": "https://doc.asycube.asyril.com/en/2025.11/index.html"
 }

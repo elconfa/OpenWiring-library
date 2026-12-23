@@ -1,0 +1,28 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "partNr": "YAM.YHX-PP6L",
+ "typeNr": "YHX-PP",
+ "orderNr": "YHX-PP6L",
+ "manufacturer": "YAMAHA",
+ "functionTemplates": [],
+ "id": "comm:87074ebe26608e11",
+ "docs": [
+  {
+   "name": "Dati tecnici YHX",
+   "path": "https://global.yamaha-motor.com/business/robot/lineup/controller/yhx/spec/",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Catalogo YHX",
+   "path": "https://global.yamaha-motor.com/business/robot/lineup/controller/yhx/pdf/yhx.pdf",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "elconfa",
+  "github": "elconfa",
+  "license": "CC-BY-4.0",
+  "declaration": true
+ }
+}
