@@ -1,0 +1,145 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-a6de6e06b5c84b3e",
+ "name": "Junction box with terminals three-phase",
+ "letter": "X",
+ "role": "single",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -3,
+     "y": -1
+    },
+    {
+     "x": 35,
+     "y": -1
+    },
+    {
+     "x": 35,
+     "y": 5
+    },
+    {
+     "x": -3,
+     "y": 5
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": 1.2
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 2,
+   "r": 0.8,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": -4,
+   "x2": 8,
+   "y2": 1.2
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2,
+   "r": 0.8,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": -4,
+   "x2": 16,
+   "y2": 1.2
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2,
+   "r": 0.8,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": -4,
+   "x2": 24,
+   "y2": 1.2
+  },
+  {
+   "t": "circle",
+   "cx": 24,
+   "cy": 2,
+   "r": 0.8,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": -4,
+   "x2": 32,
+   "y2": 1.2
+  },
+  {
+   "t": "circle",
+   "cx": 32,
+   "cy": 2,
+   "r": 0.8,
+   "fill": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "L1"
+  },
+  {
+   "id": "2",
+   "x": 8,
+   "y": -4,
+   "dir": "up",
+   "label": "L2"
+  },
+  {
+   "id": "3",
+   "x": 16,
+   "y": -4,
+   "dir": "up",
+   "label": "L3"
+  },
+  {
+   "id": "4",
+   "x": 24,
+   "y": -4,
+   "dir": "up",
+   "label": "N"
+  },
+  {
+   "id": "5",
+   "x": 32,
+   "y": -4,
+   "dir": "up",
+   "label": "PE"
+  }
+ ],
+ "func": "altro",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/jbox3~7e430081.json"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-427f63e4b0803433",
+ "name": "Resistor",
+ "letter": "R",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -3
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -1.2,
+     "y": -3
+    },
+    {
+     "x": 1.2,
+     "y": -3
+    },
+    {
+     "x": 1.2,
+     "y": 3
+    },
+    {
+     "x": -1.2,
+     "y": 3
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 3,
+   "x2": 0,
+   "y2": 4
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "2"
+  }
+ ],
+ "func": "resistore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/res~6eeb55f7.json"
+ }
+}

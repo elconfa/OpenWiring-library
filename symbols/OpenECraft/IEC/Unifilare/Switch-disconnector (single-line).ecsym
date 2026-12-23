@@ -1,0 +1,81 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-14f3312796095a5e",
+ "name": "Switch-disconnector (single-line)",
+ "letter": "Q",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -8,
+   "x2": 0,
+   "y2": -2
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": 0,
+   "y2": 8
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": -2,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": -0.8,
+   "y1": -2,
+   "x2": 0.8,
+   "y2": -2
+  },
+  {
+   "t": "line",
+   "x1": -1,
+   "y1": -6.2,
+   "x2": 1,
+   "y2": -7
+  },
+  {
+   "t": "line",
+   "x1": -1,
+   "y1": -5.2,
+   "x2": 1,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": -1,
+   "y1": -4.2,
+   "x2": 1,
+   "y2": -5
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -8,
+   "dir": "up",
+   "label": ""
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 8,
+   "dir": "down",
+   "label": ""
+  }
+ ],
+ "func": "sezionatore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/sl_disc~c3585b07.json"
+ }
+}

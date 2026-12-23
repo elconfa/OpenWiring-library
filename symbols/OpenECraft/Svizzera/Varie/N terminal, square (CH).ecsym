@@ -1,0 +1,80 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-aa573dab9eed4e23",
+ "name": "N terminal, square (CH)",
+ "letter": "X",
+ "role": "terminal",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -1
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -1,
+     "y": -1
+    },
+    {
+     "x": 1,
+     "y": -1
+    },
+    {
+     "x": 1,
+     "y": 1
+    },
+    {
+     "x": -1,
+     "y": 1
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 1,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": -0.7,
+   "y1": 0,
+   "x2": 0.7,
+   "y2": 0
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": ""
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": ""
+  }
+ ],
+ "tagPos": {
+  "x": -1.6,
+  "y": 0.7
+ },
+ "tagAnchor": "end",
+ "func": "morsetto",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/ch/symbol/term_n~312ba106.json"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-e46ec4c1b8606fb4",
+ "name": "Terminal",
+ "letter": "X",
+ "role": "terminal",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -1
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 0,
+   "r": 1
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 1,
+   "x2": 0,
+   "y2": 4
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": ""
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": ""
+  }
+ ],
+ "tagPos": {
+  "x": -1.6,
+  "y": 0.7
+ },
+ "tagAnchor": "end",
+ "func": "morsetto",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/term~599f7703.json"
+ }
+}

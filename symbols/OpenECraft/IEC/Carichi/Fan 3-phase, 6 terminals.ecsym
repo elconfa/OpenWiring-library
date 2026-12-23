@@ -1,0 +1,216 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-55b92b2dfed594d1",
+ "name": "Fan 3-phase, 6 terminals",
+ "letter": "M",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 0,
+   "x2": 3.757,
+   "y2": 3.757
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": -4,
+   "x2": 16,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 0,
+   "x2": 12.243,
+   "y2": 3.757
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": -4,
+   "x2": 8,
+   "y2": 2
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 20,
+   "x2": 0,
+   "y2": 16
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 16,
+   "x2": 3.757,
+   "y2": 12.243
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 20,
+   "x2": 16,
+   "y2": 16
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 16,
+   "x2": 12.243,
+   "y2": 12.243
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 20,
+   "x2": 8,
+   "y2": 14
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 8,
+   "r": 6
+  },
+  {
+   "t": "text",
+   "x": 8,
+   "y": 8.025,
+   "s": "M",
+   "size": 3.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 8,
+   "y": 11.17,
+   "s": "3~",
+   "size": 2.2,
+   "anchor": "middle"
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -8,
+     "y": 6
+    },
+    {
+     "x": -4,
+     "y": 6
+    },
+    {
+     "x": -4,
+     "y": 10
+    },
+    {
+     "x": -8,
+     "y": 10
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": -6,
+   "y1": 8,
+   "x2": -7.4,
+   "y2": 6.8
+  },
+  {
+   "t": "line",
+   "x1": -6,
+   "y1": 8,
+   "x2": -4.6,
+   "y2": 9.2
+  },
+  {
+   "t": "circle",
+   "cx": -6,
+   "cy": 8,
+   "r": 0.4,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": -4,
+   "x2": 24,
+   "y2": 8
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": 8,
+   "x2": 14,
+   "y2": 8
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 24,
+   "y": -4,
+   "dir": "up",
+   "label": "PE"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "U1"
+  },
+  {
+   "id": "3",
+   "x": 8,
+   "y": -4,
+   "dir": "up",
+   "label": "V1"
+  },
+  {
+   "id": "4",
+   "x": 16,
+   "y": -4,
+   "dir": "up",
+   "label": "W1"
+  },
+  {
+   "id": "5",
+   "x": 0,
+   "y": 20,
+   "dir": "down",
+   "label": "U2"
+  },
+  {
+   "id": "6",
+   "x": 8,
+   "y": 20,
+   "dir": "down",
+   "label": "V2"
+  },
+  {
+   "id": "7",
+   "x": 16,
+   "y": 20,
+   "dir": "down",
+   "label": "W2"
+  }
+ ],
+ "func": "motore-3f",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/fan3_6~e94cda8b.json"
+ }
+}

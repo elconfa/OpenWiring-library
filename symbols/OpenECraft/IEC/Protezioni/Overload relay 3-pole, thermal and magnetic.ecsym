@@ -1,0 +1,242 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-395ce8d3724125bb",
+ "name": "Overload relay 3-pole, thermal and magnetic",
+ "letter": "F",
+ "role": "main",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -3,
+     "y": -3
+    },
+    {
+     "x": 19,
+     "y": -3
+    },
+    {
+     "x": 19,
+     "y": 3
+    },
+    {
+     "x": -3,
+     "y": 3
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": -3,
+   "y1": 0,
+   "x2": 19,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -3
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 3,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -1,
+     "y": -1
+    },
+    {
+     "x": -0.2,
+     "y": -1
+    },
+    {
+     "x": -0.2,
+     "y": -2.2
+    },
+    {
+     "x": 0.8,
+     "y": -2.2
+    },
+    {
+     "x": 0.8,
+     "y": -1
+    },
+    {
+     "x": 1.6,
+     "y": -1
+    }
+   ]
+  },
+  {
+   "t": "text",
+   "x": 0,
+   "y": 2.025,
+   "s": "I>",
+   "size": 1.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": -4,
+   "x2": 8,
+   "y2": -3
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 3,
+   "x2": 8,
+   "y2": 4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 7,
+     "y": -1
+    },
+    {
+     "x": 7.8,
+     "y": -1
+    },
+    {
+     "x": 7.8,
+     "y": -2.2
+    },
+    {
+     "x": 8.8,
+     "y": -2.2
+    },
+    {
+     "x": 8.8,
+     "y": -1
+    },
+    {
+     "x": 9.6,
+     "y": -1
+    }
+   ]
+  },
+  {
+   "t": "text",
+   "x": 8,
+   "y": 2.025,
+   "s": "I>",
+   "size": 1.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": -4,
+   "x2": 16,
+   "y2": -3
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 3,
+   "x2": 16,
+   "y2": 4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 15,
+     "y": -1
+    },
+    {
+     "x": 15.8,
+     "y": -1
+    },
+    {
+     "x": 15.8,
+     "y": -2.2
+    },
+    {
+     "x": 16.8,
+     "y": -2.2
+    },
+    {
+     "x": 16.8,
+     "y": -1
+    },
+    {
+     "x": 17.6,
+     "y": -1
+    }
+   ]
+  },
+  {
+   "t": "text",
+   "x": 16,
+   "y": 2.025,
+   "s": "I>",
+   "size": 1.5,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  },
+  {
+   "id": "2",
+   "x": 8,
+   "y": -4,
+   "dir": "up",
+   "label": "3"
+  },
+  {
+   "id": "3",
+   "x": 16,
+   "y": -4,
+   "dir": "up",
+   "label": "5"
+  },
+  {
+   "id": "4",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "2"
+  },
+  {
+   "id": "5",
+   "x": 8,
+   "y": 4,
+   "dir": "down",
+   "label": "4"
+  },
+  {
+   "id": "6",
+   "x": 16,
+   "y": 4,
+   "dir": "down",
+   "label": "6"
+  }
+ ],
+ "func": "rele-termico",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/olm3~bf551207.json"
+ }
+}

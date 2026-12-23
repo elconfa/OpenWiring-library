@@ -3,7 +3,7 @@
 Libreria condivisa dalla comunità di [OpenWiring](https://github.com/elconfa/OpenWiring): **simboli**, **cartigli** e **articoli**.
 *Community library for OpenWiring: symbols, title blocks and parts — [English below](#english).*
 
-**Galleria:** https://elconfa.com/OpenWiring-library/ · **Licenza:** [CC BY 4.0](LICENSE) (gli articoli presi da OpenECraft: [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt))
+**Galleria:** https://elconfa.com/OpenWiring-library/ · **Licenza:** [CC BY 4.0](LICENSE) (articoli e simboli presi da OpenECraft: [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt))
 
 | Cartella | Contenuto | File |
 |---|---|---|
@@ -46,12 +46,14 @@ mostra le **differenze campo per campo** (`node scripts/diff.mjs <base> HEAD`), 
 installare un aggiornamento (*Differenze*): un articolo che hai già si aggiorna solo se lo scegli, e restano
 prezzo, fornitore, foto e attributi tuoi.
 
-## Articoli di OpenECraft
-La cartella `parts/` contiene anche gli articoli dei cataloghi di [OpenECraft](https://github.com/nilres/OpenECraft)
-(© OpenECraft contributors, licenza [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)), compilati dalle schede
-tecniche pubbliche dei produttori. Ogni file ha `"license": "Apache-2.0"` e in `community.upstream` il file di
-origine; `scripts/import-openecraft.mjs` li aggiorna ogni settimana con una pull request. Un articolo con lo
-stesso produttore e codice di uno degli utenti non si importa.
+## Articoli e simboli di OpenECraft
+La libreria contiene anche gli articoli dei cataloghi di [OpenECraft](https://github.com/nilres/OpenECraft), in
+`parts/`, e i simboli della loro libreria (IEC, NFPA, generali e svizzeri), in `symbols/OpenECraft/`
+(© OpenECraft contributors, licenza [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)): articoli compilati dalle
+schede tecniche pubbliche dei produttori, simboli disegnati dalle norme. Ogni file ha `"license": "Apache-2.0"`
+e in `community.upstream` il file di origine; `scripts/import-openecraft.mjs` li aggiorna ogni settimana con una
+pull request (i simboli con `scripts/oec-symbols.mjs`, la stessa conversione dell'app). Un articolo con lo stesso
+produttore e codice di uno degli utenti non si importa.
 
 ## Responsabilità
 - **Chi invia un elemento ne è l'unico responsabile.** Con l'invio dichiara di averlo disegnato o scritto o
@@ -80,7 +82,7 @@ File JSON con i dati della comunità: `"community": { "author": "…", "license"
 
 ## English
 
-**Gallery:** https://elconfa.com/OpenWiring-library/ · **Licence:** [CC BY 4.0](LICENSE) (parts taken from OpenECraft: [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt))
+**Gallery:** https://elconfa.com/OpenWiring-library/ · **Licence:** [CC BY 4.0](LICENSE) (parts and symbols taken from OpenECraft: [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt))
 
 Folders: `symbols/` (by category, `.ecsym`), `titleblocks/` (`.ectb`), `parts/` (by manufacturer, `.ecpart`).
 
@@ -101,10 +103,10 @@ as in the OpenECraft catalogs.
 **Updates** — An item is updated by sending it again from the app (same `id`). Every pull request shows the
 field-by-field changes (`scripts/diff.mjs`), and the app shows them before installing an update.
 
-**OpenECraft parts** — `parts/` also holds the parts of the [OpenECraft](https://github.com/nilres/OpenECraft)
-catalogs (© OpenECraft contributors, [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)), compiled from public
-manufacturer data sheets; each file states its licence and its source file (`community.upstream`), and
-`scripts/import-openecraft.mjs` refreshes them weekly through a pull request.
+**OpenECraft parts and symbols** — `parts/` also holds the parts of the [OpenECraft](https://github.com/nilres/OpenECraft)
+catalogs and `symbols/OpenECraft/` the symbols of their library (© OpenECraft contributors,
+[Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)); each file states its licence and its source file
+(`community.upstream`), and `scripts/import-openecraft.mjs` refreshes them weekly through a pull request.
 
 **Responsibility** — **The submitter is solely responsible for each item.** By submitting they declare that
 they drew or wrote it or have the right to share it, that they release it under CC BY 4.0 and that they are

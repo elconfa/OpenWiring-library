@@ -1,0 +1,101 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-d5f6252d7bf54c96",
+ "name": "Potentiometer",
+ "letter": "R",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -3
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -1.2,
+     "y": -3
+    },
+    {
+     "x": 1.2,
+     "y": -3
+    },
+    {
+     "x": 1.2,
+     "y": 3
+    },
+    {
+     "x": -1.2,
+     "y": 3
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 3,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": 0,
+   "x2": 1.8,
+   "y2": 0
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 1.2,
+     "y": 0
+    },
+    {
+     "x": 2.2,
+     "y": -0.6
+    },
+    {
+     "x": 2.2,
+     "y": 0.6
+    }
+   ],
+   "closed": true,
+   "fill": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  },
+  {
+   "id": "2",
+   "x": 4,
+   "y": 0,
+   "dir": "right",
+   "label": "2"
+  },
+  {
+   "id": "3",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "3"
+  }
+ ],
+ "func": "resistore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/potentiometer~c918911f.json"
+ }
+}

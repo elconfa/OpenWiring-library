@@ -1,0 +1,78 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-dad0ce0125fe8c9d",
+ "name": "Black box 1 + 1 connections",
+ "letter": "A",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": -4,
+   "y1": -4,
+   "x2": 4,
+   "y2": -4,
+   "dash": true
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": -4,
+   "x2": 4,
+   "y2": 4,
+   "dash": true
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": 4,
+   "x2": -4,
+   "y2": 4,
+   "dash": true
+  },
+  {
+   "t": "line",
+   "x1": -4,
+   "y1": 4,
+   "x2": -4,
+   "y2": -4,
+   "dash": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -8,
+   "x2": 0,
+   "y2": -4
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 4,
+   "x2": 0,
+   "y2": 8
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -8,
+   "dir": "up",
+   "label": "1"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 8,
+   "dir": "down",
+   "label": "2"
+  }
+ ],
+ "func": "altro",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/box1~21df3653.json"
+ }
+}

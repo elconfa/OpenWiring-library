@@ -1,0 +1,62 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-ff3542fba1f28fbc",
+ "name": "Smoke alarm",
+ "letter": "B",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -2.4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -2.4,
+     "y": -2.4
+    },
+    {
+     "x": 2.4,
+     "y": -2.4
+    },
+    {
+     "x": 2.4,
+     "y": 2.4
+    },
+    {
+     "x": -2.4,
+     "y": 2.4
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "text",
+   "x": 0,
+   "y": 0.84,
+   "s": "S",
+   "size": 2.4,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  }
+ ],
+ "func": "rilevatore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/inst_smoke~73218572.json"
+ }
+}

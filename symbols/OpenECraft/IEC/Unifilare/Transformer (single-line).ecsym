@@ -1,0 +1,58 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-a102dbf3999d2a9f",
+ "name": "Transformer (single-line)",
+ "letter": "T",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -8,
+   "x2": 0,
+   "y2": -6
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": -2.5,
+   "r": 3.5
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 2.5,
+   "r": 3.5
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 6,
+   "x2": 0,
+   "y2": 8
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -8,
+   "dir": "up",
+   "label": ""
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 8,
+   "dir": "down",
+   "label": ""
+  }
+ ],
+ "func": "trasformatore-1f",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/sl_trafo~7b2a8c47.json"
+ }
+}

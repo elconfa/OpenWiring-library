@@ -1,0 +1,113 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-2ae5b6d39c440098",
+ "name": "Relay coil, polarized",
+ "letter": "K",
+ "role": "main",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -2
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -3,
+     "y": -2
+    },
+    {
+     "x": 3,
+     "y": -2
+    },
+    {
+     "x": 3,
+     "y": 2
+    },
+    {
+     "x": -3,
+     "y": 2
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -6,
+     "y": -2
+    },
+    {
+     "x": -3,
+     "y": -2
+    },
+    {
+     "x": -3,
+     "y": 2
+    },
+    {
+     "x": -6,
+     "y": 2
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -6,
+     "y": -2
+    },
+    {
+     "x": -4.5,
+     "y": -2
+    },
+    {
+     "x": -4.5,
+     "y": 2
+    },
+    {
+     "x": -6,
+     "y": 2
+    }
+   ],
+   "closed": true,
+   "fill": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "A1"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "A2"
+  }
+ ],
+ "func": "bobina",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/coil_polarized~59354f94.json"
+ }
+}

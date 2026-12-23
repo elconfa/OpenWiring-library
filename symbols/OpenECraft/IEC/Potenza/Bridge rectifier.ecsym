@@ -1,0 +1,196 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-f41464524e555e5e",
+ "name": "Bridge rectifier",
+ "letter": "T",
+ "role": "single",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 0,
+     "y": -6
+    },
+    {
+     "x": 6,
+     "y": 0
+    },
+    {
+     "x": 0,
+     "y": 6
+    },
+    {
+     "x": -6,
+     "y": 0
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 3.495,
+     "y": -2.505
+    },
+    {
+     "x": 1.939,
+     "y": -2.929
+    },
+    {
+     "x": 3.071,
+     "y": -4.061
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 2.929,
+   "y1": -1.939,
+   "x2": 4.061,
+   "y2": -3.071
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 3.495,
+     "y": 2.505
+    },
+    {
+     "x": 3.071,
+     "y": 4.061
+    },
+    {
+     "x": 1.939,
+     "y": 2.929
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 4.061,
+   "y1": 3.071,
+   "x2": 2.929,
+   "y2": 1.939
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -2.505,
+     "y": -3.495
+    },
+    {
+     "x": -2.929,
+     "y": -1.939
+    },
+    {
+     "x": -4.061,
+     "y": -3.071
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": -1.939,
+   "y1": -2.929,
+   "x2": -3.071,
+   "y2": -4.061
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -2.505,
+     "y": 3.495
+    },
+    {
+     "x": -4.061,
+     "y": 3.071
+    },
+    {
+     "x": -2.929,
+     "y": 1.939
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": -3.071,
+   "y1": 4.061,
+   "x2": -1.939,
+   "y2": 2.929
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -8,
+   "x2": 0,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 6,
+   "x2": 0,
+   "y2": 8
+  },
+  {
+   "t": "line",
+   "x1": 6,
+   "y1": 0,
+   "x2": 8,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": -8,
+   "y1": 0,
+   "x2": -6,
+   "y2": 0
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -8,
+   "dir": "up",
+   "label": "~1"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 8,
+   "dir": "down",
+   "label": "~2"
+  },
+  {
+   "id": "3",
+   "x": 8,
+   "y": 0,
+   "dir": "right",
+   "label": "+"
+  },
+  {
+   "id": "4",
+   "x": -8,
+   "y": 0,
+   "dir": "left",
+   "label": "-"
+  }
+ ],
+ "func": "alimentatore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/rect_bridge~2d4c0405.json"
+ }
+}

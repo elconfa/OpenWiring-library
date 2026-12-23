@@ -1,0 +1,78 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-e3f796e74070f6da",
+ "name": "Dimmer (installation)",
+ "letter": "S",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -1
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 0,
+   "r": 1
+  },
+  {
+   "t": "line",
+   "x1": 0.7,
+   "y1": -0.7,
+   "x2": 3.2,
+   "y2": -3.2
+  },
+  {
+   "t": "line",
+   "x1": 3.2,
+   "y1": -3.2,
+   "x2": 4,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": -2.6,
+   "y1": 2,
+   "x2": 1.6,
+   "y2": -2.2
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 1.6,
+     "y": -2.2
+    },
+    {
+     "x": 0.6,
+     "y": -1.9
+    },
+    {
+     "x": 1.3,
+     "y": -1.2
+    }
+   ],
+   "closed": true,
+   "fill": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  }
+ ],
+ "func": "interruttore-comando",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/inst_dimmer~840d1ec7.json"
+ }
+}

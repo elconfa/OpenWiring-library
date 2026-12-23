@@ -1,0 +1,188 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-0d5d4091456a2bd5",
+ "name": "PLC card 8 digital inputs",
+ "letter": "A",
+ "role": "single",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -4,
+     "y": -6
+    },
+    {
+     "x": 60,
+     "y": -6
+    },
+    {
+     "x": 60,
+     "y": 6
+    },
+    {
+     "x": -4,
+     "y": 6
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "text",
+   "x": 28,
+   "y": 0.875,
+   "s": "DI 8 x 24 V DC",
+   "size": 2.5,
+   "anchor": "middle"
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -12,
+   "x2": 0,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": -12,
+   "x2": 8,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": -12,
+   "x2": 16,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 24,
+   "y1": -12,
+   "x2": 24,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 32,
+   "y1": -12,
+   "x2": 32,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 40,
+   "y1": -12,
+   "x2": 40,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 48,
+   "y1": -12,
+   "x2": 48,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 56,
+   "y1": -12,
+   "x2": 56,
+   "y2": -6
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 6,
+   "x2": 0,
+   "y2": 12
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 6,
+   "x2": 8,
+   "y2": 12
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -12,
+   "dir": "up",
+   "label": "0"
+  },
+  {
+   "id": "2",
+   "x": 8,
+   "y": -12,
+   "dir": "up",
+   "label": "1"
+  },
+  {
+   "id": "3",
+   "x": 16,
+   "y": -12,
+   "dir": "up",
+   "label": "2"
+  },
+  {
+   "id": "4",
+   "x": 24,
+   "y": -12,
+   "dir": "up",
+   "label": "3"
+  },
+  {
+   "id": "5",
+   "x": 32,
+   "y": -12,
+   "dir": "up",
+   "label": "4"
+  },
+  {
+   "id": "6",
+   "x": 40,
+   "y": -12,
+   "dir": "up",
+   "label": "5"
+  },
+  {
+   "id": "7",
+   "x": 48,
+   "y": -12,
+   "dir": "up",
+   "label": "6"
+  },
+  {
+   "id": "8",
+   "x": 56,
+   "y": -12,
+   "dir": "up",
+   "label": "7"
+  },
+  {
+   "id": "9",
+   "x": 0,
+   "y": 12,
+   "dir": "down",
+   "label": "L+"
+  },
+  {
+   "id": "10",
+   "x": 8,
+   "y": 12,
+   "dir": "down",
+   "label": "M"
+  }
+ ],
+ "func": "plc-modulo",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/plcbox_di8~10316955.json"
+ }
+}

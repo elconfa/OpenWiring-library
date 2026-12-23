@@ -1,0 +1,151 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-bf7e540492568b87",
+ "name": "Through-beam receiver, 3-wire",
+ "letter": "B",
+ "role": "single",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -3,
+     "y": -5
+    },
+    {
+     "x": 8,
+     "y": -5
+    },
+    {
+     "x": 8,
+     "y": 5
+    },
+    {
+     "x": -3,
+     "y": 5
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 1,
+     "y": -3.8
+    },
+    {
+     "x": 2.6,
+     "y": -2.2
+    },
+    {
+     "x": 1,
+     "y": -0.6
+    },
+    {
+     "x": -0.6,
+     "y": -2.2
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": 2.2,
+   "x2": -0.6,
+   "y2": 2.2
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -1,
+     "y": 2.2
+    },
+    {
+     "x": -0.2,
+     "y": 1.84
+    },
+    {
+     "x": -0.2,
+     "y": 2.56
+    }
+   ],
+   "closed": true,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -8,
+   "x2": 0,
+   "y2": -5
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 5,
+   "x2": 0,
+   "y2": 8
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 0,
+   "x2": 12,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 5,
+   "y1": 0,
+   "x2": 6,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 6,
+   "y1": 0,
+   "x2": 7.4,
+   "y2": -1.2
+  },
+  {
+   "t": "line",
+   "x1": 7.4,
+   "y1": 0,
+   "x2": 8,
+   "y2": 0
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -8,
+   "dir": "up",
+   "label": "BN"
+  },
+  {
+   "id": "2",
+   "x": 12,
+   "y": 0,
+   "dir": "right",
+   "label": "BK"
+  },
+  {
+   "id": "3",
+   "x": 0,
+   "y": 8,
+   "dir": "down",
+   "label": "BU"
+  }
+ ],
+ "func": "sensore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/photo_rx3~8a41b8e3.json"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-40b4c074d4dd5e79",
+ "name": "Changeover contact, make before break",
+ "letter": "K",
+ "role": "aux",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 4,
+   "x2": 0,
+   "y2": 2
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": 2.3,
+   "y2": -2.6
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -2
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": -4,
+   "x2": 4,
+   "y2": -2
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": -2,
+   "x2": 1.8,
+   "y2": -2
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 2.392,
+     "y": -0.818
+    },
+    {
+     "x": 2.125,
+     "y": -0.898
+    },
+    {
+     "x": 1.883,
+     "y": -1.037
+    },
+    {
+     "x": 1.681,
+     "y": -1.229
+    },
+    {
+     "x": 1.528,
+     "y": -1.461
+    },
+    {
+     "x": 1.432,
+     "y": -1.723
+    },
+    {
+     "x": 1.4,
+     "y": -2
+    },
+    {
+     "x": 1.432,
+     "y": -2.277
+    },
+    {
+     "x": 1.528,
+     "y": -2.539
+    },
+    {
+     "x": 1.681,
+     "y": -2.771
+    },
+    {
+     "x": 1.883,
+     "y": -2.963
+    },
+    {
+     "x": 2.125,
+     "y": -3.102
+    },
+    {
+     "x": 2.392,
+     "y": -3.182
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "11"
+  },
+  {
+   "id": "2",
+   "x": 4,
+   "y": -4,
+   "dir": "up",
+   "label": "12"
+  },
+  {
+   "id": "3",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "14"
+  }
+ ],
+ "contact": "CO",
+ "func": "contatto-scambio",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/co_mbb~c98ebae6.json"
+ }
+}

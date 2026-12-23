@@ -1,0 +1,91 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-e733e81a36e700b4",
+ "name": "Measuring transducer",
+ "letter": "B",
+ "role": "single",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -3,
+     "y": -1
+    },
+    {
+     "x": 11,
+     "y": -1
+    },
+    {
+     "x": 11,
+     "y": 6
+    },
+    {
+     "x": -3,
+     "y": 6
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": -3,
+   "y1": 6,
+   "x2": 11,
+   "y2": -1
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -1
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": -4,
+   "x2": 8,
+   "y2": -1
+  },
+  {
+   "t": "text",
+   "x": 1,
+   "y": 4.63,
+   "s": "p",
+   "size": 1.8,
+   "anchor": "middle"
+  },
+  {
+   "t": "text",
+   "x": 8,
+   "y": 2.63,
+   "s": "I",
+   "size": 1.8,
+   "anchor": "middle"
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "+"
+  },
+  {
+   "id": "2",
+   "x": 8,
+   "y": -4,
+   "dir": "up",
+   "label": "-"
+  }
+ ],
+ "func": "sensore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/transmitter~c1fdc088.json"
+ }
+}

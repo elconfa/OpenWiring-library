@@ -1,7 +1,7 @@
-name: Articoli di OpenECraft
+name: Articoli e simboli di OpenECraft
 
-# Ogni lunedì (o a mano): gli articoli dei cataloghi di OpenECraft (Apache-2.0) aggiornati in parts/, con la
-# fonte di ogni articolo. Le modifiche arrivano come pull request, con le differenze, da approvare.
+# Ogni lunedì (o a mano): gli articoli dei cataloghi e i simboli di OpenECraft (Apache-2.0) aggiornati in parts/
+# e symbols/OpenECraft/, con la fonte di ogni file. Le modifiche arrivano come pull request, con le differenze, da approvare.
 on:
   schedule:
     - cron: '17 5 * * 1'
@@ -24,20 +24,20 @@ jobs:
       - name: Cataloghi di OpenECraft
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nilres/OpenECraft.git ../oec
-          git -C ../oec sparse-checkout set crates/openecraft-parts/catalogs
+          git -C ../oec sparse-checkout set crates/openecraft-parts/catalogs crates/openecraft-model/library
           echo "OEC=$(git -C ../oec rev-parse HEAD)" >> "$GITHUB_ENV"
-      - run: node scripts/import-openecraft.mjs ../oec/crates/openecraft-parts/catalogs "$OEC" | tee out.txt
+      - run: node scripts/import-openecraft.mjs ../oec "$OEC" | tee out.txt
       - run: node scripts/validate.mjs
       - name: Pull request
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain parts)" ]; then echo "Nessuna modifica"; exit 0; fi
+          if [ -z "$(git status --porcelain parts symbols)" ]; then echo "Nessuna modifica"; exit 0; fi
           branch="openecraft/sync"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add -A parts
+          git add -A parts symbols
           git commit -q -m "Articoli di OpenECraft (${OEC:0:7})" -m "$(cat out.txt)"
           git push -f origin "$branch"
           node scripts/diff.mjs origin/main HEAD --report diff.md

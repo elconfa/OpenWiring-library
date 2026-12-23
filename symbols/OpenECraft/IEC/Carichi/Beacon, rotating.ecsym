@@ -1,0 +1,142 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-a47fe53c572f24ff",
+ "name": "Beacon, rotating",
+ "letter": "P",
+ "role": "single",
+ "prims": [
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 0,
+   "r": 2.5
+  },
+  {
+   "t": "line",
+   "x1": -1.768,
+   "y1": -1.768,
+   "x2": 1.768,
+   "y2": 1.768
+  },
+  {
+   "t": "line",
+   "x1": -1.768,
+   "y1": 1.768,
+   "x2": 1.768,
+   "y2": -1.768
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -2.5
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2.5,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -3.383,
+     "y": -1.231
+    },
+    {
+     "x": -3.091,
+     "y": -1.845
+    },
+    {
+     "x": -2.689,
+     "y": -2.393
+    },
+    {
+     "x": -2.192,
+     "y": -2.856
+    },
+    {
+     "x": -1.616,
+     "y": -3.217
+    },
+    {
+     "x": -0.982,
+     "y": -3.463
+    },
+    {
+     "x": -0.314,
+     "y": -3.586
+    },
+    {
+     "x": 0.366,
+     "y": -3.581
+    },
+    {
+     "x": 1.032,
+     "y": -3.449
+    },
+    {
+     "x": 1.662,
+     "y": -3.193
+    },
+    {
+     "x": 2.233,
+     "y": -2.824
+    },
+    {
+     "x": 2.724,
+     "y": -2.354
+    },
+    {
+     "x": 3.118,
+     "y": -1.8
+    }
+   ]
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 3.4,
+     "y": -1.6
+    },
+    {
+     "x": 2.586,
+     "y": -2.207
+    },
+    {
+     "x": 3.315,
+     "y": -2.612
+    }
+   ],
+   "closed": true,
+   "fill": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "X1"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "X2"
+  }
+ ],
+ "func": "lampada-spia",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/beacon~8a62e967.json"
+ }
+}

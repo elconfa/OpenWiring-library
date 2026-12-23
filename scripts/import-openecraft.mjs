@@ -1,7 +1,9 @@
-// Articoli dei cataloghi di OpenECraft (github.com/nilres/OpenECraft, crates/openecraft-parts/catalogs, licenza
-// Apache-2.0) nella cartella parts/, come file .ecpart con la loro licenza e la fonte esatta (community.upstream):
-// così l'app li trova nella libreria della comunità insieme agli articoli degli utenti.
-//   node scripts/import-openecraft.mjs <cartella catalogs di OpenECraft> <commit>
+// Articoli dei cataloghi di OpenECraft (github.com/nilres/OpenECraft, crates/openecraft-parts/catalogs) e simboli
+// della loro libreria (crates/openecraft-model/library/<norma>/symbol), licenza MIT o Apache-2.0, in parts/ e in
+// symbols/OpenECraft/<norma>/<categoria>/, con la licenza e la fonte esatta di ogni file (community.upstream):
+// così l'app li trova nella libreria della comunità insieme a quelli degli utenti.
+//   node scripts/import-openecraft.mjs <cartella del repository OpenECraft> <commit>
+// I simboli si convertono con scripts/oec-symbols.mjs, generato da src/io/openecraftSymbolsCore.ts dell'app.
 // Un articolo con lo stesso produttore e codice di uno degli utenti non si importa (vale quello degli utenti);
 // gli articoli importati prima e spariti dai cataloghi si tolgono. Il flusso openecraft.yml lo fa ogni settimana.
 import { createHash } from 'node:crypto';
@@ -9,6 +11,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, wri
 import { join, relative, dirname } from 'node:path';
 import { fileProblems, fileText, safeName } from './lib.mjs';
 import { listFiles } from './validate.mjs';
+import { isOpenEcraftSymbol, symbolFromOpenEcraft, OEC_CATEGORIES, OEC_STANDARDS } from './oec-symbols.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 export const UPSTREAM = 'https://github.com/nilres/OpenECraft';
@@ -124,10 +127,45 @@ export function importOpenEcraft(dir, commit) {
   return { written: written.size, skipped, removed, problems };
 }
 
+/** Simboli della libreria di OpenECraft in symbols/OpenECraft/<norma>/<categoria>/ */
+export function importOpenEcraftSymbols(dir, commit) {
+  const before = listFiles('symbols').filter(rel => rel.startsWith('symbols/OpenECraft/'));
+  const written = new Set(), problems = [];
+  for (const std of readdirSync(dir).filter(n => existsSync(join(dir, n, 'symbol'))).sort()) {
+    for (const file of walk(join(dir, std, 'symbol')).sort()) {
+      let env;
+      try { env = JSON.parse(readFileSync(file, 'utf8')); } catch { continue; }
+      if (!isOpenEcraftSymbol(env)) continue;
+      const { id: _id, category: _c, source: _s, ...sym } = symbolFromOpenEcraft(env, '');
+      const key = `${env.standard ?? std}/${env.item.key ?? env.key ?? env.item.name}`;
+      const upstream = `${UPSTREAM}/blob/${commit}/crates/openecraft-model/library/${std}/symbol/${relative(join(dir, std, 'symbol'), file).split('\\').join('/')}`.replace(/ /g, '%20');
+      const data = {
+        format: 'elettrocad-simbolo', version: 1, id: `comm:oec-${createHash('sha256').update(`symbol/${key}`).digest('hex').slice(0, 16)}`,
+        ...sym, community: { author: AUTHOR, license: 'Apache-2.0', upstream },
+      };
+      const folder = `symbols/OpenECraft/${safeName(OEC_STANDARDS[std] ?? std, 'Varie')}/${safeName(OEC_CATEGORIES[env.item.category] ?? 'Varie', 'Varie')}`;
+      let rel = `${folder}/${safeName(sym.name, 'simbolo')}.ecsym`;
+      if (written.has(rel.toLowerCase())) rel = `${folder}/${safeName(`${sym.name} (${env.item.key ?? env.key})`, 'simbolo')}.ecsym`;
+      const t = fileText(data);
+      const pr = fileProblems(rel, t);
+      if (pr.length) { problems.push(`${rel}: ${pr.join('; ')}`); continue; }
+      mkdirSync(join(ROOT, dirname(rel)), { recursive: true });
+      writeFileSync(join(ROOT, rel), t);
+      written.add(rel.toLowerCase());
+    }
+  }
+  const removed = before.filter(rel => !written.has(rel.toLowerCase()));
+  for (const rel of removed) rmSync(join(ROOT, rel));
+  return { written: written.size, removed, problems };
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const [dir, commit] = process.argv.slice(2);
-  if (!dir || !commit) { console.error('uso: node scripts/import-openecraft.mjs <cartella catalogs> <commit>'); process.exit(2); }
-  const r = importOpenEcraft(dir, commit);
+  const [root, commit] = process.argv.slice(2);
+  if (!root || !commit) { console.error('uso: node scripts/import-openecraft.mjs <cartella del repository OpenECraft> <commit>'); process.exit(2); }
+  const r = importOpenEcraft(join(root, 'crates/openecraft-parts/catalogs'), commit);
   console.log(`${r.written} articoli di OpenECraft (${commit.slice(0, 7)}); ${r.skipped.length} saltati (già tra quelli degli utenti o doppi); ${r.removed.length} tolti`);
-  if (r.problems.length) { console.error(r.problems.join('\n')); process.exit(1); }
+  const s = importOpenEcraftSymbols(join(root, 'crates/openecraft-model/library'), commit);
+  console.log(`${s.written} simboli di OpenECraft; ${s.removed.length} tolti`);
+  const problems = [...r.problems, ...s.problems];
+  if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 }

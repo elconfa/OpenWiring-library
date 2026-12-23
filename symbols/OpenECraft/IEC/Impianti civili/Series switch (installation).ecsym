@@ -1,0 +1,66 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-5f9783af78eacc82",
+ "name": "Series switch (installation)",
+ "letter": "S",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -1
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 0,
+   "r": 1
+  },
+  {
+   "t": "line",
+   "x1": 0.7,
+   "y1": -0.7,
+   "x2": 3.2,
+   "y2": -3.2
+  },
+  {
+   "t": "line",
+   "x1": 3.2,
+   "y1": -3.2,
+   "x2": 4,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": 0.95,
+   "y1": -0.3,
+   "x2": 3.8,
+   "y2": -1.6
+  },
+  {
+   "t": "line",
+   "x1": 3.8,
+   "y1": -1.6,
+   "x2": 4.4,
+   "y2": -0.8
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  }
+ ],
+ "func": "interruttore-comando",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/inst_switch_series~f6b4f2e4.json"
+ }
+}

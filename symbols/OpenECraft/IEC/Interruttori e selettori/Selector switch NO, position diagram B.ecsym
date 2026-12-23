@@ -1,0 +1,103 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-2154b811bebe719e",
+ "name": "Selector switch NO, position diagram B",
+ "letter": "S",
+ "role": "single",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -2
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": -2,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": -0.9,
+   "y1": 0,
+   "x2": -5,
+   "y2": 0,
+   "dash": true
+  },
+  {
+   "t": "line",
+   "x1": -5,
+   "y1": -1.5,
+   "x2": -5,
+   "y2": 1.5
+  },
+  {
+   "t": "line",
+   "x1": -5,
+   "y1": -1.5,
+   "x2": -4,
+   "y2": -1.5
+  },
+  {
+   "t": "line",
+   "x1": -5,
+   "y1": 1.5,
+   "x2": -6,
+   "y2": 1.5
+  },
+  {
+   "t": "line",
+   "x1": -6,
+   "y1": -2.5,
+   "x2": -6.752,
+   "y2": -4.567
+  },
+  {
+   "t": "circle",
+   "cx": -6.889,
+   "cy": -4.943,
+   "r": 0.35,
+   "fill": true
+  },
+  {
+   "t": "line",
+   "x1": -6,
+   "y1": -2.5,
+   "x2": -5.248,
+   "y2": -4.567
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "right",
+   "label": "13"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "14"
+  }
+ ],
+ "func": "selettore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/sel_no_pb~7f8cbdcf.json"
+ }
+}

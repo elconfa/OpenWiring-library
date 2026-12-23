@@ -1,0 +1,153 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-0564e4501eb23aa7",
+ "name": "Control valve",
+ "letter": "QN",
+ "role": "single",
+ "prims": [
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -4,
+     "y": -2.5
+    },
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": -4,
+     "y": 2.5
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": 4,
+     "y": -2.5
+    },
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 4,
+     "y": 2.5
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "line",
+   "x1": -8,
+   "y1": 0,
+   "x2": -4,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 4,
+   "y1": 0,
+   "x2": 8,
+   "y2": 0
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 0,
+   "x2": 0,
+   "y2": -4
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -2.5,
+     "y": -4
+    },
+    {
+     "x": -2.415,
+     "y": -4.647
+    },
+    {
+     "x": -2.165,
+     "y": -5.25
+    },
+    {
+     "x": -1.768,
+     "y": -5.768
+    },
+    {
+     "x": -1.25,
+     "y": -6.165
+    },
+    {
+     "x": -0.647,
+     "y": -6.415
+    },
+    {
+     "x": 0,
+     "y": -6.5
+    },
+    {
+     "x": 0.647,
+     "y": -6.415
+    },
+    {
+     "x": 1.25,
+     "y": -6.165
+    },
+    {
+     "x": 1.768,
+     "y": -5.768
+    },
+    {
+     "x": 2.165,
+     "y": -5.25
+    },
+    {
+     "x": 2.415,
+     "y": -4.647
+    },
+    {
+     "x": 2.5,
+     "y": -4
+    }
+   ]
+  },
+  {
+   "t": "line",
+   "x1": -2.5,
+   "y1": -4,
+   "x2": 2.5,
+   "y2": -4
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": -8,
+   "y": 0,
+   "dir": "left",
+   "label": "1"
+  },
+  {
+   "id": "2",
+   "x": 8,
+   "y": 0,
+   "dir": "right",
+   "label": "2"
+  }
+ ],
+ "func": "pneumatica",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/pid_control_valve~771a85e1.json"
+ }
+}

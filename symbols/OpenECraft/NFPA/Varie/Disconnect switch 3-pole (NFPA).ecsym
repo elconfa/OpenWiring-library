@@ -1,0 +1,167 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-5b4692751392a86a",
+ "name": "Disconnect switch 3-pole (NFPA)",
+ "letter": "Q",
+ "role": "main",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -3.1
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": -2.5,
+   "r": 0.6
+  },
+  {
+   "t": "circle",
+   "cx": 0,
+   "cy": 2.5,
+   "r": 0.6
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 3.1,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": 0.5,
+   "y1": 2,
+   "x2": -2,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": -4,
+   "x2": 8,
+   "y2": -3.1
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": -2.5,
+   "r": 0.6
+  },
+  {
+   "t": "circle",
+   "cx": 8,
+   "cy": 2.5,
+   "r": 0.6
+  },
+  {
+   "t": "line",
+   "x1": 8,
+   "y1": 3.1,
+   "x2": 8,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": 8.5,
+   "y1": 2,
+   "x2": 6,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": -4,
+   "x2": 16,
+   "y2": -3.1
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": -2.5,
+   "r": 0.6
+  },
+  {
+   "t": "circle",
+   "cx": 16,
+   "cy": 2.5,
+   "r": 0.6
+  },
+  {
+   "t": "line",
+   "x1": 16,
+   "y1": 3.1,
+   "x2": 16,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": 16.5,
+   "y1": 2,
+   "x2": 14,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": -1.2,
+   "y1": 0,
+   "x2": 14.8,
+   "y2": 0,
+   "dash": true
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "1"
+  },
+  {
+   "id": "2",
+   "x": 8,
+   "y": -4,
+   "dir": "up",
+   "label": "3"
+  },
+  {
+   "id": "3",
+   "x": 16,
+   "y": -4,
+   "dir": "up",
+   "label": "5"
+  },
+  {
+   "id": "4",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "2"
+  },
+  {
+   "id": "5",
+   "x": 8,
+   "y": 4,
+   "dir": "down",
+   "label": "4"
+  },
+  {
+   "id": "6",
+   "x": 16,
+   "y": 4,
+   "dir": "down",
+   "label": "6"
+  }
+ ],
+ "func": "sezionatore",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/nfpa/symbol/disc3~6abcff32.json"
+ }
+}
