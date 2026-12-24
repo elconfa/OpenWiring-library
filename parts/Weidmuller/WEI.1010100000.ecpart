@@ -7,8 +7,8 @@
  "orderNr": "1010100000",
  "manufacturer": "Weidmüller",
  "descr1": "PE terminal WPE 4, screw, 4 mm², green-yellow",
- "descr2": "PE terminal",
  "productGroup": "Terminals",
+ "subGroup": "PE terminal",
  "functionTemplates": [],
  "terminal": {
   "levels": 1

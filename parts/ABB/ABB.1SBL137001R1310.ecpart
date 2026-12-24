@@ -7,8 +7,11 @@
  "orderNr": "1SBL137001R1310",
  "manufacturer": "ABB",
  "descr1": "Contactor AF09-30-10-13, AC-3 9 A / 4 kW / 400 V, coil 100 - 250 V AC/DC, 1 NO",
- "descr2": "Power contactor · 100 - 250 V AC/DC · 9 A (AC-3)",
  "productGroup": "Relays, contactors",
+ "subGroup": "Power contactor",
+ "voltage": "100 - 250 V AC/DC",
+ "current": "9 A (AC-3)",
+ "power": "4 kW / 400 V",
  "functionTemplates": [
   {
    "pos": 1,

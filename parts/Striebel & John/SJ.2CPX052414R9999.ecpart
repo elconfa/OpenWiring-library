@@ -7,8 +7,8 @@
  "orderNr": "2CPX052414R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Installation set for the escutcheons TZ507 / TZ508 and the handles TZ503 - TZ506 in ComfortLine A doors",
- "descr2": "Lock",
  "productGroup": "Mounting",
+ "subGroup": "Lock",
  "functionTemplates": [],
  "docs": [
   {

@@ -7,8 +7,8 @@
  "orderNr": "2CPX052383R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Sheet steel door with ventilation openings for ComfortLine A cabinets, 2 field widths, 7 rows, with lock (cabinet IP30)",
- "descr2": "Door",
  "productGroup": "Mounting",
+ "subGroup": "Door",
  "functionTemplates": [],
  "docs": [
   {

@@ -7,8 +7,8 @@
  "orderNr": "2CPX041461R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Vertical EDF profile rail for 7 rows, mounted in the cabinet in the factory",
- "descr2": "EDF profile",
  "productGroup": "Mounting",
+ "subGroup": "EDF profile",
  "functionTemplates": [],
  "docs": [
   {

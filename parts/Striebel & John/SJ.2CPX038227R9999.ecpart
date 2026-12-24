@@ -7,8 +7,8 @@
  "orderNr": "2CPX038227R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Document pocket DIN A4, self-adhesive, with reinforced back",
- "descr2": "Document holder",
  "productGroup": "Mounting",
+ "subGroup": "Document holder",
  "functionTemplates": [],
  "docs": [
   {

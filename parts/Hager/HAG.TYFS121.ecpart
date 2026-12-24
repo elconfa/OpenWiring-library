@@ -7,8 +7,8 @@
  "orderNr": "TYFS121",
  "manufacturer": "Hager",
  "descr1": "KNX/IP router Secure, 24 V auxiliary supply, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "width": 18,
  "functionTemplates": [
   {

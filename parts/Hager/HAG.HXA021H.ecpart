@@ -7,8 +7,9 @@
  "orderNr": "HXA021H",
  "manufacturer": "Hager",
  "descr1": "Auxiliary switch 1 CO, 250 V AC, for x160 / P160 / x250 / P250 / x630 / P630",
- "descr2": "Auxiliary switch · 250 V AC",
  "productGroup": "Safety devices",
+ "subGroup": "Auxiliary switch",
+ "voltage": "250 V AC",
  "functionTemplates": [
   {
    "pos": 1,

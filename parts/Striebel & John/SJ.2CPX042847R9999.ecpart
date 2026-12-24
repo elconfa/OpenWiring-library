@@ -7,8 +7,8 @@
  "orderNr": "2CPX042847R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Horizontal EDF profile rail, 2 field widths, 500 mm, fields divided upwards or downwards",
- "descr2": "EDF profile",
  "productGroup": "Mounting",
+ "subGroup": "EDF profile",
  "functionTemplates": [],
  "docs": [
   {

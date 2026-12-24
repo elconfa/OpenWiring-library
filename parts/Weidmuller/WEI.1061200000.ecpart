@@ -7,8 +7,8 @@
  "orderNr": "1061200000",
  "manufacturer": "Weidmüller",
  "descr1": "End bracket WEW 35/2 for mounting rail TS 35",
- "descr2": "End bracket",
  "productGroup": "Terminals",
+ "subGroup": "End bracket",
  "functionTemplates": [],
  "docs": [
   {

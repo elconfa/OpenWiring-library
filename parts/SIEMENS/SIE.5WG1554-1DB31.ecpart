@@ -7,8 +7,10 @@
  "orderNr": "5WG1554-1DB31",
  "manufacturer": "Siemens",
  "descr1": "KNX universal dimmer 4-fold, R/L/C and LED loads, 300 VA per channel, channels can be bundled, DIN rail",
- "descr2": "KNX actuator · 230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "power": "4 x 300 VA, 1000 VA bundled",
  "width": 144,
  "functionTemplates": [
   {

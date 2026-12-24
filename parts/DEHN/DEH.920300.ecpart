@@ -7,8 +7,8 @@
  "orderNr": "920300",
  "manufacturer": "DEHN",
  "descr1": "Base part BLITZDUCTOR XT BXT BAS for protection modules, 4 cores",
- "descr2": "Accessories",
  "productGroup": "Safety devices",
+ "subGroup": "Accessories",
  "functionTemplates": [],
  "community": {
   "author": "OpenECraft contributors",

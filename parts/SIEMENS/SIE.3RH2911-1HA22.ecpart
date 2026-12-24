@@ -7,8 +7,8 @@
  "orderNr": "3RH2911-1HA22",
  "manufacturer": "Siemens",
  "descr1": "Auxiliary switch block 2 NO + 2 NC, front mounting, for contactors size S00 - S3",
- "descr2": "Auxiliary contact block",
  "productGroup": "Relays, contactors",
+ "subGroup": "Auxiliary contact block",
  "functionTemplates": [
   {
    "pos": 1,

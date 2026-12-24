@@ -7,8 +7,8 @@
  "orderNr": "LVZVA-V",
  "manufacturer": "Hager",
  "descr1": "Aluminium terminal set for NH1 - NH3 fuse switch disconnector strips, sector and round conductors up to 240 mm²",
- "descr2": "Accessories",
  "productGroup": "Terminals",
+ "subGroup": "Accessories",
  "functionTemplates": [],
  "docs": [
   {

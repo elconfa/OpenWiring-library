@@ -7,8 +7,8 @@
  "orderNr": "2CPX037800R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Combination set with D02 fuse bases on busbars, 100 A, 2 rows, 1 field width",
- "descr2": "Combination set",
  "productGroup": "Mounting",
+ "subGroup": "Combination set",
  "functionTemplates": [],
  "docs": [
   {

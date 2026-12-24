@@ -6,8 +6,8 @@
  "typeNr": "CD-LID 25 GY",
  "manufacturer": "Weidmüller",
  "descr1": "Cover CD-LID 25 GY for wiring ducts 25 mm wide, grey",
- "descr2": "Accessories",
  "productGroup": "Mounting",
+ "subGroup": "Accessories",
  "functionTemplates": [],
  "community": {
   "author": "OpenECraft contributors",

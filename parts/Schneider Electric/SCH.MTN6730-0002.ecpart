@@ -7,8 +7,9 @@
  "orderNr": "MTN6730-0002",
  "manufacturer": "Schneider Electric",
  "descr1": "SpaceLogic KNX valve drive controller 6-fold for 230 V or 24 V AC drives, 6 room controllers, DIN rail",
- "descr2": "KNX actuator · 24 / 230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "24 / 230 V AC",
  "functionTemplates": [
   {
    "pos": 1,

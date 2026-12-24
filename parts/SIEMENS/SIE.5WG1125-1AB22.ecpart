@@ -7,8 +7,10 @@
  "orderNr": "5WG1125-1AB22",
  "manufacturer": "Siemens",
  "descr1": "KNX power supply 640 mA, DC 29 V, with choke, additional output without choke, DIN rail",
- "descr2": "Power supply · 230 V AC · 640 mA",
  "productGroup": "Power supplies, transformers",
+ "subGroup": "Power supply",
+ "voltage": "230 V AC",
+ "current": "640 mA",
  "width": 72,
  "functionTemplates": [
   {

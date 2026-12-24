@@ -7,8 +7,10 @@
  "orderNr": "1469480000",
  "manufacturer": "Weidmüller",
  "descr1": "Power supply PRO ECO 120W 24V 5A, 1-phase input, 24 V DC / 5 A",
- "descr2": "Power supply · 24 V DC · 5 A",
  "productGroup": "Power supplies, transformers",
+ "subGroup": "Power supply",
+ "voltage": "24 V DC",
+ "current": "5 A",
  "functionTemplates": [
   {
    "pos": 1,

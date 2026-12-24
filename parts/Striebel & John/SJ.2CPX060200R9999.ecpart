@@ -7,8 +7,8 @@
  "orderNr": "2CPX060200R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Labelling strip, 1 field width",
- "descr2": "Labelling",
  "productGroup": "Mounting",
+ "subGroup": "Labelling",
  "functionTemplates": [],
  "docs": [
   {

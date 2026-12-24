@@ -7,8 +7,10 @@
  "orderNr": "390041SR",
  "manufacturer": "Jung",
  "descr1": "KNX LED universal dimming actuator 4-gang Secure, 4 x 225 W, DIN rail",
- "descr2": "KNX actuator · 230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "power": "4 x 225 W, 1 x 855 W",
  "width": 72,
  "functionTemplates": [
   {

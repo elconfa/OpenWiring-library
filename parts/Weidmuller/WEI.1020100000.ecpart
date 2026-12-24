@@ -7,8 +7,8 @@
  "orderNr": "1020100000",
  "manufacturer": "Weidmüller",
  "descr1": "Feed-through terminal WDU 4, screw, 4 mm², beige",
- "descr2": "Feed-through terminal",
  "productGroup": "Terminals",
+ "subGroup": "Feed-through terminal",
  "functionTemplates": [],
  "terminal": {
   "levels": 1

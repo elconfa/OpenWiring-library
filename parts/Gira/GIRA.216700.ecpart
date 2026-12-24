@@ -7,8 +7,8 @@
  "orderNr": "216700",
  "manufacturer": "Gira",
  "descr1": "KNX IP router, DC 24-30 V auxiliary supply, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "width": 36,
  "functionTemplates": [
   {

@@ -7,8 +7,8 @@
  "orderNr": "2CPX052468R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Busbar corner connector for ComfortLine A cabinets, 250 A",
- "descr2": "Busbar connector",
  "productGroup": "Mounting",
+ "subGroup": "Busbar connector",
  "functionTemplates": [],
  "docs": [
   {

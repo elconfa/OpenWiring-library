@@ -7,8 +7,8 @@
  "orderNr": "2CPX064984R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Adapter for the Quick plug-in terminal ZK50B on a mounting rail",
- "descr2": "N/PE terminals",
  "productGroup": "Mounting",
+ "subGroup": "N/PE terminals",
  "functionTemplates": [],
  "docs": [
   {

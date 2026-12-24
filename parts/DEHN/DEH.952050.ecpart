@@ -7,8 +7,8 @@
  "orderNr": "952050",
  "manufacturer": "DEHN",
  "descr1": "Spare protection module DEHNguard DG MOD NPE, N-PE spark gap",
- "descr2": "Accessories",
  "productGroup": "Safety devices",
+ "subGroup": "Accessories",
  "functionTemplates": [],
  "community": {
   "author": "OpenECraft contributors",

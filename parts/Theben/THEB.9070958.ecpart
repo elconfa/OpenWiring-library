@@ -7,8 +7,10 @@
  "orderNr": "9070958",
  "manufacturer": "Theben",
  "descr1": "KNX power supply 640 mA with additional 30 V DC output, DIN rail",
- "descr2": "Power supply · 230-240 V AC · 640 mA",
  "productGroup": "Power supplies, transformers",
+ "subGroup": "Power supply",
+ "voltage": "230-240 V AC",
+ "current": "640 mA",
  "width": 72,
  "functionTemplates": [
   {

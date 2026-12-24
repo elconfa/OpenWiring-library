@@ -7,8 +7,8 @@
  "orderNr": "1020080000",
  "manufacturer": "Weidmüller",
  "descr1": "Feed-through terminal WDU 2.5 BL, screw, 2.5 mm², blue",
- "descr2": "N terminal",
  "productGroup": "Terminals",
+ "subGroup": "N terminal",
  "functionTemplates": [],
  "terminal": {
   "levels": 1

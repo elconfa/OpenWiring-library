@@ -7,8 +7,8 @@
  "orderNr": "2CPX037826R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Combination set for moulded case circuit breakers Tmax XT1 / XT3, 2 rows, 1 field width",
- "descr2": "Combination set",
  "productGroup": "Mounting",
+ "subGroup": "Combination set",
  "functionTemplates": [],
  "docs": [
   {

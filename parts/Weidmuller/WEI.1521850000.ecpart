@@ -7,8 +7,8 @@
  "orderNr": "1521850000",
  "manufacturer": "Weidmüller",
  "descr1": "Feed-through terminal A2C 2.5, push-in, 2.5 mm², dark beige",
- "descr2": "Feed-through terminal",
  "productGroup": "Terminals",
+ "subGroup": "Feed-through terminal",
  "functionTemplates": [],
  "terminal": {
   "levels": 1

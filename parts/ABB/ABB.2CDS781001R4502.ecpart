@@ -7,8 +7,10 @@
  "orderNr": "2CDS781001R4502",
  "manufacturer": "ABB",
  "descr1": "Selective main circuit breaker S750, 3x1-pole block, characteristic E, 50 A, 25 kA, for 40 mm busbar system",
- "descr2": "Selective main circuit breaker · 230/400 V AC · 50 A",
  "productGroup": "Safety devices",
+ "subGroup": "Selective main circuit breaker",
+ "voltage": "230/400 V AC",
+ "current": "50 A",
  "functionTemplates": [
   {
    "pos": 1,

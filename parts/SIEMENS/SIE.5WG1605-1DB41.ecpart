@@ -7,8 +7,10 @@
  "orderNr": "5WG1605-1DB41",
  "manufacturer": "Siemens",
  "descr1": "KNX heating actuator 6-fold for thermal drives, AC 24-230 V, with 6 room controllers, DIN rail",
- "descr2": "KNX actuator · 24-230 V AC · 0.5 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "24-230 V AC",
+ "current": "0.5 A",
  "width": 72,
  "functionTemplates": [
   {

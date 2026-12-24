@@ -7,8 +7,10 @@
  "orderNr": "1469490000",
  "manufacturer": "Weidmüller",
  "descr1": "Power supply PRO ECO 240W 24V 10A, 1-phase input, 24 V DC / 10 A",
- "descr2": "Power supply · 24 V DC · 10 A",
  "productGroup": "Power supplies, transformers",
+ "subGroup": "Power supply",
+ "voltage": "24 V DC",
+ "current": "10 A",
  "functionTemplates": [
   {
    "pos": 1,

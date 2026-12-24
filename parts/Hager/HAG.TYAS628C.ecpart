@@ -7,8 +7,10 @@
  "orderNr": "TYAS628C",
  "manufacturer": "Hager",
  "descr1": "KNX output device for 8 shutters / blinds 230 V AC, 6 A, DIN rail",
- "descr2": "KNX actuator · 230 V AC · 6 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "6 A",
  "width": 108,
  "functionTemplates": [
   {

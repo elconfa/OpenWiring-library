@@ -7,8 +7,8 @@
  "orderNr": "2CPX052555R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Tamper protection for the cable entry flange CZF1",
- "descr2": "Cable entry",
  "productGroup": "Mounting",
+ "subGroup": "Cable entry",
  "functionTemplates": [],
  "docs": [
   {

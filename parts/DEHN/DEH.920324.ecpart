@@ -7,8 +7,9 @@
  "orderNr": "920324",
  "manufacturer": "DEHN",
  "descr1": "Surge protection module BLITZDUCTOR XT BXT ML4 BD 24, 4 cores, 24 V, for balanced data lines",
- "descr2": "Surge protection · 24 V",
  "productGroup": "Safety devices",
+ "subGroup": "Surge protection",
+ "voltage": "24 V",
  "functionTemplates": [
   {
    "pos": 1,

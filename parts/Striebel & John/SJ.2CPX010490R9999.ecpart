@@ -7,8 +7,8 @@
  "orderNr": "2CPX010490R9999",
  "manufacturer": "Striebel & John",
  "descr1": "T-handle without lock",
- "descr2": "Door handle",
  "productGroup": "Mounting",
+ "subGroup": "Door handle",
  "functionTemplates": [],
  "docs": [
   {

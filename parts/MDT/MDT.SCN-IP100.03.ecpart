@@ -7,8 +7,8 @@
  "orderNr": "SCN-IP100.03",
  "manufacturer": "MDT",
  "descr1": "KNX IP router with secure, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "functionTemplates": [
   {
    "pos": 1,

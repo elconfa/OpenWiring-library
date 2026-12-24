@@ -7,8 +7,8 @@
  "orderNr": "EL9011",
  "manufacturer": "Beckhoff",
  "descr1": "Bus end cover for EtherCAT terminals",
- "descr2": "Accessories",
  "productGroup": "PLC",
+ "subGroup": "Accessories",
  "functionTemplates": [],
  "docs": [
   {

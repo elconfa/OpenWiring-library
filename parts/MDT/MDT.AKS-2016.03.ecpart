@@ -7,8 +7,10 @@
  "orderNr": "AKS-2016.03",
  "manufacturer": "MDT",
  "descr1": "KNX switch actuator 20-fold, 16 A, 230 V AC, C-load, DIN rail",
- "descr2": "KNX actuator · 230 V AC · 16 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "16 A",
  "functionTemplates": [
   {
    "pos": 1,

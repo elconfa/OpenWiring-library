@@ -7,8 +7,8 @@
  "orderNr": "1521680000",
  "manufacturer": "Weidmüller",
  "descr1": "PE terminal A2C 2.5 PE, push-in, 2.5 mm², green-yellow",
- "descr2": "PE terminal",
  "productGroup": "Terminals",
+ "subGroup": "PE terminal",
  "functionTemplates": [],
  "terminal": {
   "levels": 1

@@ -7,8 +7,11 @@
  "orderNr": "1SBL157001R1310",
  "manufacturer": "ABB",
  "descr1": "Contactor AF12-30-10-13, AC-3 12 A / 5.5 kW / 400 V, coil 100 - 250 V AC/DC, 1 NO",
- "descr2": "Power contactor · 100 - 250 V AC/DC · 12 A (AC-3)",
  "productGroup": "Relays, contactors",
+ "subGroup": "Power contactor",
+ "voltage": "100 - 250 V AC/DC",
+ "current": "12 A (AC-3)",
+ "power": "5.5 kW / 400 V",
  "functionTemplates": [
   {
    "pos": 1,

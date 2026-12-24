@@ -7,8 +7,10 @@
  "orderNr": "4940255",
  "manufacturer": "Theben",
  "descr1": "KNX blind actuator 8-channel FIX2, potential-free up / down contacts, 6 A, DIN rail",
- "descr2": "KNX actuator · 110-240 V AC · 6 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "110-240 V AC",
+ "current": "6 A",
  "width": 144,
  "functionTemplates": [
   {

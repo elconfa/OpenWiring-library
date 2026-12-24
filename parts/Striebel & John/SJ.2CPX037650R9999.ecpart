@@ -7,8 +7,8 @@
  "orderNr": "2CPX037650R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Blind panel with touch protection, for 40 mm busbars and terminal blocks, 2 field widths, 7 rows, 1050 x 500 mm",
- "descr2": "Blind panel",
  "productGroup": "Mounting",
+ "subGroup": "Blind panel",
  "functionTemplates": [],
  "docs": [
   {

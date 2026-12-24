@@ -7,8 +7,9 @@
  "orderNr": "212600",
  "manufacturer": "Gira",
  "descr1": "KNX binary input 6-gang 10-230 V AC/DC, DIN rail",
- "descr2": "KNX sensor · 10-230 V AC/DC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "10-230 V AC/DC",
  "width": 36,
  "functionTemplates": [
   {

@@ -7,8 +7,8 @@
  "orderNr": "2CPX052493R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Feed-in flange for the feed-in housings, for cable diameters of 16 - 52 mm, 2 knock-outs PG16",
- "descr2": "Feed-in housing",
  "productGroup": "Mounting",
+ "subGroup": "Feed-in housing",
  "functionTemplates": [],
  "docs": [
   {

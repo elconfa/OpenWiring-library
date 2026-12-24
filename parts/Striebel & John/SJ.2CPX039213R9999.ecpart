@@ -7,8 +7,8 @@
  "orderNr": "2CPX039213R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Vertical EDF profile rail for 7 rows, 1050 mm, kit, for CombiLine N modules up to 400 A",
- "descr2": "EDF profile",
  "productGroup": "Mounting",
+ "subGroup": "EDF profile",
  "functionTemplates": [],
  "docs": [
   {

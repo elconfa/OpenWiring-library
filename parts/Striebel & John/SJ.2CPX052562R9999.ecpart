@@ -7,8 +7,8 @@
  "orderNr": "2CPX052562R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Extension of the carrier ZK19 by 13 units",
- "descr2": "N/PE terminals",
  "productGroup": "Mounting",
+ "subGroup": "N/PE terminals",
  "functionTemplates": [],
  "docs": [
   {

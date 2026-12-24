@@ -7,8 +7,8 @@
  "orderNr": "5WG1146-1AB03",
  "manufacturer": "Siemens",
  "descr1": "KNX IP router Secure, PoE or external 24 V AC/DC, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "functionTemplates": [
   {
    "pos": 1,

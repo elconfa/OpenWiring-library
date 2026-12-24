@@ -7,8 +7,8 @@
  "orderNr": "2CPX054508R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Rod guides for the rod lock of ComfortLine A cabinets, 2 pieces",
- "descr2": "Lock",
  "productGroup": "Mounting",
+ "subGroup": "Lock",
  "functionTemplates": [],
  "docs": [
   {

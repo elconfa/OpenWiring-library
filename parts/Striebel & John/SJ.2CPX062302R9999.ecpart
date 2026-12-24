@@ -7,8 +7,8 @@
  "orderNr": "2CPX062302R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Panel connectors for EDF profiles, to combine distribution panels or EDF profile rails up to 9 rows, 2 pieces",
- "descr2": "Panel extension",
  "productGroup": "Mounting",
+ "subGroup": "Panel extension",
  "functionTemplates": [],
  "docs": [
   {

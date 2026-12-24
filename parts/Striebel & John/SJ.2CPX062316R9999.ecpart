@@ -7,8 +7,8 @@
  "orderNr": "2CPX062316R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Vertical EDF profile rails for 7 rows, 1050 mm, 20 pieces",
- "descr2": "EDF profile",
  "productGroup": "Mounting",
+ "subGroup": "EDF profile",
  "functionTemplates": [],
  "docs": [
   {

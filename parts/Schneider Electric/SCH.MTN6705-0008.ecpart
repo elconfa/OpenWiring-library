@@ -7,8 +7,10 @@
  "orderNr": "MTN6705-0008",
  "manufacturer": "Schneider Electric",
  "descr1": "SpaceLogic KNX switch actuator 8-channel / blind actuator 4-channel, 16 A AC1, DIN rail",
- "descr2": "KNX actuator · 250 V AC · 16 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "250 V AC",
+ "current": "16 A",
  "functionTemplates": [
   {
    "pos": 1,

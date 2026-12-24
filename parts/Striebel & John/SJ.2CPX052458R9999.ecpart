@@ -7,8 +7,8 @@
  "orderNr": "2CPX052458R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Quick plug-in terminal set for the body of ComfortLine A cabinets: carrier, N terminals 1 x ZK113B and 3 x ZK82B, PE terminals ZK175G and ZK206G",
- "descr2": "N/PE terminals",
  "productGroup": "Mounting",
+ "subGroup": "N/PE terminals",
  "functionTemplates": [],
  "docs": [
   {

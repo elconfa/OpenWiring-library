@@ -7,8 +7,9 @@
  "orderNr": "MS132-6.3",
  "manufacturer": "ABB",
  "descr1": "Manual motor starter MS132-6.3, 4 - 6.3 A, CLASS 10",
- "descr2": "Motor protection switch · 4 - 6.3 A",
  "productGroup": "Safety devices",
+ "subGroup": "Motor protection switch",
+ "current": "4 - 6.3 A",
  "functionTemplates": [
   {
    "pos": 1,

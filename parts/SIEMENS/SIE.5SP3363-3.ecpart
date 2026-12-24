@@ -7,8 +7,10 @@
  "orderNr": "5SP3363-3",
  "manufacturer": "Siemens",
  "descr1": "Selective main miniature circuit breaker, 3-pole, characteristic E, 63 A, 400 V, DIN rail",
- "descr2": "Selective main circuit breaker · 230/400 V AC · 63 A",
  "productGroup": "Safety devices",
+ "subGroup": "Selective main circuit breaker",
+ "voltage": "230/400 V AC",
+ "current": "63 A",
  "width": 81,
  "functionTemplates": [
   {

@@ -7,8 +7,8 @@
  "orderNr": "5WG1140-1AB13",
  "manufacturer": "Siemens",
  "descr1": "KNX line / area coupler, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "width": 36,
  "functionTemplates": [
   {

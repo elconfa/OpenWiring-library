@@ -7,8 +7,8 @@
  "orderNr": "9070770",
  "manufacturer": "Theben",
  "descr1": "KNX IP router Secure, also line coupler, 12-30 V DC or PoE, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "width": 36,
  "functionTemplates": [
   {

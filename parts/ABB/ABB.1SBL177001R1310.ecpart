@@ -7,8 +7,11 @@
  "orderNr": "1SBL177001R1310",
  "manufacturer": "ABB",
  "descr1": "Contactor AF16-30-10-13, AC-3 16 A / 7.5 kW / 400 V, coil 100 - 250 V AC/DC, 1 NO",
- "descr2": "Power contactor · 100 - 250 V AC/DC · 16 A (AC-3)",
  "productGroup": "Relays, contactors",
+ "subGroup": "Power contactor",
+ "voltage": "100 - 250 V AC/DC",
+ "current": "16 A (AC-3)",
+ "power": "7.5 kW / 400 V",
  "functionTemplates": [
   {
    "pos": 1,

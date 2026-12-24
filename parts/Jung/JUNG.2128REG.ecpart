@@ -7,8 +7,9 @@
  "orderNr": "2128REG",
  "manufacturer": "Jung",
  "descr1": "KNX binary input 8-gang 12-48 V AC/DC, DIN rail",
- "descr2": "KNX sensor · 12-48 V AC/DC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "12-48 V AC/DC",
  "width": 72,
  "functionTemplates": [
   {

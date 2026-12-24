@@ -7,8 +7,8 @@
  "orderNr": "2CPX052464R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Fixing frame for mounting a flange at the side of ComfortLine A cabinets",
- "descr2": "Cable entry",
  "productGroup": "Mounting",
+ "subGroup": "Cable entry",
  "functionTemplates": [],
  "docs": [
   {

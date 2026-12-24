@@ -7,8 +7,8 @@
  "orderNr": "2CPX052415R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Door hinges for ComfortLine A cabinets, set of 4",
- "descr2": "Door",
  "productGroup": "Mounting",
+ "subGroup": "Door",
  "functionTemplates": [],
  "docs": [
   {

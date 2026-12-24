@@ -7,8 +7,8 @@
  "orderNr": "1050000000",
  "manufacturer": "Weidmüller",
  "descr1": "End plate WAP 2.5-10 for terminals WDU 2.5 - WDU 10",
- "descr2": "Accessories",
  "productGroup": "Terminals",
+ "subGroup": "Accessories",
  "functionTemplates": [],
  "docs": [
   {

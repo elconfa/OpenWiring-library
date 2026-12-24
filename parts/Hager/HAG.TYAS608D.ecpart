@@ -7,8 +7,10 @@
  "orderNr": "TYAS608D",
  "manufacturer": "Hager",
  "descr1": "KNX output module 8-fold 16 A, C-load, KNX Secure, manual switch, DIN rail",
- "descr2": "KNX actuator · 230 V AC · 16 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "16 A",
  "width": 108,
  "functionTemplates": [
   {

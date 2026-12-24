@@ -7,8 +7,10 @@
  "orderNr": "2CDG110059R0011",
  "manufacturer": "ABB",
  "descr1": "KNX electronic switch actuator 8-fold for thermoelectric valve drives, 24-230 V AC/DC, 1 A, DIN rail",
- "descr2": "KNX actuator · 24-230 V AC/DC · 1 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "24-230 V AC/DC",
+ "current": "1 A",
  "width": 144,
  "functionTemplates": [
   {

@@ -7,8 +7,8 @@
  "orderNr": "3RV2901-1E",
  "manufacturer": "Siemens",
  "descr1": "Auxiliary switch 1 NO + 1 NC, transverse, for motor starter protectors 3RV2",
- "descr2": "Auxiliary switch",
  "productGroup": "Safety devices",
+ "subGroup": "Auxiliary switch",
  "functionTemplates": [
   {
    "pos": 1,

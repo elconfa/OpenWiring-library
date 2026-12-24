@@ -7,8 +7,9 @@
  "orderNr": "2508REGHE",
  "manufacturer": "Jung",
  "descr1": "KNX blinds actuator 8-gang AC 110-230 V / 4-gang DC 12-48 V, DIN rail",
- "descr2": "KNX actuator · 110-230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "110-230 V AC",
  "width": 144,
  "functionTemplates": [
   {

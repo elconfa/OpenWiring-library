@@ -7,8 +7,8 @@
  "orderNr": "MTN6500-0103",
  "manufacturer": "Schneider Electric",
  "descr1": "SpaceLogic KNX IP router Secure, bus powered, DIN rail",
- "descr2": "KNX system device",
  "productGroup": "Installation devices",
+ "subGroup": "KNX system device",
  "width": 18,
  "functionTemplates": [
   {

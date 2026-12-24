@@ -7,8 +7,9 @@
  "orderNr": "5WG1263-1DB51",
  "manufacturer": "Siemens",
  "descr1": "KNX binary input 8-fold, AC/DC 10-230 V, DIN rail",
- "descr2": "KNX sensor · 10-230 V AC/DC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "10-230 V AC/DC",
  "width": 144,
  "functionTemplates": [
   {

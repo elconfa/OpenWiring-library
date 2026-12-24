@@ -7,8 +7,10 @@
  "orderNr": "4940240",
  "manufacturer": "Theben",
  "descr1": "KNX heating actuator 6-channel FIX1 with 6 controllers, triac outputs 24-240 V AC, DIN rail",
- "descr2": "KNX actuator · 24-240 V AC · 0.45 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "24-240 V AC",
+ "current": "0.45 A",
  "width": 72,
  "functionTemplates": [
   {

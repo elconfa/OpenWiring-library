@@ -7,8 +7,8 @@
  "orderNr": "2CPX037808R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Combination set with 60 mm busbars, 3 poles, 250 A, 2 rows, 1 field width",
- "descr2": "Combination set",
  "productGroup": "Mounting",
+ "subGroup": "Combination set",
  "functionTemplates": [],
  "docs": [
   {

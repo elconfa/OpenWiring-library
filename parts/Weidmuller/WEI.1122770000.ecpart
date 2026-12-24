@@ -7,8 +7,9 @@
  "orderNr": "1122770000",
  "manufacturer": "Weidmüller",
  "descr1": "Relay module TERMSERIES TRS 24VDC 1CO, 24 V DC, 1 CO",
- "descr2": "Relay · 24 V DC",
  "productGroup": "Relays, contactors",
+ "subGroup": "Relay",
+ "voltage": "24 V DC",
  "functionTemplates": [
   {
    "pos": 1,

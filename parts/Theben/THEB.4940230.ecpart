@@ -7,8 +7,9 @@
  "orderNr": "4940230",
  "manufacturer": "Theben",
  "descr1": "KNX binary input 6-channel, universal inputs 10 V DC to 240 V AC, DIN rail",
- "descr2": "KNX sensor · 10 V DC - 240 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "10 V DC - 240 V AC",
  "width": 72,
  "functionTemplates": [
   {

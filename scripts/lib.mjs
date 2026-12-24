@@ -35,7 +35,7 @@ export const kindOfRel = rel => Object.keys(KINDS).find(k => rel.startsWith(`${K
  * Campi di un articolo che si condividono (niente prezzi, fornitori, foto, file o attributi dei cataloghi);
  * docs: solo indirizzi web (scheda tecnica e manuali pubblici del produttore, la fonte dei dati)
  */
-export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'docs', 'source', 'community'];
+export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'subGroup', 'voltage', 'current', 'power', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'docs', 'source', 'community'];
 const DOC_KINDS = ['datasheet', 'ce', 'ul', 'decl', 'manual', 'other'];
 const webUrl = v => typeof v === 'string' && v.length <= 500 && /^https:\/\/[^\s"'<>]+$/i.test(v);
 /** Problemi dei documenti di un articolo: al massimo 10 indirizzi https con nome e tipo */

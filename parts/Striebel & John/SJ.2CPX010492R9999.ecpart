@@ -7,8 +7,8 @@
  "orderNr": "2CPX010492R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Escutcheon for triangular, square and Daimler-Benz inserts",
- "descr2": "Lock",
  "productGroup": "Mounting",
+ "subGroup": "Lock",
  "functionTemplates": [],
  "docs": [
   {

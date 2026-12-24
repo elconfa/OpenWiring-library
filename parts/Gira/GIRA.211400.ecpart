@@ -7,8 +7,10 @@
  "orderNr": "211400",
  "manufacturer": "Gira",
  "descr1": "KNX heating actuator Basic 6-gang, triac outputs AC 24 / 230 V, DIN rail",
- "descr2": "KNX actuator · 24 / 230 V AC · 5-160 mA",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "24 / 230 V AC",
+ "current": "5-160 mA",
  "width": 72,
  "functionTemplates": [
   {

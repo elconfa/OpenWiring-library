@@ -7,8 +7,9 @@
  "orderNr": "HXA014H",
  "manufacturer": "Hager",
  "descr1": "Undervoltage release 200 - 240 V AC for x160 / P160 / x250 / P250 / x630 / P630",
- "descr2": "Undervoltage release · 200 - 240 V AC",
  "productGroup": "Safety devices",
+ "subGroup": "Undervoltage release",
+ "voltage": "200 - 240 V AC",
  "functionTemplates": [
   {
    "pos": 1,

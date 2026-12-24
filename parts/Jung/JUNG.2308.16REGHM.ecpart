@@ -7,8 +7,10 @@
  "orderNr": "2308.16REGHM",
  "manufacturer": "Jung",
  "descr1": "KNX switch actuator 8-gang, 16 A NO contacts, manual operation, DIN rail",
- "descr2": "KNX actuator · 230 V AC · 16 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "16 A",
  "width": 144,
  "functionTemplates": [
   {

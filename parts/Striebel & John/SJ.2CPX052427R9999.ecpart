@@ -7,8 +7,8 @@
  "orderNr": "2CPX052427R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Rod lock for 7 rows, for the locks CZT1 and CZT2",
- "descr2": "Lock",
  "productGroup": "Mounting",
+ "subGroup": "Lock",
  "functionTemplates": [],
  "docs": [
   {

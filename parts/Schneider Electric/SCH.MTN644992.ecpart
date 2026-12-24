@@ -7,8 +7,9 @@
  "orderNr": "MTN644992",
  "manufacturer": "Schneider Electric",
  "descr1": "KNX binary input REG-K 4 x 230 V AC, plug-in screw terminals, DIN rail",
- "descr2": "KNX sensor · 230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "230 V AC",
  "width": 45,
  "functionTemplates": [
   {

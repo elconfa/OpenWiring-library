@@ -7,8 +7,8 @@
  "orderNr": "2CPX052558R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Fixing domes for CombiLine N modules, 4 pieces mounted in the factory (with built-in CombiLine N modules)",
- "descr2": "Module fixing",
  "productGroup": "Mounting",
+ "subGroup": "Module fixing",
  "functionTemplates": [],
  "docs": [
   {

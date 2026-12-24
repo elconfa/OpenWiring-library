@@ -7,8 +7,10 @@
  "orderNr": "201500",
  "manufacturer": "Gira",
  "descr1": "KNX dimming actuator 4-gang Standard, 20-225 W per channel, DIN rail",
- "descr2": "KNX actuator · 110-230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "110-230 V AC",
+ "power": "4 x 225 W",
  "width": 72,
  "functionTemplates": [
   {

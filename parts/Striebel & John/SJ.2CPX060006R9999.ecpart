@@ -7,8 +7,8 @@
  "orderNr": "2CPX060006R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Cable clamp for the cable clamp rail, 40 - 46 mm",
- "descr2": "Cable clamp",
  "productGroup": "Mounting",
+ "subGroup": "Cable clamp",
  "functionTemplates": [],
  "docs": [
   {

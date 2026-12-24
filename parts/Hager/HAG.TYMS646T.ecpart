@@ -7,8 +7,10 @@
  "orderNr": "TYMS646T",
  "manufacturer": "Hager",
  "descr1": "KNX heating actuator 6-channel 24 / 230 V, KNX Secure, DIN rail",
- "descr2": "KNX actuator · 24 / 230 V AC · 0.16 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "24 / 230 V AC",
+ "current": "0.16 A",
  "width": 72,
  "functionTemplates": [
   {

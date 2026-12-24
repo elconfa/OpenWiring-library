@@ -7,8 +7,10 @@
  "orderNr": "216100",
  "manufacturer": "Gira",
  "descr1": "KNX blind actuator 8-gang AC 230 V / 4-gang DC 12-48 V, manual actuation, DIN rail",
- "descr2": "KNX actuator · 230 V AC · 6 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "6 A",
  "width": 144,
  "functionTemplates": [
   {

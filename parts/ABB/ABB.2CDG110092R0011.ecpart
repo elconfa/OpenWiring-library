@@ -7,8 +7,8 @@
  "orderNr": "2CDG110092R0011",
  "manufacturer": "ABB",
  "descr1": "KNX binary input 8-fold, contact scanning for potential-free contacts, DIN rail",
- "descr2": "KNX sensor",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
  "width": 72,
  "functionTemplates": [
   {

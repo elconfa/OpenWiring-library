@@ -7,8 +7,10 @@
  "orderNr": "MTN684064",
  "manufacturer": "Schneider Electric",
  "descr1": "KNX power supply REG-K 640 mA with choke, 30 V DC, DIN rail",
- "descr2": "Power supply · 230 V AC · 640 mA",
  "productGroup": "Power supplies, transformers",
+ "subGroup": "Power supply",
+ "voltage": "230 V AC",
+ "current": "640 mA",
  "width": 72,
  "functionTemplates": [
   {

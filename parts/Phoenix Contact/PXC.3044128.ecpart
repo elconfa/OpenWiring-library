@@ -7,8 +7,8 @@
  "orderNr": "3044128",
  "manufacturer": "Phoenix Contact",
  "descr1": "Protective conductor terminal block UT 4-PE, screw, 4 mm², green-yellow",
- "descr2": "PE terminal",
  "productGroup": "Terminals",
+ "subGroup": "PE terminal",
  "functionTemplates": [],
  "terminal": {
   "levels": 1

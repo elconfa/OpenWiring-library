@@ -7,8 +7,8 @@
  "orderNr": "2CPX054492R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Conversion kit: extends a distribution panel by 1 row (6 to 7 rows)",
- "descr2": "Panel extension",
  "productGroup": "Mounting",
+ "subGroup": "Panel extension",
  "functionTemplates": [],
  "docs": [
   {

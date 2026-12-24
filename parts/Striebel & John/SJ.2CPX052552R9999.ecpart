@@ -7,8 +7,8 @@
  "orderNr": "2CPX052552R9999",
  "manufacturer": "Striebel & John",
  "descr1": "Fixing domes for CombiLine N modules in ComfortLine A cabinets (front fixing level), 4 pieces",
- "descr2": "Module fixing",
  "productGroup": "Mounting",
+ "subGroup": "Module fixing",
  "functionTemplates": [],
  "docs": [
   {

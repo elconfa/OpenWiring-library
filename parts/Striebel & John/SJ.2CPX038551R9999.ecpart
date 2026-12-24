@@ -7,8 +7,8 @@
  "orderNr": "2CPX038551R9999",
  "manufacturer": "Striebel & John",
  "descr1": "N/PE busbar system for distribution panels of 1 field width, Cu 12 x 5 mm, 250 A, up to 95 mm²",
- "descr2": "N/PE terminals",
  "productGroup": "Mounting",
+ "subGroup": "N/PE terminals",
  "functionTemplates": [],
  "docs": [
   {

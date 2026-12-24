@@ -7,8 +7,9 @@
  "orderNr": "3RU2116-1FB0",
  "manufacturer": "Siemens",
  "descr1": "Thermal overload relay 3.5 - 5 A, 1 NO + 1 NC, size S00, for mounting onto contactor",
- "descr2": "Overload relay · 3.5 - 5 A",
  "productGroup": "Safety devices",
+ "subGroup": "Overload relay",
+ "current": "3.5 - 5 A",
  "functionTemplates": [
   {
    "pos": 1,

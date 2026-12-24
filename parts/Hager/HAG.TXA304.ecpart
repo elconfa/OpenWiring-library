@@ -7,8 +7,9 @@
  "orderNr": "TXA304",
  "manufacturer": "Hager",
  "descr1": "KNX binary input 4-fold 230 V AC, separate N per input, DIN rail",
- "descr2": "KNX sensor · 230 V AC",
  "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "230 V AC",
  "width": 72,
  "functionTemplates": [
   {

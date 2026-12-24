@@ -7,8 +7,10 @@
  "orderNr": "5WG1543-1DB51",
  "manufacturer": "Siemens",
  "descr1": "KNX blind actuator 8-fold, AC 230 V, 6 A, end position detection, DIN rail",
- "descr2": "KNX actuator · 230 V AC · 6 A",
  "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "6 A",
  "width": 144,
  "functionTemplates": [
   {
