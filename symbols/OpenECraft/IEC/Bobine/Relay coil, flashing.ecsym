@@ -111,9 +111,159 @@
   }
  ],
  "func": "bobina",
+ "oec": {
+  "standard": "iec",
+  "key": "coil_flashing",
+  "item": {
+   "name": "Relay coil, flashing",
+   "key": "coil_flashing",
+   "library": "",
+   "letter": "K",
+   "class": "relay",
+   "func": {
+    "Main": {
+     "mirror": true
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -2
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": -2
+       },
+       {
+        "x": 3,
+        "y": -2
+       },
+       {
+        "x": 3,
+        "y": 2
+       },
+       {
+        "x": -3,
+        "y": 2
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 2
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -6,
+        "y": -2
+       },
+       {
+        "x": -3,
+        "y": -2
+       },
+       {
+        "x": -3,
+        "y": 2
+       },
+       {
+        "x": -6,
+        "y": 2
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -5.7,
+        "y": 0.8
+       },
+       {
+        "x": -5.1,
+        "y": 0.8
+       },
+       {
+        "x": -5.1,
+        "y": -0.8
+       },
+       {
+        "x": -3.9,
+        "y": -0.8
+       },
+       {
+        "x": -3.9,
+        "y": 0.8
+       },
+       {
+        "x": -3.3,
+        "y": 0.8
+       }
+      ],
+      "closed": false,
+      "fill": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "A1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "A2"
+    }
+   ],
+   "bridges": [],
+   "category": "coils",
+   "function_kind": "Coil"
+  },
+  "h": "7291a875",
+  "id": "a93572a72c86cf268528bdf94e828aca"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/coil_flashing~d3dc2f2c.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/coil_flashing~d3dc2f2c.json"
  }
 }

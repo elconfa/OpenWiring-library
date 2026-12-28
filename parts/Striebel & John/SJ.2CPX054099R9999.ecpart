@@ -6,7 +6,7 @@
  "typeNr": "DF29P3A",
  "orderNr": "2CPX054099R9999",
  "manufacturer": "Striebel & John",
- "descr1": "Meter panel, complete and wired, 3 meter places with 3-point mounting, 1 place for a control device, meter plug-in terminals and plug pins, wiring 10 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, control device place behind a sealable circuit bre",
+ "descr1": "Meter panel, complete and wired, 3 meter places with 3-point mounting, 1 place for a control device, meter plug-in terminals and plug pins, wiring 10 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, control device place behind a sealable circuit breaker B6, 25 kA, 2 field widths, 9 rows, 1350 x 500 x 160 mm",
  "productGroup": "Mounting",
  "subGroup": "Meter panel",
  "width": 500,
@@ -17,12 +17,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX054099R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Meter panel, complete and wired, 3 meter places with 3-point mounting, 1 place for a control device, meter plug-in terminals and plug pins, wiring 10 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, control device place behind a sealable circuit breaker B6, 25 kA, 2 field widths, 9 rows, 1350 x 500 x 160 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Fields: 2\nRows: 9\nPanel: 1350 x 500 mm\nModule spaces: 216\nMeter places: 3 (3-point mounting)\nControl device places: 1\nRated current: 63 A\nRated voltage: 415 V AC\nNetwork: TN-S\nPoles: 5\nProtection: IP2XC\nMeter wiring: 10 mm²\nStandard: DIN VDE 0603-1\nColour: RAL 7035\nGross weight: 15.887 kg",
+ "price": 2119,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054099R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054099R9999.json"
  }
 }

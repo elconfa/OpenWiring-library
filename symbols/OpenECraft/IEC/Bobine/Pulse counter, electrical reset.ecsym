@@ -146,9 +146,212 @@
   }
  ],
  "func": "bobina",
+ "oec": {
+  "standard": "iec",
+  "key": "counter_reset",
+  "item": {
+   "name": "Pulse counter, electrical reset",
+   "key": "counter_reset",
+   "library": "",
+   "letter": "K",
+   "class": "relay",
+   "func": {
+    "Main": {
+     "mirror": true
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -2
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": -2
+       },
+       {
+        "x": 3,
+        "y": -2
+       },
+       {
+        "x": 3,
+        "y": 2
+       },
+       {
+        "x": -3,
+        "y": 2
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 2
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 3,
+        "y": -2
+       },
+       {
+        "x": 6,
+        "y": -2
+       },
+       {
+        "x": 6,
+        "y": 2
+       },
+       {
+        "x": 3,
+        "y": 2
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 4.5,
+       "y": 0
+      },
+      "r": 0.8,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": -2
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 6,
+        "y": -2
+       },
+       {
+        "x": 10,
+        "y": -2
+       },
+       {
+        "x": 10,
+        "y": 2
+       },
+       {
+        "x": 6,
+        "y": 2
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": 2
+      },
+      "b": {
+       "x": 8,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 8,
+       "y": 0
+      },
+      "text": "R",
+      "size": 1.6,
+      "anchor": "Center"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "A1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "A2"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "R1"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": 4
+     },
+     "label": "R2"
+    }
+   ],
+   "bridges": [],
+   "category": "coils",
+   "function_kind": "Coil"
+  },
+  "h": "ca0fb271",
+  "id": "9fd7a8fffcd50a9dd3c678fdff099ddd"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/counter_reset~4b093450.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/counter_reset~4b093450.json"
  }
 }

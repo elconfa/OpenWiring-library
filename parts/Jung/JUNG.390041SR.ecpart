@@ -15,56 +15,80 @@
  "functionTemplates": [
   {
    "pos": 1,
-   "description": "Funzione generica",
+   "description": "KNX bus",
    "connections": [
     "KNX+",
     "KNX-"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 0
   },
   {
    "pos": 2,
-   "description": "Funzione generica",
+   "description": "Supply 230 V AC",
    "connections": [
     "L",
     "N"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 1
   },
   {
    "pos": 3,
-   "description": "Funzione generica",
+   "description": "Channel A",
    "connections": [
     "1.1",
     "1.2"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 2
   },
   {
    "pos": 4,
-   "description": "Funzione generica",
+   "description": "Channel B",
    "connections": [
     "2.1",
     "2.2"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 3
   },
   {
    "pos": 5,
-   "description": "Funzione generica",
+   "description": "Channel C",
    "connections": [
     "3.1",
     "3.2"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 4
   },
   {
    "pos": 6,
-   "description": "Funzione generica",
+   "description": "Channel D",
    "connections": [
     "4.1",
     "4.2"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 5
   }
  ],
+ "descriptions": {
+  "en": "KNX LED universal dimming actuator 4-gang Secure, 4 x 225 W, DIN rail"
+ },
+ "topGroup": "Electrical",
+ "identifier": "K",
+ "techData": "Bus: KNX\nChannels: 4",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "note": "Contact designations are the channel order, not the device marking.",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/jung/parts/JUNG/390041SR.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/jung/parts/JUNG/390041SR.json"
  }
 }

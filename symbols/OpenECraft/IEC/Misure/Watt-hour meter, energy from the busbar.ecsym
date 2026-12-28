@@ -136,9 +136,213 @@
   }
  ],
  "func": "strumento",
+ "oec": {
+  "standard": "iec",
+  "key": "wh_from",
+  "item": {
+   "name": "Watt-hour meter, energy from the busbar",
+   "key": "wh_from",
+   "library": "",
+   "letter": "P",
+   "class": "meter",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -4,
+        "y": -4
+       },
+       {
+        "x": 4,
+        "y": -4
+       },
+       {
+        "x": 4,
+        "y": 4
+       },
+       {
+        "x": -4,
+        "y": 4
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -4,
+       "y": -1.5
+      },
+      "b": {
+       "x": 4,
+       "y": -1.5
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 0,
+       "y": 1
+      },
+      "text": "Wh",
+      "size": 1.8,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -8
+      },
+      "b": {
+       "x": 0,
+       "y": -4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 4
+      },
+      "b": {
+       "x": 0,
+       "y": 8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -8,
+       "y": 0
+      },
+      "b": {
+       "x": -4,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 4,
+       "y": 0
+      },
+      "b": {
+       "x": 8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": -3.6
+      },
+      "b": {
+       "x": -2,
+       "y": -1.9
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": -2.75
+      },
+      "b": {
+       "x": 1.6,
+       "y": -2.75
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 2.4,
+        "y": -2.75
+       },
+       {
+        "x": 1.5000001,
+        "y": -2.345
+       },
+       {
+        "x": 1.5000001,
+        "y": -3.155
+       }
+      ],
+      "closed": true,
+      "fill": true
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -8
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": 0
+     },
+     "label": "2"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 8
+     },
+     "label": "3"
+    },
+    {
+     "pos": {
+      "x": -8,
+      "y": 0
+     },
+     "label": "4"
+    }
+   ],
+   "bridges": [],
+   "category": "measuring",
+   "function_kind": "Meter"
+  },
+  "h": "2506d748",
+  "id": "f095dab92874af8d2a8cf256a7f8d4e8"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/wh_from~129dd351.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/wh_from~129dd351.json"
  }
 }

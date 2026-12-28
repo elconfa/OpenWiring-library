@@ -56,9 +56,125 @@
  },
  "tagAnchor": "end",
  "func": "morsetto",
+ "oec": {
+  "standard": "iec",
+  "key": "term_n",
+  "item": {
+   "name": "N terminal",
+   "key": "term_n",
+   "library": "",
+   "letter": "X",
+   "class": "terminal",
+   "func": "Terminal",
+   "domain": "Electrical",
+   "default_label": "N",
+   "auto_number": false,
+   "show_tag": false,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 0
+      },
+      "r": 1,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 1
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -0.7,
+       "y": 0
+      },
+      "b": {
+       "x": 0.7,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Field": {
+      "kind": "Tag",
+      "pos": {
+       "x": -1.6,
+       "y": 0
+      },
+      "size": 2,
+      "anchor": "Right"
+     }
+    },
+    {
+     "Field": {
+      "kind": "Label",
+      "pos": {
+       "x": 1.6,
+       "y": 0
+      },
+      "size": 2.2,
+      "anchor": "Left"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": ""
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": ""
+    }
+   ],
+   "bridges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "category": "terminals",
+   "function_kind": "Terminal"
+  },
+  "h": "c4e377a9",
+  "id": "18cad28b070552839693d4f661d6cd15"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/term_n~312ba106.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/term_n~312ba106.json"
  }
 }

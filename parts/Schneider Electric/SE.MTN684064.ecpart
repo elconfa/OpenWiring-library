@@ -1,8 +1,8 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "id": "comm:oec-61871fcae592f24d",
- "partNr": "SCH.MTN684064",
+ "id": "comm:oec-d17810f996e6b1e3",
+ "partNr": "SE.MTN684064",
  "typeNr": "REG-K/640 mA",
  "orderNr": "MTN684064",
  "manufacturer": "Schneider Electric",
@@ -21,19 +21,33 @@
     "N",
     "KNX+",
     "KNX-"
-   ]
+   ],
+   "kind": "PowerSupply",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://www.se.com/uk/en/product/MTN684064/",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "KNX power supply REG-K 640 mA with choke, 30 V DC, DIN rail"
+ },
+ "topGroup": "Electrical",
+ "identifier": "T",
+ "techData": "Bus: KNX\nOutput current: 640 mA",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/schneider_electric/parts/SCH/MTN684064.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/MTN684064.json"
  }
 }

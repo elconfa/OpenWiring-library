@@ -1,0 +1,71 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-63ccbef2dca16567",
+ "partNr": "WEI.1886580000",
+ "typeNr": "WSI 4",
+ "orderNr": "1886580000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Fuse terminal WSI 4, screw connection, 4 mm², 6.3 A, 500 V, black",
+ "productGroup": "Terminals",
+ "subGroup": "Fuse terminal",
+ "voltage": "500 V",
+ "current": "6.3 A",
+ "width": 8,
+ "height": 50.7,
+ "depth": 42.5,
+ "weight": 0.00975,
+ "powerLoss": 1.02,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Morsetto",
+   "connections": [],
+   "kind": "Terminal",
+   "oecFn": 0
+  }
+ ],
+ "terminal": {
+  "levels": 1
+ },
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1886580000",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/1886580000",
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1886580000/downloads",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Fuse terminal WSI 4, screw connection, 4 mm², 6.3 A, 500 V, black"
+ },
+ "topGroup": "Electrical",
+ "identifier": "X",
+ "techData": "Terminal type: Fuse\nCross-section: 4 mm²\nClamping points: 2\nEnd bracket: WEI.1061200000",
+ "mounting": "Mounting rail 35 mm",
+ "mountingData": {
+  "power_loss": 1.02
+ },
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 50,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Weidmüller (eShop product pages)",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1886580000.json"
+ }
+}

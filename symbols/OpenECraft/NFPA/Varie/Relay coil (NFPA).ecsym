@@ -44,9 +44,89 @@
   }
  ],
  "func": "bobina",
+ "oec": {
+  "standard": "nfpa",
+  "key": "coil",
+  "item": {
+   "name": "Relay coil (NFPA)",
+   "key": "coil",
+   "library": "",
+   "letter": "K",
+   "class": "relay",
+   "func": {
+    "Main": {
+     "mirror": true
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -3
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 0
+      },
+      "r": 3,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 3
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "A1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "A2"
+    }
+   ],
+   "bridges": [],
+   "category": "nfpa",
+   "function_kind": "Coil"
+  },
+  "h": "803bd282",
+  "id": "356685dd1143456cb301c416dff065b2"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/nfpa/symbol/coil~1fe75231.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/nfpa/symbol/coil~1fe75231.json"
  }
 }

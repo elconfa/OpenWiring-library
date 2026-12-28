@@ -25,19 +25,80 @@
     "PE",
     "+",
     "-"
-   ]
+   ],
+   "kind": "PowerSupply",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://www.phoenixcontact.com/product/2904602",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Power supply QUINT4-PS/1AC/24DC/20, 1-phase input, 24 V DC / 20 A"
+ },
+ "topGroup": "Electrical",
+ "identifier": "T",
+ "techData": "Input: 100 - 240 V AC",
+ "mounting": "Mounting rail 35 mm",
+ "connectionPoints": [
+  {
+   "pin": "L",
+   "pos": [
+    11.7,
+    117,
+    122.5
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "N",
+   "pos": [
+    25,
+    117,
+    122.5
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "PE",
+   "pos": [
+    38.3,
+    117,
+    122.5
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "+",
+   "pos": [
+    15,
+    13,
+    122.5
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "-",
+   "pos": [
+    35,
+    13,
+    122.5
+   ],
+   "exit": "Up"
+  }
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/phoenix_contact/parts/PXC/2904602.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/phoenix_contact/parts/PXC/2904602.json"
  }
 }

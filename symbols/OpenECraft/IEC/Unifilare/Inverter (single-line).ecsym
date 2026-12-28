@@ -83,9 +83,134 @@
   }
  ],
  "func": "convertitore",
+ "oec": {
+  "standard": "iec",
+  "key": "sl_inverter",
+  "item": {
+   "name": "Inverter (single-line)",
+   "key": "sl_inverter",
+   "library": "",
+   "letter": "T",
+   "class": "converter",
+   "func": "Overview",
+   "domain": "Electrical",
+   "single_line": true,
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": false,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -8
+      },
+      "b": {
+       "x": 0,
+       "y": -4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -4,
+        "y": -4
+       },
+       {
+        "x": 4,
+        "y": -4
+       },
+       {
+        "x": 4,
+        "y": 4
+       },
+       {
+        "x": -4,
+        "y": 4
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -4,
+       "y": 4
+      },
+      "b": {
+       "x": 4,
+       "y": -4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 4
+      },
+      "b": {
+       "x": 0,
+       "y": 8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": -1.8,
+       "y": -1.8
+      },
+      "text": "=",
+      "size": 2.2,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 1.8,
+       "y": 1.8
+      },
+      "text": "~",
+      "size": 2.2,
+      "anchor": "Center"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -8
+     },
+     "label": ""
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 8
+     },
+     "label": ""
+    }
+   ],
+   "bridges": [],
+   "category": "single_line"
+  },
+  "h": "36fc601b",
+  "id": "cc953c820160798c0e7443d302a9663c"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/sl_inverter~48d72919.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/sl_inverter~48d72919.json"
  }
 }

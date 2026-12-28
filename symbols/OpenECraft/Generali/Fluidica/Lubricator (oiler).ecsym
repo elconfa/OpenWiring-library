@@ -74,9 +74,125 @@
   }
  ],
  "func": "pneumatica",
+ "oec": {
+  "standard": "general",
+  "key": "fl_lubricator",
+  "item": {
+   "name": "Lubricator (oiler)",
+   "key": "fl_lubricator",
+   "library": "",
+   "letter": "HQ",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Fluid",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -3
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 0,
+        "y": -3
+       },
+       {
+        "x": 3,
+        "y": 0
+       },
+       {
+        "x": 0,
+        "y": 3
+       },
+       {
+        "x": -3,
+        "y": 0
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 3
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -3
+      },
+      "b": {
+       "x": 0,
+       "y": 1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 1.6
+      },
+      "r": 0.6,
+      "fill": true
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "2"
+    }
+   ],
+   "bridges": [],
+   "category": "fluid",
+   "function_kind": "FluidComponent"
+  },
+  "h": "ef573e86",
+  "id": "9ff8a38c79d04434e1ec020f22845427"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/fl_lubricator~41bda809.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/general/symbol/fl_lubricator~41bda809.json"
  }
 }

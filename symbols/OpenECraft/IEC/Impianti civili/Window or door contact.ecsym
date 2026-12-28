@@ -76,9 +76,119 @@
   }
  ],
  "func": "finecorsa",
+ "oec": {
+  "standard": "iec",
+  "key": "inst_contact",
+  "item": {
+   "name": "Window or door contact",
+   "key": "inst_contact",
+   "library": "",
+   "letter": "B",
+   "class": "position_switch",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -0.4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -2.8,
+        "y": -0.4
+       },
+       {
+        "x": -0.5,
+        "y": -0.4
+       },
+       {
+        "x": -0.5,
+        "y": 1.4
+       },
+       {
+        "x": -2.8,
+        "y": 1.4
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 0.5,
+        "y": -0.4
+       },
+       {
+        "x": 2.8,
+        "y": -0.4
+       },
+       {
+        "x": 2.8,
+        "y": 1.4
+       },
+       {
+        "x": 0.5,
+        "y": 1.4
+       }
+      ],
+      "closed": true,
+      "fill": true
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -0.4
+      },
+      "b": {
+       "x": -0.5,
+       "y": -0.4
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    }
+   ],
+   "bridges": [],
+   "category": "installation"
+  },
+  "h": "0188c60f",
+  "id": "12448e31ea9591ec0be4038c971e7a37"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/inst_contact~82cf9ff6.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/inst_contact~82cf9ff6.json"
  }
 }

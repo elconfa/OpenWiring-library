@@ -180,9 +180,274 @@
   }
  ],
  "func": "strumento",
+ "oec": {
+  "standard": "iec",
+  "key": "kwh3_ct",
+  "item": {
+   "name": "Energy meter 3-phase, transformer-operated",
+   "key": "kwh3_ct",
+   "library": "",
+   "letter": "P",
+   "class": "meter",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": 0
+       },
+       {
+        "x": 75,
+        "y": 0
+       },
+       {
+        "x": 75,
+        "y": 12
+       },
+       {
+        "x": -3,
+        "y": 12
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 36,
+       "y": 6
+      },
+      "text": "Wh",
+      "size": 3,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 16,
+       "y": -4
+      },
+      "b": {
+       "x": 16,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 24,
+       "y": -4
+      },
+      "b": {
+       "x": 24,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 32,
+       "y": -4
+      },
+      "b": {
+       "x": 32,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 40,
+       "y": -4
+      },
+      "b": {
+       "x": 40,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 48,
+       "y": -4
+      },
+      "b": {
+       "x": 48,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 56,
+       "y": -4
+      },
+      "b": {
+       "x": 56,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 64,
+       "y": -4
+      },
+      "b": {
+       "x": 64,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 72,
+       "y": -4
+      },
+      "b": {
+       "x": 72,
+       "y": 0
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1S1"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "1S2"
+    },
+    {
+     "pos": {
+      "x": 16,
+      "y": -4
+     },
+     "label": "2S1"
+    },
+    {
+     "pos": {
+      "x": 24,
+      "y": -4
+     },
+     "label": "2S2"
+    },
+    {
+     "pos": {
+      "x": 32,
+      "y": -4
+     },
+     "label": "3S1"
+    },
+    {
+     "pos": {
+      "x": 40,
+      "y": -4
+     },
+     "label": "3S2"
+    },
+    {
+     "pos": {
+      "x": 48,
+      "y": -4
+     },
+     "label": "V1"
+    },
+    {
+     "pos": {
+      "x": 56,
+      "y": -4
+     },
+     "label": "V2"
+    },
+    {
+     "pos": {
+      "x": 64,
+      "y": -4
+     },
+     "label": "V3"
+    },
+    {
+     "pos": {
+      "x": 72,
+      "y": -4
+     },
+     "label": "N"
+    }
+   ],
+   "bridges": [],
+   "category": "loads",
+   "function_kind": "Meter"
+  },
+  "h": "09af88ae",
+  "id": "0f695dcc136220082319baab0cf43899"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/kwh3_ct~424ee472.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/kwh3_ct~424ee472.json"
  }
 }

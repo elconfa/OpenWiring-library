@@ -62,9 +62,135 @@
  },
  "tagAnchor": "end",
  "func": "morsetto",
+ "oec": {
+  "standard": "iec",
+  "key": "term_disc",
+  "item": {
+   "name": "Disconnect terminal",
+   "key": "term_disc",
+   "library": "",
+   "letter": "X",
+   "class": "terminal",
+   "func": "Terminal",
+   "domain": "Electrical",
+   "default_label": "1",
+   "auto_number": false,
+   "show_tag": false,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -2.6
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": -2
+      },
+      "r": 0.6,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0.3,
+       "y": -1.5
+      },
+      "b": {
+       "x": 1.4,
+       "y": 1.6
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 2
+      },
+      "r": 0.6,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 2.6
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Field": {
+      "kind": "Tag",
+      "pos": {
+       "x": -1.6,
+       "y": 0
+      },
+      "size": 2,
+      "anchor": "Right"
+     }
+    },
+    {
+     "Field": {
+      "kind": "Label",
+      "pos": {
+       "x": 2,
+       "y": 0
+      },
+      "size": 2.2,
+      "anchor": "Left"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": ""
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": ""
+    }
+   ],
+   "bridges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "category": "terminals",
+   "function_kind": "Terminal"
+  },
+  "h": "4681dc37",
+  "id": "73091d8ec34f90efbfde45fddd8634e2"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/term_disc~1461f565.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/term_disc~1461f565.json"
  }
 }

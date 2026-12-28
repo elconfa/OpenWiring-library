@@ -181,9 +181,270 @@
   }
  ],
  "func": "fusibile",
+ "oec": {
+  "standard": "iec",
+  "key": "fuse_hbc3",
+  "item": {
+   "name": "Fuse, LV HBC, 3-pole",
+   "key": "fuse_hbc3",
+   "library": "",
+   "letter": "F",
+   "class": "fuse",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -1.2,
+        "y": -2.6
+       },
+       {
+        "x": 1.2,
+        "y": -2.6
+       },
+       {
+        "x": 1.2,
+        "y": 2.6
+       },
+       {
+        "x": -1.2,
+        "y": 2.6
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -1.2,
+       "y": -1.8
+      },
+      "b": {
+       "x": 1.2,
+       "y": -1.8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -1.2,
+       "y": 1.8
+      },
+      "b": {
+       "x": 1.2,
+       "y": 1.8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 6.8,
+        "y": -2.6
+       },
+       {
+        "x": 9.2,
+        "y": -2.6
+       },
+       {
+        "x": 9.2,
+        "y": 2.6
+       },
+       {
+        "x": 6.8,
+        "y": 2.6
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 6.8,
+       "y": -1.8
+      },
+      "b": {
+       "x": 9.2,
+       "y": -1.8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 6.8,
+       "y": 1.8
+      },
+      "b": {
+       "x": 9.2,
+       "y": 1.8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 16,
+       "y": -4
+      },
+      "b": {
+       "x": 16,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 14.8,
+        "y": -2.6
+       },
+       {
+        "x": 17.2,
+        "y": -2.6
+       },
+       {
+        "x": 17.2,
+        "y": 2.6
+       },
+       {
+        "x": 14.8,
+        "y": 2.6
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 14.8,
+       "y": -1.8
+      },
+      "b": {
+       "x": 17.2,
+       "y": -1.8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 14.8,
+       "y": 1.8
+      },
+      "b": {
+       "x": 17.2,
+       "y": 1.8
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "3"
+    },
+    {
+     "pos": {
+      "x": 16,
+      "y": -4
+     },
+     "label": "5"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "2"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": 4
+     },
+     "label": "4"
+    },
+    {
+     "pos": {
+      "x": 16,
+      "y": 4
+     },
+     "label": "6"
+    }
+   ],
+   "bridges": [],
+   "category": "protection",
+   "function_kind": "Fuse3"
+  },
+  "h": "7dbfbf37",
+  "id": "364c9b753724bc9aae89e9927ad2aa49"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/fuse_hbc3~3f9758c4.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/fuse_hbc3~3f9758c4.json"
  }
 }

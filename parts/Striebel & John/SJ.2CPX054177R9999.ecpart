@@ -17,12 +17,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX054177R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Meter panel, complete and wired, 3-point mounting, 1 place for a control device, 10 A, control device place behind a sealable circuit breaker B10, 25 kA, duct for control wiring, screwless control wire terminal with 7 poles, 1 field width, 7 rows, 1050 x 250 x 160 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Fields: 1\nRows: 7\nPanel: 1050 x 250 mm\nModule spaces: 84\nMeter mounting: (3-point mounting)\nControl device places: 1\nRated current: 10 A\nRated voltage: 415 V AC\nNetwork: TN-S\nPoles: 5\nProtection: IP2XC\nStandard: DIN VDE 0603-1\nColour: RAL 7035\nGross weight: 7.013 kg",
+ "price": 711,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054177R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054177R9999.json"
  }
 }

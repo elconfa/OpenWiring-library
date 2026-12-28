@@ -15,6 +15,7 @@
  "height": 275,
  "depth": 110,
  "weight": 6.2,
+ "powerLoss": 60,
  "functionTemplates": [
   {
    "pos": 1,
@@ -22,7 +23,9 @@
    "connections": [
     "1",
     "2"
-   ]
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -30,7 +33,9 @@
    "connections": [
     "3",
     "4"
-   ]
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
   },
   {
    "pos": 3,
@@ -38,7 +43,9 @@
    "connections": [
     "5",
     "6"
-   ]
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
   },
   {
    "pos": 4,
@@ -46,19 +53,41 @@
    "connections": [
     "N",
     "N'"
-   ]
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Hager download center",
    "path": "https://hager.com/de/download-center/suchen?q=HNW401DR",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Circuit breaker h3+ P630, thermal-magnetic trip unit, 4P, 400 A, 40 kA"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Frame: h3+ P630\nTrip unit: TM\nBreaking capacity: 40 kA\nPoles: 4",
+ "mounting": "Mounting plate",
+ "mountingData": {
+  "power_loss": 60
+ },
+ "accessories": [
+  "HAG.HXW042H",
+  "HAG.HXA014H",
+  "HAG.HXA021H"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/HNW401DR.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/hager/parts/HAG/HNW401DR.json"
  }
 }

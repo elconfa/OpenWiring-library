@@ -21,27 +21,43 @@
     "N",
     "KNX+",
     "KNX-"
-   ]
+   ],
+   "kind": "PowerSupply",
+   "oecFn": 0
   },
   {
    "pos": 2,
-   "description": "Funzione generica",
+   "description": "Auxiliary voltage 30 V DC",
    "connections": [
     "AUX+",
     "AUX-"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 1
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CDG110146R0011",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "KNX power supply 640 mA with diagnostics and integrated choke, additional 30 V DC output, DIN rail"
+ },
+ "topGroup": "Electrical",
+ "identifier": "T",
+ "techData": "Bus: KNX\nOutput current: 640 mA\nAuxiliary output: 30 V DC",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDG110146R0011.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDG110146R0011.json"
  }
 }

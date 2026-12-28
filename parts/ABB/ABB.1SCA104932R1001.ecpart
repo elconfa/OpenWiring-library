@@ -1,0 +1,91 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-46e2cd889977a9e7",
+ "partNr": "ABB.1SCA104932R1001",
+ "typeNr": "OT40F4N2",
+ "orderNr": "1SCA104932R1001",
+ "manufacturer": "ABB",
+ "descr1": "Switch-disconnector OT40F4N2, 4P 40 A, front operated, base or DIN rail mounting",
+ "productGroup": "Safety devices",
+ "subGroup": "Main switch",
+ "voltage": "750 V",
+ "current": "40 A",
+ "width": 48,
+ "height": 68,
+ "depth": 56,
+ "weight": 0.125,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo sezionatore",
+   "connections": [
+    "1",
+    "2"
+   ],
+   "kind": "Disconnector3",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Polo sezionatore",
+   "connections": [
+    "3",
+    "4"
+   ],
+   "kind": "Disconnector3",
+   "oecFn": 0
+  },
+  {
+   "pos": 3,
+   "description": "Polo sezionatore",
+   "connections": [
+    "5",
+    "6"
+   ],
+   "kind": "Disconnector3",
+   "oecFn": 0
+  },
+  {
+   "pos": 4,
+   "description": "Polo sezionatore",
+   "connections": [
+    "7",
+    "8"
+   ],
+   "kind": "Disconnector3",
+   "oecFn": 0
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://new.abb.com/products/1SCA104932R1001",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/1SCA104932R1001",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Switch-disconnector OT40F4N2, 4P 40 A, front operated, base or DIN rail mounting"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Poles: 4\nAC-21A: 40 A (380 - 415 V)\nAC-23A: 23 A (380 - 415 V)\nFourth pole: right side, switched",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of ABB (product pages on new.abb.com)",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/1SCA104932R1001.json"
+ }
+}

@@ -20,7 +20,9 @@
    "connections": [
     "1",
     "2"
-   ]
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -28,7 +30,9 @@
    "connections": [
     "3",
     "4"
-   ]
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
   },
   {
    "pos": 3,
@@ -36,24 +40,42 @@
    "connections": [
     "5",
     "6"
-   ]
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://sieportal.siemens.com/en-ww/products-services/detail/3RV2011-1FA10",
+   "oec": "catalog",
    "kind": "other"
   },
   {
    "name": "Siemens Industry Online Support",
    "path": "https://support.industry.siemens.com/cs/ww/en/pv/3RV2011-1FA10",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Motor starter protector 3.5 - 5 A, size S00, CLASS 10, screw terminals"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Size: S00\nTrip class: CLASS 10\nInstantaneous trip: 13 x In\nConnection: Screw terminals",
+ "mounting": "Mounting rail 35 mm",
+ "accessories": [
+  "SIE.3RV2901-1E"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/siemens/parts/SIE/3RV2011-1FA10.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/siemens/parts/SIE/3RV2011-1FA10.json"
  }
 }

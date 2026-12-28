@@ -15,6 +15,7 @@
  "height": 78,
  "depth": 48,
  "weight": 0.3,
+ "powerLoss": 3,
  "functionTemplates": [
   {
    "pos": 1,
@@ -22,7 +23,9 @@
    "connections": [
     "V+",
     "V-"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -35,7 +38,9 @@
     "VE.Direct1",
     "VE.Direct2",
     "VE.Direct3"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 1
   },
   {
    "pos": 3,
@@ -44,12 +49,139 @@
     "R1-NO",
     "R1-C",
     "R1-NC"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 2
   }
  ],
+ "descriptions": {
+  "en": "System monitoring and control centre Cerbo GX (GX device)"
+ },
+ "topGroup": "Electrical",
+ "identifier": "K",
+ "techData": "Remote monitoring: VRM portal\nDigital inputs: 4\nTemperature inputs: 2\nTank inputs: 4",
+ "mounting": "Wall mounting",
+ "mountingData": {
+  "power_loss": 3,
+  "wall_mount": true
+ },
+ "connectionPoints": [
+  {
+   "pin": "V+",
+   "pos": [
+    19.6,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "V-",
+   "pos": [
+    25,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "R1-NO",
+   "pos": [
+    36.4,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "R1-C",
+   "pos": [
+    40,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "R1-NC",
+   "pos": [
+    43.6,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "VE.Direct1",
+   "pos": [
+    54.2,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "VE.Direct2",
+   "pos": [
+    57.8,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "VE.Direct3",
+   "pos": [
+    61.3,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "VE.Bus",
+   "pos": [
+    75.5,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "VE.Can",
+   "pos": [
+    93.2,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "BMS-Can",
+   "pos": [
+    110.9,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  },
+  {
+   "pin": "LAN",
+   "pos": [
+    128.6,
+    3.9,
+    44.4
+   ],
+   "exit": "Up"
+  }
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/victron/parts/VIC/BPP900450100.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/victron/parts/VIC/BPP900450100.json"
  }
 }

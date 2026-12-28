@@ -17,12 +17,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX054038R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Meter panel, without wiring, 3-point mounting, 2 reserve places, 63 A, 1 field width, 9 rows, 1350 x 250 x 160 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Fields: 1\nRows: 9\nPanel: 1350 x 250 mm\nModule spaces: 108\nMeter mounting: (3-point mounting)\nReserve places: 2\nRated current: 63 A\nPoles: 5\nProtection: IP2XC\nStandard: DIN VDE 0603-1\nColour: RAL 7035\nGross weight: 6.211 kg\nEAN: 4011617540380",
+ "price": 514,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054038R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054038R9999.json"
  }
 }

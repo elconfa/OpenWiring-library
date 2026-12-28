@@ -1,0 +1,122 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-5308df06079147ef",
+ "partNr": "VIC.ORI121236120",
+ "typeNr": "Orion-Tr Smart 12/12-30 isolated",
+ "orderNr": "ORI121236120",
+ "manufacturer": "Victron Energy",
+ "descr1": "Isolated DC-DC charger Orion-Tr Smart 12/12-30 A with Bluetooth",
+ "productGroup": "Power supplies, transformers",
+ "subGroup": "DC-DC converter",
+ "voltage": "10 - 17 V DC in / 12 V DC out",
+ "current": "30 A",
+ "power": "360 W",
+ "width": 186,
+ "height": 130,
+ "depth": 80,
+ "weight": 1.8,
+ "powerLoss": 40,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Alimentatore",
+   "connections": [
+    "IN+",
+    "IN-",
+    "OUT+",
+    "OUT-"
+   ],
+   "kind": "PowerSupply",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "H",
+    "L"
+   ],
+   "kind": "Generic",
+   "oecFn": 1
+  }
+ ],
+ "descriptions": {
+  "en": "Isolated DC-DC charger Orion-Tr Smart 12/12-30 A with Bluetooth"
+ },
+ "topGroup": "Electrical",
+ "identifier": "T",
+ "techData": "Galvanic isolation: yes\nEfficiency: 87 %\nProtection: IP43\nRemote on/off: H / L",
+ "mounting": "Wall mounting",
+ "mountingData": {
+  "clearance_top": 100,
+  "clearance_bottom": 100,
+  "power_loss": 40,
+  "wall_mount": true
+ },
+ "connectionPoints": [
+  {
+   "pin": "IN+",
+   "pos": [
+    21.7,
+    130,
+    40
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "IN-",
+   "pos": [
+    50.2,
+    130,
+    40
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "H",
+   "pos": [
+    78.7,
+    130,
+    40
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "L",
+   "pos": [
+    107.3,
+    130,
+    40
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "OUT+",
+   "pos": [
+    135.8,
+    130,
+    40
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "OUT-",
+   "pos": [
+    164.3,
+    130,
+    40
+   ],
+   "exit": "Down"
+  }
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/victron/parts/VIC/ORI121236120.json"
+ }
+}

@@ -52,9 +52,99 @@
   }
  ],
  "func": "pneumatica",
+ "oec": {
+  "standard": "general",
+  "key": "pid_flow_meter",
+  "item": {
+   "name": "Flow meter",
+   "key": "pid_flow_meter",
+   "library": "",
+   "letter": "BF",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Process",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": -8,
+       "y": 0
+      },
+      "b": {
+       "x": -4,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 0
+      },
+      "r": 4,
+      "fill": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 0,
+       "y": 0
+      },
+      "text": "FQ",
+      "size": 2,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 4,
+       "y": 0
+      },
+      "b": {
+       "x": 8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": -8,
+      "y": 0
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": 0
+     },
+     "label": "2"
+    }
+   ],
+   "bridges": [],
+   "category": "process",
+   "function_kind": "FluidComponent"
+  },
+  "h": "f4c569fb",
+  "id": "61e324e40ddcb2102f94a4c90ab6bd4f"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/pid_flow_meter~c071289e.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/general/symbol/pid_flow_meter~c071289e.json"
  }
 }

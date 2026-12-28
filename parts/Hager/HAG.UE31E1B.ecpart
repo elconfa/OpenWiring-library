@@ -18,12 +18,27 @@
   {
    "name": "Hager download center",
    "path": "https://hager.com/de/download-center/suchen?q=UE31E1B",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Component module univers N 450 x 250 mm for NH1 fuse switch disconnectors, with busbar adapter"
+ },
+ "topGroup": "Electrical",
+ "techData": "System: univers N\nRated current: 630 A",
+ "accessory": true,
+ "accessoryMount": "Behind",
+ "fits": [
+  "HAG.LT153"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/UE31E1B.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/hager/parts/HAG/UE31E1B.json"
  }
 }

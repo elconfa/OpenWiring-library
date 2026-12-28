@@ -104,9 +104,165 @@
   }
  ],
  "func": "rele",
+ "oec": {
+  "standard": "iec",
+  "key": "relay_grid_protection",
+  "item": {
+   "name": "Grid and system protection relay (voltage and frequency)",
+   "key": "relay_grid_protection",
+   "library": "",
+   "letter": "K",
+   "class": "relay",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": 0
+       },
+       {
+        "x": 27,
+        "y": 0
+       },
+       {
+        "x": 27,
+        "y": 12
+       },
+       {
+        "x": -3,
+        "y": 12
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 12,
+       "y": 3.8
+      },
+      "text": "U< U>",
+      "size": 2,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 12,
+       "y": 8.4
+      },
+      "text": "f< f>",
+      "size": 2,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 16,
+       "y": -4
+      },
+      "b": {
+       "x": 16,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 24,
+       "y": -4
+      },
+      "b": {
+       "x": 24,
+       "y": 0
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "L1"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "L2"
+    },
+    {
+     "pos": {
+      "x": 16,
+      "y": -4
+     },
+     "label": "L3"
+    },
+    {
+     "pos": {
+      "x": 24,
+      "y": -4
+     },
+     "label": "N"
+    }
+   ],
+   "bridges": [],
+   "category": "measuring",
+   "function_kind": "Generic"
+  },
+  "h": "0c86c9f5",
+  "id": "653369ccdc47c05d5eee1dc1bf1ec942"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/relay_grid_protection~74deb829.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/relay_grid_protection~74deb829.json"
  }
 }

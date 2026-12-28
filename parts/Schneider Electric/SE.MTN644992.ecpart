@@ -1,0 +1,91 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-0c15bb6295188a93",
+ "partNr": "SE.MTN644992",
+ "typeNr": "REG-K/4x230",
+ "orderNr": "MTN644992",
+ "manufacturer": "Schneider Electric",
+ "descr1": "KNX binary input REG-K 4 x 230 V AC, plug-in screw terminals, DIN rail",
+ "productGroup": "Installation devices",
+ "subGroup": "KNX sensor",
+ "voltage": "230 V AC",
+ "width": 45,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "KNX bus",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ],
+   "kind": "Generic",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Channel A",
+   "connections": [
+    "A1",
+    "A2"
+   ],
+   "kind": "Generic",
+   "oecFn": 1
+  },
+  {
+   "pos": 3,
+   "description": "Channel B",
+   "connections": [
+    "B1",
+    "B2"
+   ],
+   "kind": "Generic",
+   "oecFn": 2
+  },
+  {
+   "pos": 4,
+   "description": "Channel C",
+   "connections": [
+    "C1",
+    "C2"
+   ],
+   "kind": "Generic",
+   "oecFn": 3
+  },
+  {
+   "pos": 5,
+   "description": "Channel D",
+   "connections": [
+    "D1",
+    "D2"
+   ],
+   "kind": "Generic",
+   "oecFn": 4
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/MTN644992/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "KNX binary input REG-K 4 x 230 V AC, plug-in screw terminals, DIN rail"
+ },
+ "topGroup": "Electrical",
+ "identifier": "B",
+ "techData": "Bus: KNX\nChannels: 4",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "note": "Contact designations are the channel order, not the device marking.",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/MTN644992.json"
+ }
+}

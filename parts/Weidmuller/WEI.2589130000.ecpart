@@ -1,0 +1,44 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-0120b8b444f86d90",
+ "partNr": "WEI.2589130000",
+ "typeNr": "CD 40X25 4/6 GY",
+ "orderNr": "2589130000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Slotted wiring duct CD 40X25 4/6 GY, 40 x 25 mm, grey, 2 m",
+ "productGroup": "Mounting",
+ "subGroup": "Cable duct",
+ "width": 2000,
+ "height": 40,
+ "depth": 25,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/2589130000",
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/2589130000/downloads",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Slotted wiring duct CD 40X25 4/6 GY, 40 x 25 mm, grey, 2 m"
+ },
+ "topGroup": "Mechanics",
+ "techData": "Slot width / web width: 4/6 mm\nLength: 2 m",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/2589130000.json"
+ }
+}

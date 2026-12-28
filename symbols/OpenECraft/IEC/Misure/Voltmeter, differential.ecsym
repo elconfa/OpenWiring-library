@@ -60,9 +60,111 @@
   }
  ],
  "func": "strumento",
+ "oec": {
+  "standard": "iec",
+  "key": "voltmeter_diff",
+  "item": {
+   "name": "Voltmeter, differential",
+   "key": "voltmeter_diff",
+   "library": "",
+   "letter": "P",
+   "class": "meter",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -3
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 0
+      },
+      "r": 3,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 3
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 0,
+       "y": -0.8
+      },
+      "text": "V",
+      "size": 2,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 0,
+       "y": 1.3
+      },
+      "text": "ΔU",
+      "size": 1.1,
+      "anchor": "Center"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "2"
+    }
+   ],
+   "bridges": [],
+   "category": "measuring",
+   "function_kind": "Meter"
+  },
+  "h": "eee35203",
+  "id": "fc1b62a510b474ed3c2cb8008a6f4887"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/voltmeter_diff~e5224f79.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/voltmeter_diff~e5224f79.json"
  }
 }

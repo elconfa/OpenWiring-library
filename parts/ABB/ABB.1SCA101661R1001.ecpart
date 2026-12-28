@@ -1,0 +1,47 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-1096f5f962c71d12",
+ "partNr": "ABB.1SCA101661R1001",
+ "typeNr": "OXS6X330",
+ "orderNr": "1SCA101661R1001",
+ "manufacturer": "ABB",
+ "descr1": "Shaft OXS6X330 for selector handles, 6 x 330 mm",
+ "productGroup": "Safety devices",
+ "subGroup": "Accessories",
+ "width": 6,
+ "height": 6,
+ "depth": 330,
+ "weight": 0.08,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://new.abb.com/products/1SCA101661R1001",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://new.abb.com/products/1SCA101661R1001",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Shaft OXS6X330 for selector handles, 6 x 330 mm"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Shaft diameter: 6 mm\nShaft length: 330 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of ABB (product pages on new.abb.com)",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/1SCA101661R1001.json"
+ }
+}

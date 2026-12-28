@@ -140,9 +140,210 @@
   }
  ],
  "func": "sensore",
+ "oec": {
+  "standard": "iec",
+  "key": "prox_mag",
+  "item": {
+   "name": "Magnetic sensor",
+   "key": "prox_mag",
+   "library": "",
+   "letter": "B",
+   "class": "sensor",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": -5
+       },
+       {
+        "x": 8,
+        "y": -5
+       },
+       {
+        "x": 8,
+        "y": 5
+       },
+       {
+        "x": -3,
+        "y": 5
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 1,
+        "y": -3.8
+       },
+       {
+        "x": 2.6,
+        "y": -2.2
+       },
+       {
+        "x": 1,
+        "y": -0.6
+       },
+       {
+        "x": -0.6,
+        "y": -2.2
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 0.2,
+        "y": 1
+       },
+       {
+        "x": 1.8,
+        "y": 1
+       },
+       {
+        "x": 1.8,
+        "y": 3.4
+       },
+       {
+        "x": 0.2,
+        "y": 3.4
+       }
+      ],
+      "closed": true,
+      "fill": true
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -8
+      },
+      "b": {
+       "x": 0,
+       "y": -5
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 5
+      },
+      "b": {
+       "x": 0,
+       "y": 8
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": 0
+      },
+      "b": {
+       "x": 12,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 5,
+       "y": 0
+      },
+      "b": {
+       "x": 6,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 6,
+       "y": 0
+      },
+      "b": {
+       "x": 7.4,
+       "y": -1.2
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 7.4,
+       "y": 0
+      },
+      "b": {
+       "x": 8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -8
+     },
+     "label": "BN"
+    },
+    {
+     "pos": {
+      "x": 12,
+      "y": 0
+     },
+     "label": "BK"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 8
+     },
+     "label": "BU"
+    }
+   ],
+   "bridges": [],
+   "category": "sensors",
+   "function_kind": "Sensor"
+  },
+  "h": "247e3c29",
+  "id": "5ca417c34ee46a14f47eb313de40228d"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/prox_mag~2db18fd2.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/prox_mag~2db18fd2.json"
  }
 }

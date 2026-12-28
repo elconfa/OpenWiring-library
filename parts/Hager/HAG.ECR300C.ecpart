@@ -15,6 +15,7 @@
  "height": 90,
  "depth": 65,
  "weight": 0.35,
+ "powerLoss": 2,
  "functionTemplates": [
   {
    "pos": 1,
@@ -30,7 +31,9 @@
     "2S2",
     "3S1",
     "3S2"
-   ]
+   ],
+   "kind": "Meter",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -39,19 +42,37 @@
     "A",
     "B",
     "GND"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 1
   }
  ],
  "docs": [
   {
    "name": "Hager download center",
    "path": "https://hager.com/de/download-center/suchen?q=ECR300C",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Energy meter 3-phase, transformer-operated x/1 A or x/5 A, Modbus, MID, 4 modules"
+ },
+ "topGroup": "Electrical",
+ "identifier": "P",
+ "techData": "Accuracy class: B (MID)\nTransformer ratio: up to 6000/5\nInterface: Modbus RTU\nModules: 4\nPower loss: 2 W",
+ "mounting": "Mounting rail 35 mm",
+ "mountingData": {
+  "power_loss": 2
+ },
+ "price": 214,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/ECR300C.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/hager/parts/HAG/ECR300C.json"
  }
 }

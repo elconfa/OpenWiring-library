@@ -21,7 +21,9 @@
    "connections": [
     "L1",
     "PE"
-   ]
+   ],
+   "kind": "SurgeProtection",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -29,7 +31,9 @@
    "connections": [
     "L2",
     "PE"
-   ]
+   ],
+   "kind": "SurgeProtection",
+   "oecFn": 1
   },
   {
    "pos": 3,
@@ -37,7 +41,9 @@
    "connections": [
     "L3",
     "PE"
-   ]
+   ],
+   "kind": "SurgeProtection",
+   "oecFn": 2
   },
   {
    "pos": 4,
@@ -45,7 +51,9 @@
    "connections": [
     "N",
     "PE"
-   ]
+   ],
+   "kind": "SurgeProtection",
+   "oecFn": 3
   },
   {
    "pos": 5,
@@ -54,12 +62,28 @@
     "11",
     "12",
     "14"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 4
   }
  ],
+ "descriptions": {
+  "en": "Surge arrester DEHNguard M DG M TNS 275 FM, TN-S system, with remote signalling contact"
+ },
+ "topGroup": "Electrical",
+ "identifier": "F",
+ "techData": "Type: 2 (T2)\nNominal discharge current In: 20 kA\nMax. discharge current Imax: 40 kA\nVoltage protection level Up: 1.5 kV\nCircuit: 4+0\nRemote signalling: floating changeover contact",
+ "mounting": "Mounting rail 35 mm",
+ "accessories": [
+  "DEH.952010"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/dehn/parts/DEH/952405.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/dehn/parts/DEH/952405.json"
  }
 }

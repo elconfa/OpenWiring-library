@@ -72,9 +72,140 @@
   }
  ],
  "func": "pompa",
+ "oec": {
+  "standard": "general",
+  "key": "pid_pump",
+  "item": {
+   "name": "Centrifugal pump",
+   "key": "pid_pump",
+   "library": "",
+   "letter": "GP",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Process",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Circle": {
+      "c": {
+       "x": 0,
+       "y": 0
+      },
+      "r": 4,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -4,
+       "y": 0
+      },
+      "b": {
+       "x": -8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 4,
+       "y": -4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 4,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": -4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2.8,
+       "y": 2.8
+      },
+      "b": {
+       "x": -4,
+       "y": 6
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 2.8,
+       "y": 2.8
+      },
+      "b": {
+       "x": 4,
+       "y": 6
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -4,
+       "y": 6
+      },
+      "b": {
+       "x": 4,
+       "y": 6
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": -8,
+      "y": 0
+     },
+     "label": "S"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "P"
+    }
+   ],
+   "bridges": [],
+   "category": "process",
+   "function_kind": "Pump"
+  },
+  "h": "bb830549",
+  "id": "645bc02696f7ff6e84be44ee2d3a162c"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/pid_pump~56cddbdb.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/general/symbol/pid_pump~56cddbdb.json"
  }
 }

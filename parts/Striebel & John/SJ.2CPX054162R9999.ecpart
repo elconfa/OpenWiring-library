@@ -6,7 +6,7 @@
  "typeNr": "BF27M31",
  "orderNr": "2CPX054162R9999",
  "manufacturer": "Striebel & John",
- "descr1": "Meter panel, complete and wired, 3 meter places for electronic meters (eHZ) on BKE-I adapters, 1 reserve place, plug-in connection, wiring 10 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, data sensor 500 mm, 2 field widths, 7 rows, 1050 x 500 x 1",
+ "descr1": "Meter panel, complete and wired, 3 meter places for electronic meters (eHZ) on BKE-I adapters, 1 reserve place, plug-in connection, wiring 10 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, data sensor 500 mm, 2 field widths, 7 rows, 1050 x 500 x 160 mm",
  "productGroup": "Mounting",
  "subGroup": "Meter panel",
  "width": 500,
@@ -17,12 +17,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX054162R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Meter panel, complete and wired, 3 meter places for electronic meters (eHZ) on BKE-I adapters, 1 reserve place, plug-in connection, wiring 10 mm², 63 A, prepared for selective main circuit breakers, main line branch terminal after the meter, data sensor 500 mm, 2 field widths, 7 rows, 1050 x 500 x 160 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Fields: 2\nRows: 7\nPanel: 1050 x 500 mm\nModule spaces: 168\nMeter places: 3 (eHZ, BKE-I)\nReserve places: 1\nRated current: 63 A\nRated voltage: 415 V AC\nNetwork: TN-S\nPoles: 5\nProtection: IP2XC\nMeter wiring: 10 mm²\nRoom for additional devices: 150 mm\nStandard: DIN VDE 0603-1\nColour: RAL 7035\nGross weight: 13.739 kg",
+ "price": 2018,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054162R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054162R9999.json"
  }
 }

@@ -1,0 +1,71 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-529c125834e4b299",
+ "partNr": "WEI.1991780000",
+ "typeNr": "ALO 6",
+ "orderNr": "1991780000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Supply terminal ALO 6, push-in, 6 mm², 800 V, 41 A, dark beige",
+ "productGroup": "Terminals",
+ "subGroup": "Feed-through terminal",
+ "voltage": "800 V",
+ "current": "41 A",
+ "width": 9,
+ "height": 77,
+ "depth": 45.5,
+ "weight": 0.02,
+ "powerLoss": 1.31,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Morsetto",
+   "connections": [],
+   "kind": "Terminal",
+   "oecFn": 0
+  }
+ ],
+ "terminal": {
+  "levels": 1
+ },
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1991780000",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/1991780000",
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1991780000/downloads",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Supply terminal ALO 6, push-in, 6 mm², 800 V, 41 A, dark beige"
+ },
+ "topGroup": "Electrical",
+ "identifier": "X",
+ "techData": "Terminal type: Supply\nCross-section: 6 mm²\nClamping points: 2\nEnd bracket: WEI.1061200000",
+ "mounting": "Mounting rail 35 mm",
+ "mountingData": {
+  "power_loss": 1.31
+ },
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 20,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Weidmüller (eShop product pages)",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1991780000.json"
+ }
+}

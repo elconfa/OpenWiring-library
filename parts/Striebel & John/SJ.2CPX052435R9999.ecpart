@@ -14,12 +14,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX052435R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Cable entry flange for ComfortLine A cabinets, entries 2 x 25.5 mm, 2 x 47.5 mm, 1 x 62 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Entries: 2 x 25.5 mm, 2 x 47.5 mm, 1 x 62 mm\nFaces: Roof, Bottom, Left, Right\nEAN: 4011617524359",
+ "price": 29.3,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX052435R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX052435R9999.json"
  }
 }

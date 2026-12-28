@@ -21,19 +21,33 @@
    "connections": [
     "1",
     "2"
-   ]
+   ],
+   "kind": "Breaker1",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CDS251001R0164",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Miniature circuit breaker S201-C16, 1P C16, 6 kA, 230/400 V AC"
+ },
+ "topGroup": "Electrical",
+ "identifier": "F",
+ "techData": "Characteristic: C\nBreaking capacity: 6 kA\nPoles: 1",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDS251001R0164.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDS251001R0164.json"
  }
 }

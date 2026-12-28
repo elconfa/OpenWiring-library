@@ -21,7 +21,9 @@
    "connections": [
     "A1",
     "A2"
-   ]
+   ],
+   "kind": "Coil",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -30,19 +32,33 @@
     "11",
     "12",
     "14"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 1
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://www.phoenixcontact.com/product/2966171",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Relay module PLC-RSC- 24DC/21, 1 CO, 24 V DC, with base and relay"
+ },
+ "topGroup": "Electrical",
+ "identifier": "K",
+ "techData": "Contacts: 1 CO",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/phoenix_contact/parts/PXC/2966171.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/phoenix_contact/parts/PXC/2966171.json"
  }
 }

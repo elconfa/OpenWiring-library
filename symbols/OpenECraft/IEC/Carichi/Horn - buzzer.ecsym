@@ -117,9 +117,163 @@
   }
  ],
  "func": "lampada-spia",
+ "oec": {
+  "standard": "iec",
+  "key": "horn",
+  "item": {
+   "name": "Horn / buzzer",
+   "key": "horn",
+   "library": "",
+   "letter": "P",
+   "class": "acoustic_signal",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -2
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -2.5,
+        "y": -2
+       },
+       {
+        "x": 2.5,
+        "y": -2
+       },
+       {
+        "x": 2.5,
+        "y": 0.5
+       },
+       {
+        "x": -2.5,
+        "y": 0.5
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": 2.5,
+        "y": 0.5
+       },
+       {
+        "x": 2.4148145,
+        "y": 1.1470476
+       },
+       {
+        "x": 2.1650634,
+        "y": 1.75
+       },
+       {
+        "x": 1.767767,
+        "y": 2.267767
+       },
+       {
+        "x": 1.2499999,
+        "y": 2.6650636
+       },
+       {
+        "x": 0.6470477,
+        "y": 2.9148145
+       },
+       {
+        "x": -1.09278474e-7,
+        "y": 3
+       },
+       {
+        "x": -0.64704764,
+        "y": 2.9148145
+       },
+       {
+        "x": -1.2500001,
+        "y": 2.6650634
+       },
+       {
+        "x": -1.767767,
+        "y": 2.267767
+       },
+       {
+        "x": -2.1650634,
+        "y": 1.7500001
+       },
+       {
+        "x": -2.4148145,
+        "y": 1.1470478
+       },
+       {
+        "x": -2.5,
+        "y": 0.4999998
+       }
+      ],
+      "closed": false,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 3
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "2"
+    }
+   ],
+   "bridges": [],
+   "category": "loads",
+   "function_kind": "Signal"
+  },
+  "h": "1e820b32",
+  "id": "e3696320a436473fde052f751e54c97a"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/horn~9543098f.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/horn~9543098f.json"
  }
 }

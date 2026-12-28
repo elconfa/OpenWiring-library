@@ -81,9 +81,142 @@
   }
  ],
  "func": "resistenza",
+ "oec": {
+  "standard": "iec",
+  "key": "heater",
+  "item": {
+   "name": "Heating element",
+   "key": "heater",
+   "library": "",
+   "letter": "E",
+   "class": "heater",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -3
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -2,
+        "y": -3
+       },
+       {
+        "x": 2,
+        "y": -3
+       },
+       {
+        "x": 2,
+        "y": 3
+       },
+       {
+        "x": -2,
+        "y": 3
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 3
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": -0.5
+      },
+      "b": {
+       "x": 2,
+       "y": -2.5
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": 1
+      },
+      "b": {
+       "x": 2,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": 2.5
+      },
+      "b": {
+       "x": 2,
+       "y": 0.5
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "2"
+    }
+   ],
+   "bridges": [],
+   "category": "loads",
+   "function_kind": "Heater"
+  },
+  "h": "933feadb",
+  "id": "06eb790c7143929b6f6dd80e92144b43"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/heater~bbe81278.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/heater~bbe81278.json"
  }
 }

@@ -83,9 +83,140 @@
   }
  ],
  "func": "pressostato",
+ "oec": {
+  "standard": "iec",
+  "key": "pressure_no",
+  "item": {
+   "name": "Pressure switch NO",
+   "key": "pressure_no",
+   "library": "",
+   "letter": "B",
+   "class": "pressure_sensor",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -2
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 2
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 2
+      },
+      "b": {
+       "x": -2,
+       "y": -2.4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -0.9,
+       "y": 0
+      },
+      "b": {
+       "x": -4,
+       "y": 0
+      },
+      "dashed": true
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -8,
+        "y": -1.5
+       },
+       {
+        "x": -4,
+        "y": -1.5
+       },
+       {
+        "x": -4,
+        "y": 1.5
+       },
+       {
+        "x": -8,
+        "y": 1.5
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": -6,
+       "y": 0
+      },
+      "text": "p",
+      "size": 1.6,
+      "anchor": "Center"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "13"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": "14"
+    }
+   ],
+   "bridges": [],
+   "category": "switches",
+   "function_kind": "Sensor"
+  },
+  "h": "71187b30",
+  "id": "4dbbcb5ee0fd2c626d8c478575e98ee0"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/pressure_no~50839d41.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/pressure_no~50839d41.json"
  }
 }

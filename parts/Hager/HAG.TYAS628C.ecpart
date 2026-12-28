@@ -15,95 +15,126 @@
  "functionTemplates": [
   {
    "pos": 1,
-   "description": "Funzione generica",
+   "description": "KNX bus",
    "connections": [
     "KNX+",
     "KNX-"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 0
   },
   {
    "pos": 2,
-   "description": "Contatto in scambio",
+   "description": "Channel A up / down",
    "connections": [
     "1",
     "2",
     "3"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 1
   },
   {
    "pos": 3,
-   "description": "Contatto in scambio",
+   "description": "Channel B up / down",
    "connections": [
     "4",
     "5",
     "6"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 2
   },
   {
    "pos": 4,
-   "description": "Contatto in scambio",
+   "description": "Channel C up / down",
    "connections": [
     "7",
     "8",
     "9"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 3
   },
   {
    "pos": 5,
-   "description": "Contatto in scambio",
+   "description": "Channel D up / down",
    "connections": [
     "10",
     "11",
     "12"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 4
   },
   {
    "pos": 6,
-   "description": "Contatto in scambio",
+   "description": "Channel E up / down",
    "connections": [
     "13",
     "14",
     "15"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 5
   },
   {
    "pos": 7,
-   "description": "Contatto in scambio",
+   "description": "Channel F up / down",
    "connections": [
     "16",
     "17",
     "18"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 6
   },
   {
    "pos": 8,
-   "description": "Contatto in scambio",
+   "description": "Channel G up / down",
    "connections": [
     "19",
     "20",
     "21"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 7
   },
   {
    "pos": 9,
-   "description": "Contatto in scambio",
+   "description": "Channel H up / down",
    "connections": [
     "22",
     "23",
     "24"
-   ]
+   ],
+   "kind": "Changeover",
+   "oecFn": 8
   }
  ],
  "docs": [
   {
    "name": "Hager download center",
    "path": "https://hager.com/de/download-center/suchen?q=TYAS628C",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "KNX output device for 8 shutters / blinds 230 V AC, 6 A, DIN rail"
+ },
+ "topGroup": "Electrical",
+ "identifier": "K",
+ "techData": "Bus: KNX\nChannels: 8",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "note": "Contact designations are the channel order, not the device marking.",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/TYAS628C.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/hager/parts/HAG/TYAS628C.json"
  }
 }

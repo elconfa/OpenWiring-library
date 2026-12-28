@@ -1,0 +1,52 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-c27c182c1c054578",
+ "partNr": "WEI.1521530000",
+ "typeNr": "AEP 4C 2.5",
+ "orderNr": "1521530000",
+ "manufacturer": "Weidmüller",
+ "descr1": "End plate AEP 4C 2.5 for terminals A4C 2.5, dark beige",
+ "productGroup": "Terminals",
+ "subGroup": "Accessories",
+ "width": 2.1,
+ "height": 75.55,
+ "depth": 29.1,
+ "weight": 0.00245,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1521530000",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/1521530000",
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1521530000/downloads",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "End plate AEP 4C 2.5 for terminals A4C 2.5, dark beige"
+ },
+ "topGroup": "Electrical",
+ "identifier": "X",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 50,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Weidmüller (eShop product pages)",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1521530000.json"
+ }
+}

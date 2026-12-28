@@ -23,12 +23,28 @@
     "L",
     "N",
     "PE"
-   ]
+   ],
+   "kind": "Signal",
+   "oecFn": 0
   }
  ],
+ "descriptions": {
+  "en": "Philips CoreLine Downlight DN140B LED10S/840, 9.5 W, 1100 lm, 4000 K, IP20, round 162 mm, white, for recessed mounting in ceilings"
+ },
+ "topGroup": "Electrical",
+ "identifier": "EA",
+ "techData": "Ceiling mounting: yes\nLuminous flux: 1100 lm\nColour temperature: 4000 K\nProtection: IP20\nImpact resistance: IK02\nProtection class: I\nDimmable: no\nCut-out: 150 - 155 mm\n12NC: 911401631105\nEAN: 8710163325811",
+ "mounting": "Ceiling",
+ "mountingData": {
+  "wall_mount": true
+ },
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/signify/parts/SIG/32581100.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/signify/parts/SIG/32581100.json"
  }
 }

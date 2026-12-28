@@ -65,9 +65,125 @@
  },
  "tagAnchor": "end",
  "func": "morsetto",
+ "oec": {
+  "standard": "ch",
+  "key": "term",
+  "item": {
+   "name": "Terminal, square (CH)",
+   "key": "term",
+   "library": "",
+   "letter": "X",
+   "class": "terminal",
+   "func": "Terminal",
+   "domain": "Electrical",
+   "default_label": "1",
+   "auto_number": false,
+   "show_tag": false,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -1,
+        "y": -1
+       },
+       {
+        "x": 1,
+        "y": -1
+       },
+       {
+        "x": 1,
+        "y": 1
+       },
+       {
+        "x": -1,
+        "y": 1
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 1
+      },
+      "b": {
+       "x": 0,
+       "y": 4
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Field": {
+      "kind": "Tag",
+      "pos": {
+       "x": -1.6,
+       "y": 0
+      },
+      "size": 2,
+      "anchor": "Right"
+     }
+    },
+    {
+     "Field": {
+      "kind": "Label",
+      "pos": {
+       "x": 1.6,
+       "y": 0
+      },
+      "size": 2.2,
+      "anchor": "Left"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": ""
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 4
+     },
+     "label": ""
+    }
+   ],
+   "bridges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "category": "ch"
+  },
+  "h": "1493b49a",
+  "id": "61bc79f6cadf981d9be1f7348f351110"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/ch/symbol/term~599f7703.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/ch/symbol/term~599f7703.json"
  }
 }

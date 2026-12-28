@@ -70,9 +70,121 @@
   }
  ],
  "func": "pneumatica",
+ "oec": {
+  "standard": "general",
+  "key": "fl_silencer",
+  "item": {
+   "name": "Silencer",
+   "key": "fl_silencer",
+   "library": "",
+   "letter": "RN",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Fluid",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -2,
+        "y": -1
+       },
+       {
+        "x": 2,
+        "y": -1
+       },
+       {
+        "x": 2,
+        "y": 3
+       },
+       {
+        "x": -2,
+        "y": 3
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": 0
+      },
+      "b": {
+       "x": 2,
+       "y": 0
+      },
+      "dashed": true
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": 1
+      },
+      "b": {
+       "x": 2,
+       "y": 1
+      },
+      "dashed": true
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -2,
+       "y": 2
+      },
+      "b": {
+       "x": 2,
+       "y": 2
+      },
+      "dashed": true
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "3"
+    }
+   ],
+   "bridges": [],
+   "category": "fluid",
+   "function_kind": "FluidComponent"
+  },
+  "h": "5d16b90b",
+  "id": "1cfc901ae2567874a70cd89b1c748d1e"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/general/symbol/fl_silencer~d55c8673.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/general/symbol/fl_silencer~d55c8673.json"
  }
 }

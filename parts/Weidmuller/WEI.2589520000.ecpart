@@ -1,0 +1,44 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-88156f844e17a13b",
+ "partNr": "WEI.2589520000",
+ "typeNr": "CD 25X25 5/7.5 GY",
+ "orderNr": "2589520000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Slotted wiring duct CD 25X25 5/7.5 GY, 25 x 25 mm, grey, 2 m",
+ "productGroup": "Mounting",
+ "subGroup": "Cable duct",
+ "width": 2000,
+ "height": 25,
+ "depth": 25,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/2589520000",
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/2589520000/downloads",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Slotted wiring duct CD 25X25 5/7.5 GY, 25 x 25 mm, grey, 2 m"
+ },
+ "topGroup": "Mechanics",
+ "techData": "Slot width / web width: 5/7.5 mm\nLength: 2 m",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/2589520000.json"
+ }
+}

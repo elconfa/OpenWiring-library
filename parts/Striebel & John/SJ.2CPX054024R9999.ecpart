@@ -17,12 +17,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX054024R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Media panel with perforated mounting plates, device and wire holders, 2 field widths, 9 rows, 1350 x 500 x 160 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Fields: 2\nRows: 9\nPanel: 1350 x 500 mm\nModule spaces: 216\nGross weight: 7.242 kg\nEAN: 4011617540243",
+ "price": 456,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054024R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054024R9999.json"
  }
 }

@@ -1,0 +1,162 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-e34e8e5a3115c851",
+ "partNr": "VIC.LYN060102010",
+ "typeNr": "Lynx Distributor (M10)",
+ "orderNr": "LYN060102010",
+ "manufacturer": "Victron Energy",
+ "descr1": "DC distribution busbar Lynx Distributor with four MEGA fuse holders, 1000 A, M10",
+ "productGroup": "Safety devices",
+ "subGroup": "Fuse",
+ "voltage": "max. 48 V DC",
+ "current": "1000 A busbar",
+ "width": 180,
+ "height": 190,
+ "depth": 80,
+ "weight": 1.5,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Fusibile",
+   "connections": [
+    "BUS+",
+    "F1"
+   ],
+   "kind": "Fuse",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Fusibile",
+   "connections": [
+    "BUS+",
+    "F2"
+   ],
+   "kind": "Fuse",
+   "oecFn": 1
+  },
+  {
+   "pos": 3,
+   "description": "Fusibile",
+   "connections": [
+    "BUS+",
+    "F3"
+   ],
+   "kind": "Fuse",
+   "oecFn": 2
+  },
+  {
+   "pos": 4,
+   "description": "Fusibile",
+   "connections": [
+    "BUS+",
+    "F4"
+   ],
+   "kind": "Fuse",
+   "oecFn": 3
+  }
+ ],
+ "descriptions": {
+  "en": "DC distribution busbar Lynx Distributor with four MEGA fuse holders, 1000 A, M10"
+ },
+ "topGroup": "Electrical",
+ "identifier": "F",
+ "techData": "Fuses: 4 x MEGA, max. 250 A each\nConnection: M10 studs, negative busbar with 4 x M8 studs (N1 - N4)\nFuse monitoring: LED and VE.Can via Lynx Smart BMS",
+ "mounting": "Wall mounting",
+ "mountingData": {
+  "wall_mount": true
+ },
+ "connectionPoints": [
+  {
+   "pin": "BUS+",
+   "pos": [
+    0,
+    95,
+    20
+   ],
+   "exit": "Left"
+  },
+  {
+   "pin": "F1",
+   "pos": [
+    36,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "F2",
+   "pos": [
+    72,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "F3",
+   "pos": [
+    108,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "F4",
+   "pos": [
+    144,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "N1",
+   "pos": [
+    54,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "N2",
+   "pos": [
+    90,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "N3",
+   "pos": [
+    126,
+    190,
+    20
+   ],
+   "exit": "Down"
+  },
+  {
+   "pin": "N4",
+   "pos": [
+    162,
+    190,
+    20
+   ],
+   "exit": "Down"
+  }
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/victron/parts/VIC/LYN060102010.json"
+ }
+}

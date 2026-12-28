@@ -16,6 +16,7 @@
  "height": 130,
  "depth": 70,
  "weight": 1.25,
+ "powerLoss": 30,
  "functionTemplates": [
   {
    "pos": 1,
@@ -25,19 +26,40 @@
     "PV-",
     "BAT+",
     "BAT-"
-   ]
+   ],
+   "kind": "PowerSupply",
+   "oecFn": 0
   },
   {
    "pos": 2,
    "description": "Funzione generica",
    "connections": [
     "VE.Direct"
-   ]
+   ],
+   "kind": "Generic",
+   "oecFn": 1
   }
  ],
+ "descriptions": {
+  "en": "Solar charge controller SmartSolar MPPT 150/35 with Bluetooth"
+ },
+ "topGroup": "Electrical",
+ "identifier": "T",
+ "techData": "Max. PV input voltage: 150 V\nMPP trackers: 1\nMax. short-circuit current per MPPT: 40 A\nPeak efficiency: 98 %\nProtection: IP43 (electronics IP65)\nCommunication: VE.Direct, Bluetooth",
+ "mounting": "Wall mounting",
+ "mountingData": {
+  "clearance_top": 100,
+  "clearance_bottom": 100,
+  "power_loss": 30,
+  "wall_mount": true
+ },
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/victron/parts/VIC/SCC115035210.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/victron/parts/VIC/SCC115035210.json"
  }
 }

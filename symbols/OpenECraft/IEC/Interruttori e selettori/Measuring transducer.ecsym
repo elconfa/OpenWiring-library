@@ -83,9 +83,138 @@
   }
  ],
  "func": "sensore",
+ "oec": {
+  "standard": "iec",
+  "key": "transmitter",
+  "item": {
+   "name": "Measuring transducer",
+   "key": "transmitter",
+   "library": "",
+   "letter": "B",
+   "class": "sensor",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": -1
+       },
+       {
+        "x": 11,
+        "y": -1
+       },
+       {
+        "x": 11,
+        "y": 6
+       },
+       {
+        "x": -3,
+        "y": 6
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -3,
+       "y": 6
+      },
+      "b": {
+       "x": 11,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 1,
+       "y": 4
+      },
+      "text": "p",
+      "size": 1.8,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 8,
+       "y": 2
+      },
+      "text": "I",
+      "size": 1.8,
+      "anchor": "Center"
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "+"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "-"
+    }
+   ],
+   "bridges": [],
+   "category": "switches",
+   "function_kind": "Transmitter"
+  },
+  "h": "c983061c",
+  "id": "069f116c4ddaa9e1f6b47c4b64a3ec2c"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/transmitter~c1fdc088.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/transmitter~c1fdc088.json"
  }
 }

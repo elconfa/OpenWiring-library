@@ -42,9 +42,78 @@
   }
  ],
  "func": "presa",
+ "oec": {
+  "standard": "iec",
+  "key": "inst_data",
+  "item": {
+   "name": "Data outlet",
+   "key": "inst_data",
+   "library": "",
+   "letter": "X",
+   "class": "signal_outlet",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": -1
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -2.6,
+        "y": -1
+       },
+       {
+        "x": 2.6,
+        "y": -1
+       },
+       {
+        "x": 0,
+        "y": 2.6
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "1"
+    }
+   ],
+   "bridges": [],
+   "category": "installation"
+  },
+  "h": "3289d116",
+  "id": "e9a6f00d749d2a038265ac5acd4179c0"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/inst_data~8d5e7687.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/inst_data~8d5e7687.json"
  }
 }

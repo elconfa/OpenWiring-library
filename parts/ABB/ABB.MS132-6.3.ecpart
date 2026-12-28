@@ -17,7 +17,9 @@
    "connections": [
     "1",
     "2"
-   ]
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -25,7 +27,9 @@
    "connections": [
     "3",
     "4"
-   ]
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
   },
   {
    "pos": 3,
@@ -33,19 +37,33 @@
    "connections": [
     "5",
     "6"
-   ]
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/MS132-6.3",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Manual motor starter MS132-6.3, 4 - 6.3 A, CLASS 10"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Trip class: CLASS 10",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/abb/parts/ABB/MS132-6.3.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/MS132-6.3.json"
  }
 }

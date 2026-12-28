@@ -22,7 +22,9 @@
    "connections": [
     "1",
     "2"
-   ]
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
   },
   {
    "pos": 2,
@@ -30,7 +32,9 @@
    "connections": [
     "3",
     "4"
-   ]
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
   },
   {
    "pos": 3,
@@ -38,7 +42,9 @@
    "connections": [
     "5",
     "6"
-   ]
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
   },
   {
    "pos": 4,
@@ -46,19 +52,33 @@
    "connections": [
     "N",
     "N'"
-   ]
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Hager download center",
    "path": "https://hager.com/de/download-center/suchen?q=CDB640E",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Residual current circuit breaker 4P 40 A, 30 mA, type B, 10 kA, 4 modules"
+ },
+ "topGroup": "Electrical",
+ "identifier": "F",
+ "techData": "Rated residual current: 30 mA\nType: B (AC, pulsating and smooth DC residual currents)\nPoles: 4\nModules: 4",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/CDB640E.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/hager/parts/HAG/CDB640E.json"
  }
 }

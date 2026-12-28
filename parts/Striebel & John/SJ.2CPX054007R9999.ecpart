@@ -17,12 +17,23 @@
   {
    "name": "Pagina del prodotto",
    "path": "https://new.abb.com/products/2CPX054007R9999",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Distribution panel with N/PE Quick plug-in terminals after DIN VDE 0603-1, with connection point zone (APZ), 1 field width, 7 rows, 1050 x 250 mm"
+ },
+ "topGroup": "Electrical",
+ "techData": "Fields: 1\nRows: 7\nPanel: 1050 x 250 mm\nModule spaces: 60\nRow spacing: 125 mm\nDevice rows: 5\nGross weight: 4.965 kg\nEAN: 4011617540076",
+ "price": 422,
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054007R9999.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/striebel_john/parts/SJ/2CPX054007R9999.json"
  }
 }

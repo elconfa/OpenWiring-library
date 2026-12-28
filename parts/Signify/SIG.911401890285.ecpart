@@ -22,19 +22,36 @@
    "connections": [
     "L",
     "N"
-   ]
+   ],
+   "kind": "Signal",
+   "oecFn": 0
   }
  ],
  "docs": [
   {
    "name": "Scheda tecnica",
    "path": "https://www.signify.com/api/assets/v1/file/Signify/content/911401890285_EU.en_SA.PROF.FP/RC132V_G6_36S_840_PSU_W60L60_NOC.pdf",
-   "kind": "datasheet"
+   "kind": "datasheet",
+   "oec": "datasheet"
   }
  ],
+ "descriptions": {
+  "en": "Philips CoreLine Panel gen6 RC132V 36S/840, 26 W, 3600 lm, 4000 K, IP20 / IP44, 595 x 595 mm, for recessed mounting in grid ceilings with visible profiles"
+ },
+ "topGroup": "Electrical",
+ "identifier": "EA",
+ "techData": "Ceiling mounting: yes\nLuminous flux: 3600 lm\nColour temperature: 4000 K\nProtection: IP20 / IP44\nImpact resistance: IK03\nProtection class: II\nDimmable: no\n12NC: 911401890285\nEAN: 8720169735095",
+ "mounting": "Ceiling",
+ "mountingData": {
+  "wall_mount": true
+ },
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/signify/parts/SIG/911401890285.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/signify/parts/SIG/911401890285.json"
  }
 }

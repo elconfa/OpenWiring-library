@@ -111,9 +111,178 @@
   }
  ],
  "func": "alimentatore",
+ "oec": {
+  "standard": "iec",
+  "key": "psu_dcdc",
+  "item": {
+   "name": "DC/DC converter",
+   "key": "psu_dcdc",
+   "library": "",
+   "letter": "T",
+   "class": "converter",
+   "func": {
+    "Main": {
+     "mirror": false
+    }
+   },
+   "domain": "Electrical",
+   "default_label": "",
+   "auto_number": false,
+   "show_tag": true,
+   "show_pin_labels": true,
+   "prims": [
+    {
+     "Poly": {
+      "pts": [
+       {
+        "x": -3,
+        "y": 0
+       },
+       {
+        "x": 11,
+        "y": 0
+       },
+       {
+        "x": 11,
+        "y": 12
+       },
+       {
+        "x": -3,
+        "y": 12
+       }
+      ],
+      "closed": true,
+      "fill": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": -3,
+       "y": 12
+      },
+      "b": {
+       "x": 11,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 1.5,
+       "y": 3.5
+      },
+      "text": "=",
+      "size": 3,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Text": {
+      "pos": {
+       "x": 6.5,
+       "y": 8.5
+      },
+      "text": "=",
+      "size": 3,
+      "anchor": "Center"
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": -4
+      },
+      "b": {
+       "x": 0,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": -4
+      },
+      "b": {
+       "x": 8,
+       "y": 0
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 0,
+       "y": 12
+      },
+      "b": {
+       "x": 0,
+       "y": 16
+      },
+      "dashed": false
+     }
+    },
+    {
+     "Line": {
+      "a": {
+       "x": 8,
+       "y": 12
+      },
+      "b": {
+       "x": 8,
+       "y": 16
+      },
+      "dashed": false
+     }
+    }
+   ],
+   "pins": [
+    {
+     "pos": {
+      "x": 0,
+      "y": -4
+     },
+     "label": "L+"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": -4
+     },
+     "label": "M"
+    },
+    {
+     "pos": {
+      "x": 0,
+      "y": 16
+     },
+     "label": "L+'"
+    },
+    {
+     "pos": {
+      "x": 8,
+      "y": 16
+     },
+     "label": "M'"
+    }
+   ],
+   "bridges": [],
+   "category": "power",
+   "function_kind": "PowerSupply"
+  },
+  "h": "aeaeae0e",
+  "id": "5b30d53b4d1a39efa1d1df5897e18d48"
+ },
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-model/library/iec/symbol/psu_dcdc~9c95ddfc.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/psu_dcdc~9c95ddfc.json"
  }
 }

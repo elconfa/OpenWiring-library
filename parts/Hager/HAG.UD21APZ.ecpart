@@ -18,12 +18,22 @@
   {
    "name": "Hager download center",
    "path": "https://hager.com/de/download-center/suchen?q=UD21APZ",
+   "oec": "catalog",
    "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Component module univers N 300 x 250 mm for the connection point zone (APZ) after VDE-AR-N 4100"
+ },
+ "topGroup": "Electrical",
+ "techData": "System: univers N\nStandard: VDE-AR-N 4100\nFaces: Plate",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
   "author": "OpenECraft contributors",
   "license": "Apache-2.0",
-  "upstream": "https://github.com/nilres/OpenECraft/blob/81ee503264f6d082adb04dd0db53c624658a4db4/crates/openecraft-parts/catalogs/hager/parts/HAG/UD21APZ.json"
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/hager/parts/HAG/UD21APZ.json"
  }
 }
