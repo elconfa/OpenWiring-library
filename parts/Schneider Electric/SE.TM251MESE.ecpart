@@ -1,0 +1,51 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-a3313b0d8becfdec",
+ "partNr": "SE.TM251MESE",
+ "typeNr": "TM251MESE",
+ "orderNr": "TM251MESE",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Modicon M251, controller, ports Ethernet+serial, 24VCC",
+ "productGroup": "PLC",
+ "subGroup": "CPU",
+ "voltage": "20,4…28,8 V",
+ "power": "32,6…40,4 W",
+ "width": 54,
+ "height": 90,
+ "depth": 95,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Alimentatore",
+   "connections": [
+    "+24",
+    "0V"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Funzione generica",
+   "connections": [
+    "Ethernet_1.1",
+    "Ethernet_1.2",
+    "Ethernet_2",
+    "Serial",
+    "USB",
+    "MiniUSB"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/TM251MESE/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/TM251MESE.json"
+ }
+}

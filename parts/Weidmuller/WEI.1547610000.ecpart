@@ -1,0 +1,39 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-5a743cf383529a38",
+ "partNr": "WEI.1547610000",
+ "typeNr": "A2T 2.5",
+ "orderNr": "1547610000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Double-tier feed-through terminal A2T 2.5, push-in, 2.5 mm², 800 V, 24 A, dark beige",
+ "productGroup": "Terminals",
+ "subGroup": "Feed-through terminal",
+ "voltage": "800 V",
+ "current": "24 A",
+ "width": 5.1,
+ "height": 90,
+ "depth": 50.5,
+ "weight": 0.014,
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1547610000",
+   "kind": "datasheet"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1547610000/downloads",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1547610000.json"
+ }
+}

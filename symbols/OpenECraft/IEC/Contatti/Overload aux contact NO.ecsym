@@ -1,0 +1,113 @@
+{
+ "format": "elettrocad-simbolo",
+ "version": 1,
+ "id": "comm:oec-47eeeb11d23f0a4f",
+ "name": "Overload aux contact NO",
+ "letter": "F",
+ "role": "aux",
+ "prims": [
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": -4,
+   "x2": 0,
+   "y2": -2
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": 0,
+   "y2": 4
+  },
+  {
+   "t": "line",
+   "x1": 0,
+   "y1": 2,
+   "x2": -2,
+   "y2": -2.4
+  },
+  {
+   "t": "line",
+   "x1": -0.91,
+   "y1": 0,
+   "x2": -5,
+   "y2": 0,
+   "dash": true
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -8,
+     "y": -1.5
+    },
+    {
+     "x": -5,
+     "y": -1.5
+    },
+    {
+     "x": -5,
+     "y": 1.5
+    },
+    {
+     "x": -8,
+     "y": 1.5
+    }
+   ],
+   "closed": true
+  },
+  {
+   "t": "poly",
+   "pts": [
+    {
+     "x": -7.6,
+     "y": 1
+    },
+    {
+     "x": -7,
+     "y": 1
+    },
+    {
+     "x": -7,
+     "y": -1
+    },
+    {
+     "x": -6,
+     "y": -1
+    },
+    {
+     "x": -6,
+     "y": 1
+    },
+    {
+     "x": -5.4,
+     "y": 1
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "id": "1",
+   "x": 0,
+   "y": -4,
+   "dir": "up",
+   "label": "97"
+  },
+  {
+   "id": "2",
+   "x": 0,
+   "y": 4,
+   "dir": "down",
+   "label": "98"
+  }
+ ],
+ "contact": "NO",
+ "func": "contatto-na",
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-model/library/iec/symbol/ol_no~0cac0460.json"
+ }
+}

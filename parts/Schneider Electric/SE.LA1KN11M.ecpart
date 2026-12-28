@@ -1,0 +1,54 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-3cccad5923f985d6",
+ "partNr": "SE.LA1KN11M",
+ "typeNr": "LA1KN11M",
+ "orderNr": "LA1KN11M",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Auxiliary contact block TeSys K LA1KN11M, 1 NO + 1 NC, screw terminals",
+ "productGroup": "Relays, contactors",
+ "subGroup": "Auxiliary contact block",
+ "voltage": "690 V AC",
+ "width": 38,
+ "height": 30,
+ "depth": 35,
+ "weight": 0.045,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Contatto NA",
+   "connections": [
+    "53",
+    "54"
+   ],
+   "category": "201"
+  },
+  {
+   "pos": 2,
+   "description": "Contatto NC",
+   "connections": [
+    "61",
+    "62"
+   ],
+   "category": "202"
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/LA1KN11M/",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/LA1KN11M/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/LA1KN11M.json"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-be093c32207db009",
+ "partNr": "WEI.1521690000",
+ "typeNr": "A4C 2.5",
+ "orderNr": "1521690000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Feed-through terminal A4C 2.5, push-in, 2.5 mm², 4 clamping points, 800 V, 24 A, dark beige",
+ "productGroup": "Terminals",
+ "subGroup": "Feed-through terminal",
+ "voltage": "800 V",
+ "current": "24 A",
+ "width": 5.1,
+ "height": 77.5,
+ "depth": 36.5,
+ "weight": 0.01,
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1521690000",
+   "kind": "datasheet"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1521690000/downloads",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1521690000.json"
+ }
+}

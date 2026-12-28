@@ -1,0 +1,37 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-b097676501d9610b",
+ "partNr": "WEI.1991810000",
+ "typeNr": "A2C 6 PE",
+ "orderNr": "1991810000",
+ "manufacturer": "Weidmüller",
+ "descr1": "PE terminal A2C 6 PE, push-in, 6 mm², green-yellow",
+ "productGroup": "Terminals",
+ "subGroup": "PE terminal",
+ "width": 8.1,
+ "height": 66.5,
+ "depth": 45.5,
+ "weight": 0.019,
+ "functionTemplates": [],
+ "terminal": {
+  "levels": 1
+ },
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1991810000",
+   "kind": "datasheet"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1991810000/downloads",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1991810000.json"
+ }
+}

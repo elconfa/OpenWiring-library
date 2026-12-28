@@ -1,0 +1,53 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-9f78b49cc6bb311e",
+ "partNr": "SE.A9DE3610",
+ "typeNr": "A9DE3610",
+ "orderNr": "A9DE3610",
+ "manufacturer": "Schneider Electric",
+ "descr1": "RCBO Acti9 iCV40N, 1P+N, characteristic C, 10 A, 30 mA, type AC, 6000 A",
+ "productGroup": "Safety devices",
+ "subGroup": "Residual current device",
+ "voltage": "230 V AC",
+ "current": "10 A",
+ "width": 36,
+ "height": 85,
+ "depth": 73,
+ "weight": 0.21,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo differenziale",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo differenziale",
+   "connections": [
+    "N",
+    "N'"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/A9DE3610/",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9DE3610/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9DE3610.json"
+ }
+}

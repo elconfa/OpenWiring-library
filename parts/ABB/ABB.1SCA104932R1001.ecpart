@@ -1,0 +1,64 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-46e2cd889977a9e7",
+ "partNr": "ABB.1SCA104932R1001",
+ "typeNr": "OT40F4N2",
+ "orderNr": "1SCA104932R1001",
+ "manufacturer": "ABB",
+ "descr1": "Switch-disconnector OT40F4N2, 4P 40 A, front operated, base or DIN rail mounting",
+ "productGroup": "Safety devices",
+ "subGroup": "Main switch",
+ "voltage": "750 V",
+ "current": "40 A",
+ "width": 48,
+ "height": 68,
+ "depth": 56,
+ "weight": 0.125,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo sezionatore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo sezionatore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo sezionatore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Polo sezionatore",
+   "connections": [
+    "7",
+    "8"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://new.abb.com/products/1SCA104932R1001",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/1SCA104932R1001.json"
+ }
+}

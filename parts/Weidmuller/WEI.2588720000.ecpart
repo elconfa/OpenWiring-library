@@ -1,0 +1,33 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-734666938fd15eb3",
+ "partNr": "WEI.2588720000",
+ "typeNr": "CD 100X60 8/12 GY",
+ "orderNr": "2588720000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Slotted wiring duct CD 100X60 8/12 GY, 100 x 60 mm, grey, 2 m",
+ "productGroup": "Mounting",
+ "subGroup": "Cable duct",
+ "width": 2000,
+ "height": 100,
+ "depth": 60,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://eshop.weidmueller.com/en/p/2588720000",
+   "kind": "other"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/2588720000/downloads",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/2588720000.json"
+ }
+}

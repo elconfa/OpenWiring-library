@@ -1,0 +1,69 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-bb8f011c9ce8694a",
+ "partNr": "SE.A9F85416",
+ "typeNr": "A9F85416",
+ "orderNr": "A9F85416",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Miniature circuit breaker Acti9 iC60H, 4P, characteristic D, 16 A, 10000 A (IEC 60898-1)",
+ "productGroup": "Safety devices",
+ "subGroup": "Circuit breaker",
+ "voltage": "230/400 V AC",
+ "current": "16 A",
+ "width": 72,
+ "height": 85,
+ "depth": 78.5,
+ "weight": 0.5,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Polo interruttore",
+   "connections": [
+    "7",
+    "8"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/A9F85416/",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9F85416/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9F85416.json"
+ }
+}

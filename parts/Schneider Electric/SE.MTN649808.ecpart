@@ -1,0 +1,109 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-5dce234cbe5f1b11",
+ "partNr": "SE.MTN649808",
+ "typeNr": "REG-K/8x/10",
+ "orderNr": "MTN649808",
+ "manufacturer": "Schneider Electric",
+ "descr1": "KNX blind actuator REG-K 8-fold, 10 A, manual mode, DIN rail",
+ "productGroup": "Installation devices",
+ "subGroup": "KNX actuator",
+ "voltage": "230 V AC",
+ "current": "10 A",
+ "width": 72,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Funzione generica",
+   "connections": [
+    "KNX+",
+    "KNX-"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Contatto in scambio",
+   "connections": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Contatto in scambio",
+   "connections": [
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "pos": 4,
+   "description": "Contatto in scambio",
+   "connections": [
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "pos": 5,
+   "description": "Contatto in scambio",
+   "connections": [
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "pos": 6,
+   "description": "Contatto in scambio",
+   "connections": [
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "pos": 7,
+   "description": "Contatto in scambio",
+   "connections": [
+    "16",
+    "17",
+    "18"
+   ]
+  },
+  {
+   "pos": 8,
+   "description": "Contatto in scambio",
+   "connections": [
+    "19",
+    "20",
+    "21"
+   ]
+  },
+  {
+   "pos": 9,
+   "description": "Contatto in scambio",
+   "connections": [
+    "22",
+    "23",
+    "24"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/MTN649808/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/MTN649808.json"
+ }
+}

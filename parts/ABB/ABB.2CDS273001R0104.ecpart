@@ -1,0 +1,56 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-2c8dace35490cb15",
+ "partNr": "ABB.2CDS273001R0104",
+ "typeNr": "S203M-C10",
+ "orderNr": "2CDS273001R0104",
+ "manufacturer": "ABB",
+ "descr1": "Miniature circuit breaker S203M-C10, 3P C10, 10 kA, 400 V AC",
+ "productGroup": "Safety devices",
+ "subGroup": "Circuit breaker",
+ "voltage": "400 V AC",
+ "current": "10 A",
+ "width": 52.5,
+ "height": 88,
+ "depth": 69,
+ "weight": 0.336,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://new.abb.com/products/2CDS273001R0104",
+   "kind": "datasheet"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/abb/parts/ABB/2CDS273001R0104.json"
+ }
+}

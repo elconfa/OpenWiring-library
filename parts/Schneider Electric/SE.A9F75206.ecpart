@@ -1,0 +1,53 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-927c329b2780b7b7",
+ "partNr": "SE.A9F75206",
+ "typeNr": "A9F75206",
+ "orderNr": "A9F75206",
+ "manufacturer": "Schneider Electric",
+ "descr1": "Miniature circuit breaker Acti9 iC60N, 2P, characteristic D, 6 A, 6000 A (IEC 60898-1)",
+ "productGroup": "Safety devices",
+ "subGroup": "Circuit breaker",
+ "voltage": "230/400 V AC",
+ "current": "6 A",
+ "width": 36,
+ "height": 85,
+ "depth": 78.5,
+ "weight": 0.25,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Breaker2",
+   "connections": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "pos": 2,
+   "description": "Breaker2",
+   "connections": [
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/A9F75206/",
+   "kind": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9F75206/",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9F75206.json"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "format": "openwiring-articolo",
+ "version": 1,
+ "id": "comm:oec-2bb32b942bb2e6e8",
+ "partNr": "WEI.1527690000",
+ "typeNr": "ZQV 2.5N/10",
+ "orderNr": "1527690000",
+ "manufacturer": "Weidmüller",
+ "descr1": "Cross-connector ZQV 2.5N/10, plug-in, 10 poles, pitch 5.1 mm, 24 A, insulated, orange",
+ "productGroup": "Terminals",
+ "subGroup": "Jumper",
+ "voltage": "400 V",
+ "current": "24 A",
+ "width": 48.7,
+ "height": 2.8,
+ "depth": 24.7,
+ "weight": 0.006,
+ "functionTemplates": [],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://eshop.weidmueller.com/en/p/1527690000",
+   "kind": "datasheet"
+  },
+  {
+   "name": "CAD data, EPLAN data, documents",
+   "path": "https://eshop.weidmueller.com/en/p/1527690000/downloads",
+   "kind": "other"
+  }
+ ],
+ "community": {
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/weidmueller/parts/WEI/1527690000.json"
+ }
+}
