@@ -9,7 +9,8 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, dirname } from 'node:path';
-import { fileProblems, fileText, safeName } from './lib.mjs';
+import { fileProblems, fileText, safeName, PART_FIELDS, OEC_EXTRA_BLOCKED } from './lib.mjs';
+import { partFromOecItem } from './oec-item.mjs';
 import { listFiles } from './validate.mjs';
 import { isOpenEcraftSymbol, symbolFromOpenEcraft, OEC_CATEGORIES, OEC_STANDARDS } from './oec-symbols.mjs';
 
@@ -17,82 +18,42 @@ const ROOT = new URL('..', import.meta.url).pathname;
 export const UPSTREAM = 'https://github.com/nilres/OpenECraft';
 const AUTHOR = 'OpenECraft contributors';
 
-/** Nome italiano delle funzioni (come src/io/openecraftParts.ts dell'app) */
-const NAMES = {
-  Coil: 'Bobina', No: 'Contatto NA', Nc: 'Contatto NC', Changeover: 'Contatto in scambio', PushbuttonNo: 'Pulsante NA',
-  MainContact: 'Contatto di potenza', MainContacts3: 'Contatto di potenza', MainContacts4: 'Contatto di potenza',
-  Breaker1: 'Polo interruttore', Breaker3: 'Polo interruttore', Breaker4: 'Polo interruttore', MotorProtection: 'Polo salvamotore',
-  Overload: 'Polo relè termico', Fuse: 'Fusibile', Fuse3: 'Fusibile', Disconnector3: 'Polo sezionatore', ResidualCurrent: 'Polo differenziale',
-  SurgeProtection: 'Scaricatore di sovratensione', PowerSupply: 'Alimentatore', Signal: 'Segnalazione', SocketOutlet: 'Presa',
-  PlcInput: 'Ingresso PLC', PlcOutput: 'Uscita PLC', PlcAnalogInput: 'Ingresso analogico', PlcAnalogOutput: 'Uscita analogica',
-  Meter: 'Contatore di energia', CurrentTransformer: 'Trasformatore di corrente', PvGenerator: 'Generatore fotovoltaico',
-  Battery: 'Batteria', FluidComponent: 'Componente fluidico', Generic: 'Funzione generica', Terminal: 'Morsetto',
-};
-const POLES = /^(MainContacts\d|Breaker\d|MotorProtection|Overload|Fuse\d|Disconnector\d|ResidualCurrent)$/;
-
-function functionsOf(fns = []) {
-  const out = [];
-  for (const f of fns) {
-    const pins = String(f.pins ?? '').split(/\s+/).filter(Boolean);
-    if (!pins.length) continue;
-    const description = NAMES[f.kind] ?? f.kind;
-    if (POLES.test(f.kind) && pins.length >= 4 && pins.length % 2 === 0) {
-      const n = pins.length / 2;
-      for (let i = 0; i < n; i++) out.push({ pos: out.length + 1, description, connections: [pins[i], pins[i + n]] });
-      continue;
-    }
-    const category = f.kind === 'No' || f.kind === 'PushbuttonNo' ? '201' : f.kind === 'Nc' ? '202' : undefined;
-    out.push({ pos: out.length + 1, description, connections: pins, ...(category ? { category } : {}) });
-  }
-  return out;
-}
-
 const https = u => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/i.test(u) && u.length <= 500;
-const LINK_NAMES = { ProductPage: 'Pagina del prodotto', Downloads: 'Download', Datasheet: 'Scheda tecnica', Manual: 'Manuale' };
-
-function docsOf(p, partLinks) {
-  const fill = url => url.replace(/\{(order_number|type_number|number)\}/g, (_m, k) => encodeURIComponent(String(p[k] || p.type_number || p.number)));
-  const docs = [];
-  const add = (name, path, kind) => { if (https(path) && !docs.some(d => d.path === path) && docs.length < 10) docs.push({ name, path, ...(kind ? { kind } : {}) }); };
-  add('Scheda tecnica', p.datasheet, 'datasheet');
-  for (const l of [...(p.links ?? []), ...partLinks]) {
-    if (!l?.url || (/\{order_number\}/.test(l.url) && !p.order_number)) continue;
-    add(l.title || LINK_NAMES[l.kind] || l.kind || 'Collegamento', fill(l.url), l.kind === 'Manual' ? 'manual' : l.kind === 'Datasheet' ? 'datasheet' : 'other');
-  }
-  return docs;
-}
-
-const num = v => (typeof v === 'number' && Number.isFinite(v) && v > 0 && v < 10000 ? Math.round(v * 1000) / 1000 : undefined);
-const text = (v, max = 300) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : undefined);
 const walk = d => readdirSync(d).flatMap(n => { const p = join(d, n); return statSync(p).isDirectory() ? walk(p) : p.endsWith('.json') ? [p] : []; });
 
-/** Articolo .ecpart da un file di articolo di OpenECraft */
+/**
+ * Articolo .ecpart da un file di articolo di OpenECraft, con la stessa traduzione dell'app (scripts/oec-item.mjs,
+ * da src/io/oecItem.ts): tutti i campi che la libreria ammette, così l'articolo torna identico in OpenECraft.
+ * La descrizione è quella inglese; le altre lingue restano in descriptions.
+ */
 export function toEcpart(item, cat, partLinks, upstream) {
-  const fns = item.functions ?? [];
-  const p = {
-    format: 'openwiring-articolo', version: 1,
-    id: `comm:oec-${createHash('sha256').update(item.number).digest('hex').slice(0, 16)}`,
-    partNr: item.number.trim(),
-    typeNr: text(item.type_number, 120), orderNr: text(item.order_number, 120), manufacturer: text(item.manufacturer, 80) ?? text(cat.manufacturer, 80),
-    descr1: text(item.description), productGroup: text(item.group, 120), subGroup: text(item.subgroup, 120),
-    voltage: text(item.voltage, 60), current: text(item.current, 60), power: text(item.power, 60),
-    width: num(item.width), height: num(item.height), depth: num(item.depth), weight: num(item.weight),
-    functionTemplates: functionsOf(fns),
-    ...(fns.some(f => f.kind === 'Terminal') ? { terminal: { levels: 1 } } : {}),
-  };
-  const docs = docsOf(item, partLinks);
-  if (docs.length) p.docs = docs;
+  const part = partFromOecItem(item, { catalogLinks: partLinks, maker: cat.manufacturer, lang: 'en' });
+  const p = { format: 'openwiring-articolo', version: 1, id: `comm:oec-${createHash('sha256').update(item.number).digest('hex').slice(0, 16)}` };
+  for (const k of PART_FIELDS) if (!['format', 'version', 'id', 'source', 'community'].includes(k) && part[k] !== undefined) p[k] = part[k];
+  p.partNr = p.partNr.trim();
+  if (p.docs) { p.docs = p.docs.filter(d => https(d.path)).slice(0, 10); if (!p.docs.length) delete p.docs; }
+  if (p.oecExtra) { for (const k of OEC_EXTRA_BLOCKED) delete p.oecExtra[k]; if (!Object.keys(p.oecExtra).length) delete p.oecExtra; }
   p.community = { author: AUTHOR, license: 'Apache-2.0', upstream };
-  for (const k of Object.keys(p)) if (p[k] === undefined) delete p[k];
   return p;
 }
 
+/** Stesso contenuto a parte il commit nella fonte: il file resta com'è (niente differenze a ogni commit di OpenECraft) */
+const sameButCommit = (oldText, newText) => oldText.replace(/\/blob\/[0-9a-f]{40}\//g, '/blob/-/') === newText.replace(/\/blob\/[0-9a-f]{40}\//g, '/blob/-/');
+const writeIfChanged = (rel, t) => {
+  const file = join(ROOT, rel);
+  if (existsSync(file) && sameButCommit(readFileSync(file, 'utf8'), t)) return;
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, t);
+};
+
 export function importOpenEcraft(dir, commit) {
   const users = new Set(), ours = new Map(), folders = new Map();
+  // Articoli degli utenti: per codice e per costruttore e numero d'ordine (SCH.A9F79325 e SE.A9F79325 sono lo stesso)
+  const keys = d => [`${(d.manufacturer ?? '').trim().toLowerCase()}|${String(d.partNr ?? '').trim().toLowerCase()}`,
+    ...(d.orderNr ? [`${(d.manufacturer ?? '').trim().toLowerCase()}|#${String(d.orderNr).replace(/\s+/g, '').toLowerCase()}`] : [])];
   for (const rel of listFiles('parts')) {
     const d = JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
-    const key = `${(d.manufacturer ?? '').trim().toLowerCase()}|${d.partNr.trim().toLowerCase()}`;
-    if (d.community?.upstream?.startsWith(`${UPSTREAM}/`)) ours.set(rel, d); else users.add(key);
+    if (d.community?.upstream?.startsWith(`${UPSTREAM}/`)) ours.set(rel, d); else for (const k of keys(d)) users.add(k);
     const f = rel.split('/')[1];
     folders.set(f.toLowerCase(), f);
   }
@@ -106,8 +67,7 @@ export function importOpenEcraft(dir, commit) {
       if (env?.kind !== 'part' || typeof item?.number !== 'string' || !item.number.trim()) continue;
       const upstream = `${UPSTREAM}/blob/${commit}/crates/openecraft-parts/catalogs/${id}/${relative(join(dir, id), file).split('\\').join('/')}`.replace(/ /g, '%20');
       const p = toEcpart(item, cat, partLinks, upstream);
-      const key = `${(p.manufacturer ?? '').toLowerCase()}|${p.partNr.toLowerCase()}`;
-      if (users.has(key)) { skipped.push(p.partNr); continue; }
+      if (keys(p).some(k => users.has(k))) { skipped.push(p.partNr); continue; }
       const m = safeName(p.manufacturer || 'Varie', 'Varie');
       const folder = folders.get(m.toLowerCase()) ?? m;
       folders.set(folder.toLowerCase(), folder);
@@ -116,8 +76,7 @@ export function importOpenEcraft(dir, commit) {
       const t = fileText(p);
       const pr = fileProblems(rel, t);
       if (pr.length) { problems.push(`${rel}: ${pr.join('; ')}`); continue; }
-      mkdirSync(join(ROOT, dirname(rel)), { recursive: true });
-      writeFileSync(join(ROOT, rel), t);
+      writeIfChanged(rel, t);
       written.add(rel.toLowerCase());
     }
   }
@@ -149,8 +108,7 @@ export function importOpenEcraftSymbols(dir, commit) {
       const t = fileText(data);
       const pr = fileProblems(rel, t);
       if (pr.length) { problems.push(`${rel}: ${pr.join('; ')}`); continue; }
-      mkdirSync(join(ROOT, dirname(rel)), { recursive: true });
-      writeFileSync(join(ROOT, rel), t);
+      writeIfChanged(rel, t);
       written.add(rel.toLowerCase());
     }
   }

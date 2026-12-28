@@ -1,9 +1,21 @@
 // File generato da src/io/openecraftSymbolsCore.ts di OpenWiring (esbuild): non modificarlo a mano.
+// src/model/symbolVariants.ts
+function evalWhen(expr, values) {
+  return expr.split(/\s+or\s+/).some((alt) => alt.split(/\s+and\s+/).every((term) => {
+    const neg = /^not\s+/.test(term.trim());
+    const t = term.trim().replace(/^not\s+/, "");
+    const m = /^(\w+)\s*(=|!=)\s*(\S+)$/.exec(t);
+    const v = m ? m[2] === "=" ? values[m[1]] === m[3] : values[m[1]] !== m[3] : ["true", "1", "yes"].includes((values[t] ?? "").toLowerCase());
+    return neg ? !v : v;
+  }));
+}
+
+// src/io/openecraftSymbolsCore.ts
 function isOpenEcraftSymbol(d) {
   const x = d;
   return !!x && x.kind === "symbol" && !!x.item && Array.isArray(x.item.prims) && Array.isArray(x.item.pins) && typeof x.item.name === "string";
 }
-const BY_KIND = {
+var BY_KIND = {
   Coil: "bobina",
   No: "contatto-na",
   SwitchNo: "contatto-na",
@@ -62,7 +74,7 @@ const BY_KIND = {
   Transmitter: "sensore",
   Thermistor: "sonda-temperatura"
 };
-const BY_CLASS = {
+var BY_CLASS = {
   luminaire: "illuminazione",
   signal_lamp: "lampada-spia",
   acoustic_signal: "cicalino",
@@ -110,7 +122,7 @@ const BY_CLASS = {
   optocoupler: "semiconduttore",
   plc: "plc-modulo"
 };
-const SPECIFIC = /* @__PURE__ */ new Set(["position_switch", "temperature_sensor", "pressure_sensor", "level_sensor", "flow_sensor", "smoke_detector"]);
+var SPECIFIC = /* @__PURE__ */ new Set(["position_switch", "temperature_sensor", "pressure_sensor", "level_sensor", "flow_sensor", "smoke_detector"]);
 function specificFunction(cls, name) {
   if (cls && SPECIFIC.has(cls)) return BY_CLASS[cls];
   if (cls !== "manual_switch") return void 0;
@@ -123,7 +135,7 @@ function specificFunction(cls, name) {
   if (/push|button/.test(n)) return /\bnc\b|break/.test(n) ? "pulsante-nc" : /\bno\b|make/.test(n) ? "pulsante-na" : "pulsante";
   return "interruttore-comando";
 }
-const OEC_CATEGORIES = {
+var OEC_CATEGORIES = {
   switches: "Interruttori e selettori",
   loads: "Carichi",
   protection: "Protezioni",
@@ -144,9 +156,9 @@ const OEC_CATEGORIES = {
   plc: "PLC",
   plugs: "Spine e prese"
 };
-const OEC_STANDARDS = { iec: "IEC", nfpa: "NFPA", general: "Generali", ch: "Svizzera" };
-const WITH_AUX = /^(Coil|Breaker\d|MotorProtection|Overload|ResidualCurrent|Disconnector\d|MainContacts\d|MainContact)$/;
-const AUX = {
+var OEC_STANDARDS = { iec: "IEC", nfpa: "NFPA", general: "Generali", ch: "Svizzera" };
+var WITH_AUX = /^(Coil|Breaker\d|MotorProtection|Overload|ResidualCurrent|Disconnector\d|MainContacts\d|MainContact)$/;
+var AUX = {
   No: { contact: "NO" },
   Nc: { contact: "NC" },
   Changeover: { contact: "CO" },
@@ -156,19 +168,11 @@ const AUX = {
   NoOffDelay: { contact: "NO", timed: true },
   NcOffDelay: { contact: "NC", timed: true }
 };
-const r = (n) => Math.round(n * 1e3) / 1e3;
-const anchorOf = (a) => a === "Left" ? "start" : a === "Right" ? "end" : "middle";
-const baseline = (y, size) => r(y + size * 0.35);
-function evalWhen(expr, values) {
-  return expr.split(/\s+or\s+/).some((alt) => alt.split(/\s+and\s+/).every((term) => {
-    const neg = /^not\s+/.test(term.trim());
-    const t = term.trim().replace(/^not\s+/, "");
-    const m = /^(\w+)\s*(=|!=)\s*(\S+)$/.exec(t);
-    const v = m ? m[2] === "=" ? values[m[1]] === m[3] : values[m[1]] !== m[3] : ["true", "1", "yes"].includes((values[t] ?? "").toLowerCase());
-    return neg ? !v : v;
-  }));
-}
-function primOf(p, values, out, tag) {
+var r = (n) => Math.round(n * 1e3) / 1e3;
+var anchorOf = (a) => a === "Left" ? "start" : a === "Right" ? "end" : "middle";
+var baseline = (y, size) => r(y + size * 0.35);
+function primOf(p, out, tag, when) {
+  const n = out.length;
   if (p.Line) out.push({ t: "line", x1: r(p.Line.a.x), y1: r(p.Line.a.y), x2: r(p.Line.b.x), y2: r(p.Line.b.y), ...p.Line.dashed ? { dash: true } : {} });
   else if (p.Circle) out.push({ t: "circle", cx: r(p.Circle.c.x), cy: r(p.Circle.c.y), r: r(p.Circle.r), ...p.Circle.fill ? { fill: true } : {} });
   else if (p.Poly && p.Poly.pts.length >= 2) out.push({ t: "poly", pts: p.Poly.pts.map((q) => ({ x: r(q.x), y: r(q.y) })), ...p.Poly.closed ? { closed: true } : {}, ...p.Poly.fill ? { fill: true } : {} });
@@ -178,7 +182,17 @@ function primOf(p, values, out, tag) {
   } else if (p.Field?.kind === "Tag" && !tag.pos) {
     tag.pos = { x: r(p.Field.pos.x), y: baseline(p.Field.pos.y, p.Field.size ?? 2.5) };
     tag.anchor = anchorOf(p.Field.anchor);
-  } else if (p.When && evalWhen(p.When.when, values)) primOf(p.When.draw, values, out, tag);
+  } else if (p.When) primOf(p.When.draw, out, tag, when ? `${when} and ${p.When.when}` : p.When.when);
+  if (when && out.length > n && !p.When) out[out.length - 1].when = when;
+}
+function oecSymbolHash(s) {
+  const text = JSON.stringify([s.name, s.letter, s.prims, s.pins.map((p) => [p.x, p.y, p.label, p.when ?? ""]), s.inputs ?? []]);
+  let h = 2166136261;
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h.toString(16).padStart(8, "0");
 }
 function pinDir(p, b) {
   const d = [[p.y - b.y0, "up"], [b.y1 - p.y, "down"], [p.x - b.x0, "left"], [b.x1 - p.x, "right"]];
@@ -206,13 +220,18 @@ function bounds(prims, pins) {
 function symbolFromOpenEcraft(f, source = "OpenECraft (MIT o Apache-2.0)", guess = () => "altro") {
   const it = f.item;
   const std = f.standard ?? "general";
-  const values = Object.fromEntries((it.inputs ?? []).map((i) => [i.name, String(i.default ?? "")]));
+  const inputs = (it.inputs ?? []).map((i) => ({
+    name: i.name,
+    kind: i.kind === "number" ? "number" : i.kind === "text" ? "text" : "bool",
+    default: String(i.default ?? (i.kind === "bool" || !i.kind ? "false" : "")),
+    ...Array.isArray(i.values) && i.values.length ? { values: i.values.map(String) } : {}
+  }));
   const prims = [];
   const tag = {};
-  for (const p of it.prims) primOf(p, values, prims, tag);
+  for (const p of it.prims) primOf(p, prims, tag);
   const pts = it.pins.map((p) => ({ x: r(p.pos.x), y: r(p.pos.y) }));
   const b = bounds(prims, pts);
-  const pins = it.pins.map((p, i) => ({ id: String(i + 1), x: pts[i].x, y: pts[i].y, dir: pinDir(pts[i], b), label: p.label ?? "" }));
+  const pins = it.pins.map((p, i) => ({ id: String(i + 1), x: pts[i].x, y: pts[i].y, dir: pinDir(pts[i], b), label: p.label ?? "", ...p.when ? { when: p.when } : {} }));
   const fn = it.func;
   const aux = typeof fn === "object" && fn?.Aux ? AUX[fn.Aux] : void 0;
   const role = aux ? "aux" : fn === "Terminal" ? "terminal" : fn === "Potential" ? "potential" : fn === "Interruption" ? "link" : typeof fn === "object" && fn?.Main !== void 0 && WITH_AUX.test(it.function_kind ?? "") ? "main" : "single";
@@ -225,18 +244,23 @@ function symbolFromOpenEcraft(f, source = "OpenECraft (MIT o Apache-2.0)", guess
     role,
     prims,
     pins,
+    ...inputs.length ? { inputs } : {},
     ...aux ? { contact: aux.contact, ...aux.timed ? { timed: true } : {} } : {},
     ...tag.pos ? { tagPos: tag.pos, ...tag.anchor ? { tagAnchor: tag.anchor } : {} } : {},
     source
   };
   const func = specificFunction(it.class, it.name) ?? BY_KIND[it.function_kind ?? ""] ?? BY_CLASS[it.class ?? ""];
   sym.func = func ?? guess(sym);
+  sym.oec = { standard: std, key: it.key ?? f.key ?? it.name, item: it, h: oecSymbolHash(sym), ...f.id ? { id: f.id } : {} };
   return sym;
 }
 export {
+  BY_CLASS,
+  BY_KIND,
   OEC_CATEGORIES,
   OEC_STANDARDS,
   evalWhen,
   isOpenEcraftSymbol,
+  oecSymbolHash,
   symbolFromOpenEcraft
 };

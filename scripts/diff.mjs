@@ -71,7 +71,9 @@ export function diffReport(base, head = 'HEAD', max = 200) {
     const ch = diffItems(before, after);
     out.push(`#### ✏️ ${label(rel, after)}${moved}`);
     if (before.id !== after.id) out.push(`> ⚠️ id cambiato · id changed: ${before.id} → ${after.id}`);
-    if (stable(before.community) !== stable(after.community)) out.push(`> autore/licenza · author/licence: ${show(before.community?.author)} ${show(before.community?.license)} → ${show(after.community?.author)} ${show(after.community?.license)}`);
+    // La fonte cambia a ogni commit di OpenECraft: conta solo se cambia il file
+    const who = c => stable({ ...(c ?? {}), upstream: String(c?.upstream ?? '').replace(/\/blob\/[0-9a-f]{40}\//, '/blob/-/') });
+    if (who(before.community) !== who(after.community)) out.push(`> autore/licenza · author/licence: ${show(before.community?.author)} ${show(before.community?.license)} → ${show(after.community?.author)} ${show(after.community?.license)}`);
     out.push(ch.length ? ['| Campo · Field | Prima · Before | Dopo · After |', '|---|---|---|', ...ch.map(r => `| ${r.map(cell).join(' | ')} |`)].join('\n') : '_nessuna differenza nei dati · no data changes_');
   }
   return n ? `### Differenze · Changes (${n})\n\n${out.join('\n\n')}\n` : '### Nessun elemento cambiato · No items changed\n';

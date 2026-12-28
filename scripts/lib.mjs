@@ -35,7 +35,16 @@ export const kindOfRel = rel => Object.keys(KINDS).find(k => rel.startsWith(`${K
  * Campi di un articolo che si condividono (niente prezzi, fornitori, foto, file o attributi dei cataloghi);
  * docs: solo indirizzi web (scheda tecnica e manuali pubblici del produttore, la fonte dei dati)
  */
-export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'subGroup', 'voltage', 'current', 'power', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'docs', 'source', 'community'];
+export const PART_FIELDS = ['format', 'version', 'id', 'partNr', 'typeNr', 'orderNr', 'manufacturer', 'descr1', 'descr2', 'productGroup', 'subGroup', 'voltage', 'current', 'power', 'width', 'height', 'depth', 'weight', 'powerLoss', 'symbolId', 'functionTemplates', 'cable', 'kit', 'connectorType', 'terminal', 'docs', 'source', 'community',
+  // Campi di OpenECraft (stessi nomi dell'app, src/model/types.ts; vedi src/io/oecItem.ts)
+  'descriptions', 'topGroup', 'identifier', 'techData', 'certificates', 'mounting', 'mountingData', 'accessory', 'accessoryMount',
+  'accessories', 'fits', 'connectionPoints', 'oecExtra',
+  // Solo negli articoli presi da altri progetti (community.upstream): prezzo di listino, confezione, note e licenza del loro file
+  'price', 'currency', 'priceUnit', 'packQty', 'qtyUnit', 'note', 'notes', 'license'];
+/** Campi che un invio dall'app non porta (prezzi, confezioni e note dell'utente restano suoi) */
+export const UPSTREAM_ONLY_FIELDS = ['price', 'currency', 'priceUnit', 'packQty', 'qtyUnit', 'note', 'notes', 'license'];
+/** Campi di OpenECraft che non entrano nella libreria nemmeno in oecExtra: dati EPLAN, modelli e dati del server */
+export const OEC_EXTRA_BLOCKED = ['source_data', 'eplan_macro', 'eplan_variants', 'native_macro', 'picture', 'model_2d', 'model_3d', 'photometry', 'attachments', 'portal_id', 'catalog', 'revision', 'modified', 'prices'];
 const DOC_KINDS = ['datasheet', 'ce', 'ul', 'decl', 'manual', 'other'];
 const webUrl = v => typeof v === 'string' && v.length <= 500 && /^https:\/\/[^\s"'<>]+$/i.test(v);
 /** Problemi dei documenti di un articolo: al massimo 10 indirizzi https con nome e tipo */
@@ -43,7 +52,8 @@ function docsProblems(docs) {
   if (docs === undefined) return [];
   if (!Array.isArray(docs) || docs.length > 10) return ['docs deve essere un elenco di al massimo 10 documenti'];
   for (const d of docs) {
-    if (!d || typeof d !== 'object' || Object.keys(d).some(k => !['name', 'path', 'kind'].includes(k))) return ['documento non valido: { name, path, kind }'];
+    if (!d || typeof d !== 'object' || Object.keys(d).some(k => !['name', 'path', 'kind', 'oec'].includes(k))) return ['documento non valido: { name, path, kind, oec }'];
+    if (d.oec !== undefined && !['datasheet', 'link', 'catalog'].includes(d.oec)) return [`documento: oec sconosciuto «${d.oec}»`];
     if (!webUrl(d.path)) return [`documento non valido: «${String(d.path).slice(0, 80)}» (solo indirizzi https://, niente file)`];
     if (typeof d.name !== 'string' || !d.name.trim() || d.name.length > 120) return ['documento senza nome (o nome troppo lungo)'];
     if (d.kind !== undefined && !DOC_KINDS.includes(d.kind)) return [`tipo di documento sconosciuto: ${d.kind}`];
@@ -178,9 +188,34 @@ export function partProblems(rel, text) {
   if (p.functionTemplates !== undefined && !Array.isArray(p.functionTemplates)) out.push('functionTemplates deve essere un elenco');
   out.push(...docsProblems(p.docs));
   if (p.symbolId !== undefined && (typeof p.symbolId !== 'string' || /^(user:|file:|bb:)/.test(p.symbolId))) out.push('simbolo collegato non condiviso: invialo insieme all\'articolo');
-  for (const k of ['width', 'height', 'depth', 'weight', 'powerLoss']) if (p[k] !== undefined && !num(p[k])) out.push(`${k} non valido`);
+  for (const k of ['width', 'height', 'depth', 'weight', 'powerLoss', 'packQty']) if (p[k] !== undefined && !num(p[k])) out.push(`${k} non valido`);
+  out.push(...oecFieldProblems(p));
+  if (!isUpstream(p.community)) { const own = UPSTREAM_ONLY_FIELDS.filter(k => p[k] !== undefined); if (own.length) out.push(`campi non ammessi negli articoli degli utenti: ${own.join(', ')} (niente prezzi, confezioni né note)`); }
+  if (p.price !== undefined && !(typeof p.price === 'number' && p.price >= 0 && p.price < 1e7)) out.push('price non valido');
+  for (const [k, max] of [['currency', 3], ['license', 500]]) if (p[k] !== undefined && !str(p[k], max)) out.push(`${k} non valido`);
   if (p.source !== undefined && (typeof p.source !== 'string' || p.source.length > 300 || IMPORTED_PART.test(p.source))) out.push(`provenienza non condivisibile: «${p.source}» (articoli importati da EDZ, XML, listini o Excel non si accettano)`);
   return [...out, ...communityProblems(p.community), ...textChecks(text)];
+}
+
+const str = (v, max) => typeof v === 'string' && v.length <= max;
+const strList = (v, n, max) => Array.isArray(v) && v.length <= n && v.every(x => str(x, max));
+const plainObject = v => !!v && typeof v === 'object' && !Array.isArray(v);
+/** Problemi dei campi di OpenECraft di un articolo */
+function oecFieldProblems(p) {
+  const out = [];
+  for (const [k, max] of [['note', 2000], ['topGroup', 40], ['identifier', 10], ['techData', 4000], ['certificates', 300], ['mounting', 120], ['accessoryMount', 20], ['qtyUnit', 20]])
+    if (p[k] !== undefined && !str(p[k], max)) out.push(`${k} non valido (testo di al massimo ${max} caratteri)`);
+  for (const k of ['descriptions', 'notes'])
+    if (p[k] !== undefined && (!plainObject(p[k]) || Object.entries(p[k]).some(([l, v]) => !/^[a-z]{2}(-[a-z]{2})?$/.test(l) || !str(v, 2000)))) out.push(`${k} non valido: { codice di lingua: testo }`);
+  for (const k of ['accessories', 'fits']) if (p[k] !== undefined && !strList(p[k], 2000, 80)) out.push(`${k} non valido: elenco di codici`);
+  if (p.accessory !== undefined && typeof p.accessory !== 'boolean') out.push('accessory deve essere true o false');
+  if (p.mountingData !== undefined && !plainObject(p.mountingData)) out.push('mountingData deve essere un oggetto');
+  if (p.connectionPoints !== undefined && (!Array.isArray(p.connectionPoints) || p.connectionPoints.length > MAX_PINS || p.connectionPoints.some(c => !plainObject(c)))) out.push('connectionPoints non valido');
+  if (p.oecExtra !== undefined) {
+    if (!plainObject(p.oecExtra)) out.push('oecExtra deve essere un oggetto');
+    else { const bad = Object.keys(p.oecExtra).filter(k => OEC_EXTRA_BLOCKED.includes(k)); if (bad.length) out.push(`oecExtra: campi non ammessi ${bad.join(', ')} (dati EPLAN, modelli, foto o dati del server)`); }
+  }
+  return out;
 }
 
 /** Problemi di un file della libreria, secondo la cartella */
