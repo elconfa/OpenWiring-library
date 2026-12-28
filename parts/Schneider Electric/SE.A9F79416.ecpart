@@ -1,16 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9DE2606",
- "typeNr": "A9DE2606",
- "orderNr": "A9DE2606",
+ "partNr": "SE.A9F79416",
+ "typeNr": "A9F79416",
+ "orderNr": "A9F79416",
  "manufacturer": "Schneider Electric",
+ "descr1": "Interruttore magnetotermico iC60N 4P C 16A",
+ "descr2": "16A",
  "functionTemplates": [],
- "id": "comm:50d8e76cef8e079b",
+ "id": "comm:6525ce2864deedd2",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9DE2606/",
+   "path": "https://www.se.com/it/it/product/A9F79416/",
    "kind": "datasheet"
   }
  ],

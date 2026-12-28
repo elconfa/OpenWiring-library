@@ -1,30 +1,34 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.XZCP1141L5",
- "typeNr": "XZCP1141L5",
- "orderNr": "XZCP1141L5",
+ "partNr": "SE.VW3M8102R50",
+ "typeNr": "VW3M8102R50",
+ "orderNr": "VW3M8102R50",
  "manufacturer": "Schneider Electric",
- "descr1": "Cavo con connettore precablato XZ, diritto femmina, M12, 4 poli",
- "descr2": "5m",
+ "descr1": "Cavo encoder M23 - RJ45, 5M",
  "productGroup": "CAVO",
  "functionTemplates": [],
  "cable": {
-  "marking": "colors",
+  "marking": "numbers",
   "conductors": [
-   "WH",
-   "BN",
-   "GN",
-   "YE"
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
   ],
-  "cross": "0.2",
+  "cross": "0.34",
+  "shield": true,
   "pieces": true
  },
- "id": "comm:a8e01303d54498c1",
+ "id": "comm:e74e927442c1e776",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/XZCP1141L5/",
+   "path": "https://www.se.com/it/it/product/VW3M8102R50/",
    "kind": "datasheet"
   }
  ],

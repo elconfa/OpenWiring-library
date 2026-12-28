@@ -1,18 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9F75216",
- "typeNr": "A9F75216",
- "orderNr": "A9F75216",
+ "partNr": "SE.A9F79325",
+ "typeNr": "A9F79325",
+ "orderNr": "A9F79325",
  "manufacturer": "Schneider Electric",
- "descr1": "Interruttore magnetotermico iC60N 2P D 16A",
- "descr2": "16A",
+ "descr1": "Interruttore magnetotermico iC60N 3P C 25A",
+ "descr2": "25A",
  "functionTemplates": [],
- "id": "comm:98b16e2134b64011",
+ "id": "comm:24fab729a2970313",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9F75216/",
+   "path": "https://www.se.com/it/it/product/A9F79325/",
    "kind": "datasheet"
   }
  ],

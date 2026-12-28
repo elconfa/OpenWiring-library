@@ -1,19 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9F79206",
- "typeNr": "A9F79206",
- "orderNr": "A9F79206",
+ "partNr": "SE.83159",
+ "typeNr": "83159",
+ "orderNr": "83159",
  "manufacturer": "Schneider Electric",
- "descr1": "Interruttore magnetotermico iC60N 2P C 6A 6000A",
- "descr2": "6A C",
- "productGroup": "MAGNETOTERMICO",
+ "descr1": "Presa fissa BT da parete IP67 16A 380V 3P+N+T",
+ "descr2": "16A",
  "functionTemplates": [],
- "id": "comm:956b8b437d5377f6",
+ "id": "comm:f97a12c35e56ca33",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9F79206/",
+   "path": "https://www.se.com/it/it/product/83159/",
    "kind": "datasheet"
   }
  ],

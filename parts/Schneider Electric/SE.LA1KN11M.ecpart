@@ -1,18 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9F75206",
- "typeNr": "A9F75206",
- "orderNr": "A9F75206",
+ "partNr": "SE.LA1KN11M",
+ "typeNr": "LA1KN11M",
+ "orderNr": "LA1KN11M",
  "manufacturer": "Schneider Electric",
- "descr1": "Interruttore magnetotermico iC60N 2P D 6A",
- "descr2": "6A",
+ "descr1": "Contatto ausiliario - 1NO + 1NC per LP1K09004BD",
+ "productGroup": "TELERUTTORE",
  "functionTemplates": [],
- "id": "comm:4848e069c0ef3c9b",
+ "id": "comm:788a7e73f73aa56f",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9F75206/",
+   "path": "https://www.se.com/it/it/product/LA1KN11M/",
    "kind": "datasheet"
   }
  ],

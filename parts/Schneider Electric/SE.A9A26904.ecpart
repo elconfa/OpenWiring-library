@@ -1,18 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.LA1KN11M",
- "typeNr": "LA1KN11M",
- "orderNr": "LA1KN11M",
+ "partNr": "SE.A9A26904",
+ "typeNr": "A9A26904",
+ "orderNr": "A9A26904",
  "manufacturer": "Schneider Electric",
- "descr1": "Contatto ausiliario - 1NO + 1NC per LP1K09004BD",
- "productGroup": "TELERUTTORE",
+ "descr1": "Contatto ausiliario Acti9 iOF per iC40/iC60/iID/iSW-NA/RCA/ARA",
+ "symbolId": "co",
  "functionTemplates": [],
- "id": "comm:788a7e73f73aa56f",
+ "id": "comm:ddbc2e38c1747c6a",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/LA1KN11M/",
+   "path": "https://www.se.com/it/it/product/A9A26904/",
    "kind": "datasheet"
   }
  ],

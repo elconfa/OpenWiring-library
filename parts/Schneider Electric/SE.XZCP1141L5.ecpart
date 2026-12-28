@@ -1,29 +1,30 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.XZCP0941L10",
- "typeNr": " XZCP0941L10",
- "orderNr": " XZCP0941L10",
+ "partNr": "SE.XZCP1141L5",
+ "typeNr": "XZCP1141L5",
+ "orderNr": "XZCP1141L5",
  "manufacturer": "Schneider Electric",
- "descr1": "Cavo con connettore precablato XZ, diritto femmina, M8, 4 poli, cavo in PUR, 10 m",
- "descr2": "10M",
+ "descr1": "Cavo con connettore precablato XZ, diritto femmina, M12, 4 poli",
+ "descr2": "5m",
+ "productGroup": "CAVO",
  "functionTemplates": [],
  "cable": {
   "marking": "colors",
   "conductors": [
-   "BN",
    "WH",
-   "BU",
-   "BK"
+   "BN",
+   "GN",
+   "YE"
   ],
-  "cross": "0.34",
+  "cross": "0.2",
   "pieces": true
  },
- "id": "comm:196990a245ace7b9",
+ "id": "comm:a8e01303d54498c1",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/XZCP0941L10/",
+   "path": "https://www.se.com/it/it/product/XZCP1141L5/",
    "kind": "datasheet"
   }
  ],

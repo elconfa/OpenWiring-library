@@ -1,17 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9F75306",
- "typeNr": "A9F75306",
- "orderNr": "A9F75306",
+ "partNr": "SE.R9R46225",
+ "typeNr": "R9R46225",
+ "orderNr": "R9R46225",
  "manufacturer": "Schneider Electric",
- "descr2": "iC60N 3P D 6A",
+ "descr1": "Interruttore differenziale, 2P, 25 A, 30 mA, Tipo F-SI",
+ "productGroup": "MAGNETOTERMICO",
  "functionTemplates": [],
- "id": "comm:f9bfbeca602a5c28",
+ "id": "comm:32712753ff6bac41",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9F75306/",
+   "path": "https://www.se.com/it/it/product/R9R46225/",
    "kind": "datasheet"
   }
  ],

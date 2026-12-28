@@ -1,18 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9DE3716",
- "typeNr": "A9DE3716",
- "orderNr": "A9DE3716",
+ "partNr": "SE.LP1K09004BD",
+ "typeNr": "LP1K09004BD",
+ "orderNr": "LP1K09004BD",
  "manufacturer": "Schneider Electric",
- "descr1": "Interruttore magnetotermico differenziale iCV40N 3P+N C 16A 30mA Tipo AC",
- "descr2": "16A",
+ "descr1": "Contattore TeSys LP1-K - 4 poli - AC1 440V 20 A - 24 V CC",
+ "productGroup": "TELERUTTORE",
  "functionTemplates": [],
- "id": "comm:6a59932626062cf4",
+ "id": "comm:dca5455f700f28db",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9DE3716/",
+   "path": "https://www.se.com/it/it/product/LP1K09004BD/",
    "kind": "datasheet"
   }
  ],

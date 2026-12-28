@@ -1,17 +1,19 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.A9A15303",
- "typeNr": "A9A15303",
- "orderNr": "A9A15303",
+ "partNr": "SE.A9F79206",
+ "typeNr": "A9F79206",
+ "orderNr": "A9F79206",
  "manufacturer": "Schneider Electric",
- "descr1": "Presa iPC 2P+T 16A 250Vca italiana",
+ "descr1": "Interruttore magnetotermico iC60N 2P C 6A 6000A",
+ "descr2": "6A C",
+ "productGroup": "MAGNETOTERMICO",
  "functionTemplates": [],
- "id": "comm:ae105f16e01f011c",
+ "id": "comm:956b8b437d5377f6",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9A15303/",
+   "path": "https://www.se.com/it/it/product/A9F79206/",
    "kind": "datasheet"
   }
  ],

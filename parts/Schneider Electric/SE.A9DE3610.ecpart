@@ -1,18 +1,18 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
- "partNr": "SCH.83159",
- "typeNr": "83159",
- "orderNr": "83159",
+ "partNr": "SE.A9DE3610",
+ "typeNr": "A9DE3610",
+ "orderNr": "A9DE3610",
  "manufacturer": "Schneider Electric",
- "descr1": "Presa fissa BT da parete IP67 16A 380V 3P+N+T",
- "descr2": "16A",
+ "descr1": "Interruttore differenziale, 1P+N, 10 A, curva C, 30 mA",
+ "descr2": "10A",
  "functionTemplates": [],
- "id": "comm:f97a12c35e56ca33",
+ "id": "comm:d54de74288b5b414",
  "docs": [
   {
    "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/83159/",
+   "path": "https://www.se.com/it/it/product/A9DE3610/",
    "kind": "datasheet"
   }
  ],
