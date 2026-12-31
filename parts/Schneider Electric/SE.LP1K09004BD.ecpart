@@ -1,25 +1,104 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-4e024a5f2a404f01",
  "partNr": "SE.LP1K09004BD",
  "typeNr": "LP1K09004BD",
  "orderNr": "LP1K09004BD",
  "manufacturer": "Schneider Electric",
- "descr1": "Contattore TeSys LP1-K - 4 poli - AC1 440V 20 A - 24 V CC",
- "productGroup": "TELERUTTORE",
- "functionTemplates": [],
- "id": "comm:dca5455f700f28db",
- "docs": [
+ "descr1": "Contactor TeSys K LP1K, 4 NO poles, AC-1 20 A, coil 24 V DC",
+ "productGroup": "Relays, contactors",
+ "subGroup": "Power contactor",
+ "voltage": "24 V DC",
+ "current": "20 A (AC-1)",
+ "width": 45,
+ "height": 58,
+ "depth": 57,
+ "weight": 0.225,
+ "functionTemplates": [
   {
-   "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/LP1K09004BD/",
-   "kind": "datasheet"
+   "pos": 1,
+   "description": "Bobina",
+   "connections": [
+    "A1",
+    "A2"
+   ],
+   "kind": "Coil",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Contatto di potenza",
+   "connections": [
+    "1",
+    "2"
+   ],
+   "kind": "MainContacts4",
+   "oecFn": 1
+  },
+  {
+   "pos": 3,
+   "description": "Contatto di potenza",
+   "connections": [
+    "3",
+    "4"
+   ],
+   "kind": "MainContacts4",
+   "oecFn": 1
+  },
+  {
+   "pos": 4,
+   "description": "Contatto di potenza",
+   "connections": [
+    "5",
+    "6"
+   ],
+   "kind": "MainContacts4",
+   "oecFn": 1
+  },
+  {
+   "pos": 5,
+   "description": "Contatto di potenza",
+   "connections": [
+    "7",
+    "8"
+   ],
+   "kind": "MainContacts4",
+   "oecFn": 1
   }
  ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/LP1K09004BD/",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/LP1K09004BD/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Contactor TeSys K LP1K, 4 NO poles, AC-1 20 A, coil 24 V DC"
+ },
+ "topGroup": "Electrical",
+ "identifier": "K",
+ "techData": "Poles: 4 NO\nAC-1: 20 A (≤ 60 °C)\nCoil: 24 V DC, 3 W\nAuxiliary contact block: SE.LA1KN11M",
+ "mounting": "Mounting rail 35 mm",
+ "accessories": [
+  "SE.LA1KN11M"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/LP1K09004BD.json"
  }
 }

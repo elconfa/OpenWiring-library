@@ -1,25 +1,205 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-c67fbeabc3d7dd9c",
  "partNr": "SIE.6ES7143-6BH00-0BB0",
- "typeNr": " 6ES7143-6BH00-0BB0",
- "orderNr": " 6ES7143-6BH00-0BB0",
- "manufacturer": "SIEMENS",
- "descr1": "ET 200eco PN, DIQ 16x 24 V DC/0.5 A/2 A, M12-L, 8x M12, double assignment",
+ "typeNr": "6ES7143-6BH00-0BB0",
+ "orderNr": "6ES7143-6BH00-0BB0",
+ "manufacturer": "Siemens",
+ "descr1": "ET 200eco PN digital input/output module DIQ 16x 24 V DC/0.5 A/2 A, 8x M12, IP67 / IP69K, PROFINET",
  "productGroup": "PLC",
- "functionTemplates": [],
- "id": "comm:2c8b43c40c41884a",
+ "subGroup": "Digital input/output module",
+ "voltage": "24 V DC",
+ "current": "2 A",
+ "width": 45,
+ "height": 200,
+ "depth": 48,
+ "weight": 0.78,
+ "powerLoss": 9.7,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ0"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ1"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 1
+  },
+  {
+   "pos": 3,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ2"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 2
+  },
+  {
+   "pos": 4,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ3"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 3
+  },
+  {
+   "pos": 5,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ4"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 4
+  },
+  {
+   "pos": 6,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ5"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 5
+  },
+  {
+   "pos": 7,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ6"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 6
+  },
+  {
+   "pos": 8,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ7"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 7
+  },
+  {
+   "pos": 9,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ8"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 8
+  },
+  {
+   "pos": 10,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ9"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 9
+  },
+  {
+   "pos": 11,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ10"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 10
+  },
+  {
+   "pos": 12,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ11"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 11
+  },
+  {
+   "pos": 13,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ12"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 12
+  },
+  {
+   "pos": 14,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ13"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 13
+  },
+  {
+   "pos": 15,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ14"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 14
+  },
+  {
+   "pos": 16,
+   "description": "input or output (parameterizable)",
+   "connections": [
+    "DIQ15"
+   ],
+   "kind": "PlcInput",
+   "oecFn": 15
+  }
+ ],
  "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://support.industry.siemens.com/cs/ww/en/pv/6ES7143-6BH00-0BB0/td?dl=en",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
   {
    "name": "Pagina del prodotto",
    "path": "https://sieportal.siemens.com/en-ww/products-services/detail/6ES7143-6BH00-0BB0",
-   "kind": "datasheet"
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "Siemens Industry Online Support",
+   "path": "https://support.industry.siemens.com/cs/ww/en/pv/6ES7143-6BH00-0BB0",
+   "oec": "catalog",
+   "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "ET 200eco PN digital input/output module DIQ 16x 24 V DC/0.5 A/2 A, 8x M12, IP67 / IP69K, PROFINET"
+ },
+ "topGroup": "Electrical",
+ "identifier": "A",
+ "techData": "Channels: 16, each parameterizable as input or output\nConnection: 8x M12, 5-pin, A-coded\nBus: PROFINET IO, EtherNet/IP, Modbus TCP\nDegree of protection: IP67 / IP69K",
+ "mounting": "Screw fixing",
+ "mountingData": {
+  "power_loss": 9.7
+ },
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Siemens (Industry Online Support)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/siemens/parts/SIE/6ES7143-6BH00-0BB0.json"
  }
 }

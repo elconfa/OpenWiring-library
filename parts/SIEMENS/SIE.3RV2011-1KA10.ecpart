@@ -1,25 +1,81 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-b82c9218edc6b4e5",
  "partNr": "SIE.3RV2011-1KA10",
  "typeNr": "3RV2011-1KA10",
  "orderNr": "3RV2011-1KA10",
- "manufacturer": "SIEMENS",
- "descr1": "Circuit breaker for motor protection, release 9...12,5 A",
- "descr2": "9-12,5A",
- "functionTemplates": [],
- "id": "comm:283d9b9ed5ba9257",
+ "manufacturer": "Siemens",
+ "descr1": "Motor starter protector 9 - 12.5 A, size S00, CLASS 10, screw terminals",
+ "productGroup": "Safety devices",
+ "subGroup": "Motor protection switch",
+ "current": "9 - 12.5 A",
+ "width": 45,
+ "height": 97,
+ "depth": 97,
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Polo salvamotore",
+   "connections": [
+    "1",
+    "2"
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Polo salvamotore",
+   "connections": [
+    "3",
+    "4"
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
+  },
+  {
+   "pos": 3,
+   "description": "Polo salvamotore",
+   "connections": [
+    "5",
+    "6"
+   ],
+   "kind": "MotorProtection",
+   "oecFn": 0
+  }
+ ],
  "docs": [
   {
    "name": "Pagina del prodotto",
    "path": "https://sieportal.siemens.com/en-ww/products-services/detail/3RV2011-1KA10",
-   "kind": "datasheet"
+   "oec": "catalog",
+   "kind": "other"
+  },
+  {
+   "name": "Siemens Industry Online Support",
+   "path": "https://support.industry.siemens.com/cs/ww/en/pv/3RV2011-1KA10",
+   "oec": "catalog",
+   "kind": "other"
   }
  ],
+ "descriptions": {
+  "en": "Motor starter protector 9 - 12.5 A, size S00, CLASS 10, screw terminals"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Size: S00\nTrip class: CLASS 10\nInstantaneous trip: 13 x In\nConnection: Screw terminals",
+ "mounting": "Mounting rail 35 mm",
+ "accessories": [
+  "SIE.3RV2901-1E"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/siemens/parts/SIE/3RV2011-1KA10.json"
  }
 }

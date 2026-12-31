@@ -1,25 +1,71 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-0437ce51ad6e20bf",
  "partNr": "SE.R9R46225",
  "typeNr": "R9R46225",
  "orderNr": "R9R46225",
  "manufacturer": "Schneider Electric",
- "descr1": "Interruttore differenziale, 2P, 25 A, 30 mA, Tipo F-SI",
- "productGroup": "MAGNETOTERMICO",
- "functionTemplates": [],
- "id": "comm:32712753ff6bac41",
- "docs": [
+ "descr1": "Residual current circuit breaker Resi9, 2P, 25 A, 30 mA, type F-SI",
+ "productGroup": "Safety devices",
+ "subGroup": "Residual current device",
+ "voltage": "230 V AC",
+ "current": "25 A",
+ "width": 36,
+ "height": 81,
+ "depth": 73,
+ "weight": 0.18,
+ "functionTemplates": [
   {
-   "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/R9R46225/",
-   "kind": "datasheet"
+   "pos": 1,
+   "description": "Polo differenziale",
+   "connections": [
+    "1",
+    "2"
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Polo differenziale",
+   "connections": [
+    "N",
+    "N'"
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
   }
  ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/R9R46225/",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/R9R46225/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Residual current circuit breaker Resi9, 2P, 25 A, 30 mA, type F-SI"
+ },
+ "topGroup": "Electrical",
+ "identifier": "F",
+ "techData": "Rated residual current: 30 mA\nType: F-SI\nPoles: 2",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/R9R46225.json"
  }
 }

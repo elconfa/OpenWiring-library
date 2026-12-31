@@ -1,25 +1,64 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-524184ff55152bbb",
  "partNr": "SE.83159",
  "typeNr": "83159",
  "orderNr": "83159",
  "manufacturer": "Schneider Electric",
- "descr1": "Presa fissa BT da parete IP67 16A 380V 3P+N+T",
- "descr2": "16A",
- "functionTemplates": [],
- "id": "comm:f97a12c35e56ca33",
- "docs": [
+ "descr1": "CEE socket outlet for wall mounting, 16 A, 380 - 415 V, 3P+N+E, IP67",
+ "productGroup": "Installation devices",
+ "subGroup": "Socket outlet",
+ "voltage": "380 - 415 V AC",
+ "current": "16 A",
+ "width": 106,
+ "height": 178,
+ "depth": 143,
+ "weight": 0.487,
+ "functionTemplates": [
   {
-   "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/83159/",
-   "kind": "datasheet"
+   "pos": 1,
+   "description": "Presa",
+   "connections": [
+    "L1",
+    "L2",
+    "L3",
+    "N",
+    "PE"
+   ],
+   "kind": "SocketOutlet",
+   "oecFn": 0
   }
  ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/83159/",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/83159/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "CEE socket outlet for wall mounting, 16 A, 380 - 415 V, 3P+N+E, IP67"
+ },
+ "topGroup": "Electrical",
+ "identifier": "XD",
+ "techData": "Poles: 3P+N+E\nDegree of protection: IP67",
+ "mounting": "Wall",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/83159.json"
  }
 }

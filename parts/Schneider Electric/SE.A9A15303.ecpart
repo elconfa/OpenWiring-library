@@ -1,24 +1,62 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-dd1530dec9a6379d",
  "partNr": "SE.A9A15303",
  "typeNr": "A9A15303",
  "orderNr": "A9A15303",
  "manufacturer": "Schneider Electric",
- "descr1": "Presa iPC 2P+T 16A 250Vca italiana",
- "functionTemplates": [],
- "id": "comm:ae105f16e01f011c",
- "docs": [
+ "descr1": "Modular socket outlet Acti9 iPC, 2P+E, 16 A, 250 V AC, Italian standard",
+ "productGroup": "Installation devices",
+ "subGroup": "Socket outlet",
+ "voltage": "250 V AC",
+ "current": "16 A",
+ "width": 44,
+ "height": 87,
+ "depth": 60,
+ "weight": 0.098,
+ "functionTemplates": [
   {
-   "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9A15303/",
-   "kind": "datasheet"
+   "pos": 1,
+   "description": "Presa",
+   "connections": [
+    "L",
+    "N",
+    "PE"
+   ],
+   "kind": "SocketOutlet",
+   "oecFn": 0
   }
  ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/A9A15303/",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9A15303/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Modular socket outlet Acti9 iPC, 2P+E, 16 A, 250 V AC, Italian standard"
+ },
+ "topGroup": "Electrical",
+ "identifier": "XD",
+ "techData": "Poles: 2P+E\nSocket type: Italian\nDegree of protection: IP20",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9A15303.json"
  }
 }

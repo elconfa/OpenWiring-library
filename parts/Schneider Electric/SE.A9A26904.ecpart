@@ -1,25 +1,65 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-c9d4de61247b112e",
  "partNr": "SE.A9A26904",
  "typeNr": "A9A26904",
  "orderNr": "A9A26904",
  "manufacturer": "Schneider Electric",
- "descr1": "Contatto ausiliario Acti9 iOF per iC40/iC60/iID/iSW-NA/RCA/ARA",
+ "descr1": "Auxiliary contact Acti9 iOF, 1 changeover, for iC40, iC60, iID, iSW-NA, RCA, ARA",
+ "productGroup": "Safety devices",
+ "subGroup": "Auxiliary switch",
+ "voltage": "24 - 240 V AC",
+ "current": "6 A",
+ "width": 9,
+ "height": 86,
+ "depth": 73,
+ "weight": 0.032,
  "symbolId": "co",
- "functionTemplates": [],
- "id": "comm:ddbc2e38c1747c6a",
+ "functionTemplates": [
+  {
+   "pos": 1,
+   "description": "Contatto in scambio",
+   "connections": [
+    "11",
+    "12",
+    "14"
+   ],
+   "kind": "Changeover",
+   "oecFn": 0
+  }
+ ],
  "docs": [
   {
-   "name": "Pagina del prodotto",
+   "name": "Scheda tecnica",
    "path": "https://www.se.com/it/it/product/A9A26904/",
-   "kind": "datasheet"
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9A26904/",
+   "oec": "catalog",
+   "kind": "other"
   }
  ],
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
- }
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9A26904.json"
+ },
+ "descriptions": {
+  "en": "Auxiliary contact Acti9 iOF, 1 changeover, for iC40, iC60, iID, iSW-NA, RCA, ARA"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Contacts: 1 changeover\nCurrent: 0.1 - 6 A at 24 - 240 V AC\nWidth: 9 mm",
+ "mounting": "Mounting rail 35 mm",
+ "accessory": true,
+ "accessoryMount": "Left",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)"
 }

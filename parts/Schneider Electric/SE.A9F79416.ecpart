@@ -1,25 +1,94 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-68031d66635e0f04",
  "partNr": "SE.A9F79416",
  "typeNr": "A9F79416",
  "orderNr": "A9F79416",
  "manufacturer": "Schneider Electric",
- "descr1": "Interruttore magnetotermico iC60N 4P C 16A",
- "descr2": "16A",
- "functionTemplates": [],
- "id": "comm:6525ce2864deedd2",
- "docs": [
+ "descr1": "Miniature circuit breaker Acti9 iC60N, 4P, characteristic C, 16 A, 6000 A (IEC 60898-1)",
+ "productGroup": "Safety devices",
+ "subGroup": "Circuit breaker",
+ "voltage": "230/400 V AC",
+ "current": "16 A",
+ "width": 72,
+ "height": 85,
+ "depth": 78.5,
+ "weight": 0.5,
+ "functionTemplates": [
   {
-   "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9F79416/",
-   "kind": "datasheet"
+   "pos": 1,
+   "description": "Polo interruttore",
+   "connections": [
+    "1",
+    "2"
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Polo interruttore",
+   "connections": [
+    "3",
+    "4"
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
+  },
+  {
+   "pos": 3,
+   "description": "Polo interruttore",
+   "connections": [
+    "5",
+    "6"
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
+  },
+  {
+   "pos": 4,
+   "description": "Polo interruttore",
+   "connections": [
+    "7",
+    "8"
+   ],
+   "kind": "Breaker4",
+   "oecFn": 0
   }
  ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/A9F79416/",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9F79416/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "Miniature circuit breaker Acti9 iC60N, 4P, characteristic C, 16 A, 6000 A (IEC 60898-1)"
+ },
+ "topGroup": "Electrical",
+ "identifier": "Q",
+ "techData": "Characteristic: C\nBreaking capacity: 6000 A (IEC 60898-1)\nPoles: 4\nWidth: 8 modules of 9 mm",
+ "mounting": "Mounting rail 35 mm",
+ "accessories": [
+  "SE.A9A26904"
+ ],
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9F79416.json"
  }
 }

@@ -1,23 +1,71 @@
 {
  "format": "openwiring-articolo",
  "version": 1,
+ "id": "comm:oec-e7d779c7e7d20b31",
  "partNr": "SE.A9DE2606",
  "typeNr": "A9DE2606",
  "orderNr": "A9DE2606",
  "manufacturer": "Schneider Electric",
- "functionTemplates": [],
- "id": "comm:50d8e76cef8e079b",
- "docs": [
+ "descr1": "RCBO Acti9 iCV40a, 1P+N, characteristic C, 6 A, 30 mA, type AC, 4500 A",
+ "productGroup": "Safety devices",
+ "subGroup": "Residual current device",
+ "voltage": "230 V AC",
+ "current": "6 A",
+ "width": 36,
+ "height": 85,
+ "depth": 73,
+ "weight": 0.21,
+ "functionTemplates": [
   {
-   "name": "Pagina del prodotto",
-   "path": "https://www.se.com/it/it/product/A9DE2606/",
-   "kind": "datasheet"
+   "pos": 1,
+   "description": "Polo differenziale",
+   "connections": [
+    "1",
+    "2"
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
+  },
+  {
+   "pos": 2,
+   "description": "Polo differenziale",
+   "connections": [
+    "N",
+    "N'"
+   ],
+   "kind": "ResidualCurrent",
+   "oecFn": 0
   }
  ],
+ "docs": [
+  {
+   "name": "Scheda tecnica",
+   "path": "https://www.se.com/it/it/product/A9DE2606/",
+   "kind": "datasheet",
+   "oec": "datasheet"
+  },
+  {
+   "name": "Pagina del prodotto",
+   "path": "https://www.se.com/uk/en/product/A9DE2606/",
+   "oec": "catalog",
+   "kind": "other"
+  }
+ ],
+ "descriptions": {
+  "en": "RCBO Acti9 iCV40a, 1P+N, characteristic C, 6 A, 30 mA, type AC, 4500 A"
+ },
+ "topGroup": "Electrical",
+ "identifier": "F",
+ "techData": "Characteristic: C\nRated residual current: 30 mA\nType: AC\nBreaking capacity: 4500 A (IEC 61009-1)\nPoles: 1P+N",
+ "mounting": "Mounting rail 35 mm",
+ "currency": "EUR",
+ "priceUnit": 1,
+ "packQty": 1,
+ "qtyUnit": "pcs",
+ "license": "Apache-2.0; compiled by elconfa (OpenWiring) from the public technical data of Schneider Electric (product pages on se.com)",
  "community": {
-  "author": "elconfa",
-  "github": "elconfa",
-  "license": "CC-BY-4.0",
-  "declaration": true
+  "author": "OpenECraft contributors",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/nilres/OpenECraft/blob/d31c8bb726b0dcb2a5afbdd1f6035cf8481d28cb/crates/openecraft-parts/catalogs/schneider_electric/parts/SE/A9DE2606.json"
  }
 }
