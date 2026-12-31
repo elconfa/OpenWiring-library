@@ -58,6 +58,7 @@ export function importOpenEcraft(dir, commit) {
     folders.set(f.toLowerCase(), f);
   }
   const written = new Set(), skipped = [], problems = [];
+  const seenNr = new Set(); // codici (minuscoli) già importati
   for (const id of readdirSync(dir).filter(n => existsSync(join(dir, n, 'catalog.json'))).sort()) {
     const head = JSON.parse(readFileSync(join(dir, id, 'catalog.json'), 'utf8'));
     const cat = head.catalog ?? {}, partLinks = head.part_links ?? [];
@@ -71,8 +72,14 @@ export function importOpenEcraft(dir, commit) {
       const m = safeName(p.manufacturer || 'Varie', 'Varie');
       const folder = folders.get(m.toLowerCase()) ?? m;
       folders.set(folder.toLowerCase(), folder);
-      const rel = `parts/${folder}/${safeName(p.partNr, 'articolo')}.ecpart`;
-      if (written.has(rel.toLowerCase())) { skipped.push(p.partNr); continue; }
+      // Lo stesso codice due volte è un doppione e si salta. safeName può però dare lo stesso nome a codici diversi
+      // («A/B» e «A-B» → «A-B»): il secondo prende il nome con le prime cifre dell'hash del codice, così non si perde
+      const nr = p.partNr.toLowerCase();
+      if (seenNr.has(nr)) { skipped.push(p.partNr); continue; }
+      seenNr.add(nr);
+      let rel = `parts/${folder}/${safeName(p.partNr, 'articolo')}.ecpart`;
+      if (written.has(rel.toLowerCase())) rel = `parts/${folder}/${safeName(`${p.partNr} (${createHash('sha256').update(p.partNr).digest('hex').slice(0, 8)})`, 'articolo')}.ecpart`;
+      if (written.has(rel.toLowerCase())) { problems.push(`${rel}: nome già usato da un altro articolo`); continue; }
       const t = fileText(p);
       const pr = fileProblems(rel, t);
       if (pr.length) { problems.push(`${rel}: ${pr.join('; ')}`); continue; }
