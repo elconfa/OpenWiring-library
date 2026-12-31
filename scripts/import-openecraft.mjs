@@ -48,9 +48,10 @@ const writeIfChanged = (rel, t) => {
 
 export function importOpenEcraft(dir, commit) {
   const users = new Set(), ours = new Map(), folders = new Map();
-  // Articoli degli utenti: per codice e per costruttore e numero d'ordine (SCH.A9F79325 e SE.A9F79325 sono lo stesso)
-  const keys = d => [`${(d.manufacturer ?? '').trim().toLowerCase()}|${String(d.partNr ?? '').trim().toLowerCase()}`,
-    ...(d.orderNr ? [`${(d.manufacturer ?? '').trim().toLowerCase()}|#${String(d.orderNr).replace(/\s+/g, '').toLowerCase()}`] : [])];
+  // Articoli degli utenti: per codice e per costruttore e numero d'ordine (SCH.A9F79325 e SE.A9F79325 sono lo stesso).
+  // Costruttore e codici senza accenti, spazi e segni: «Weidmuller» è «Weidmüller», 3RV29011E è 3RV2901-1E
+  const k = v => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const keys = d => [`${k(d.manufacturer)}|${k(d.partNr)}`, ...(k(d.orderNr) ? [`${k(d.manufacturer)}|#${k(d.orderNr)}`] : [])];
   for (const rel of listFiles('parts')) {
     const d = JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
     if (d.community?.upstream?.startsWith(`${UPSTREAM}/`)) ours.set(rel, d); else for (const k of keys(d)) users.add(k);
