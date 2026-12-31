@@ -52,8 +52,9 @@ La libreria contiene anche gli articoli dei cataloghi di [OpenECraft](https://gi
 (© OpenECraft contributors, licenza [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)): articoli compilati dalle
 schede tecniche pubbliche dei produttori, simboli disegnati dalle norme. Ogni file ha `"license": "Apache-2.0"`
 e in `community.upstream` il file di origine; `scripts/import-openecraft.mjs` li aggiorna ogni settimana con una
-pull request (i simboli con `scripts/oec-symbols.mjs`, la stessa conversione dell'app). Un articolo con lo stesso
-produttore e codice di uno degli utenti non si importa.
+pull request (i simboli con `scripts/oec-symbols.mjs`, la stessa conversione dell'app). Se un articolo inviato da
+un utente è già nei cataloghi di OpenECraft (stesso produttore e codice, numero d'ordine o tipo), resta quello di
+OpenECraft, con il simbolo e il set dell'utente se il loro non li ha.
 
 ## Responsabilità
 - **Chi invia un elemento ne è l'unico responsabile.** Con l'invio dichiara di averlo disegnato o scritto o
@@ -106,7 +107,9 @@ field-by-field changes (`scripts/diff.mjs`), and the app shows them before insta
 **OpenECraft parts and symbols** — `parts/` also holds the parts of the [OpenECraft](https://github.com/nilres/OpenECraft)
 catalogs and `symbols/OpenECraft/` the symbols of their library (© OpenECraft contributors,
 [Apache-2.0](LICENSES/Apache-2.0-OpenECraft.txt)); each file states its licence and its source file
-(`community.upstream`), and `scripts/import-openecraft.mjs` refreshes them weekly through a pull request.
+(`community.upstream`), and `scripts/import-openecraft.mjs` refreshes them weekly through a pull request. When a
+submitted part is already in the OpenECraft catalogs (same manufacturer and code, order number or type), the
+OpenECraft part is kept, with the submitter's symbol and kit if theirs has none.
 
 **Responsibility** — **The submitter is solely responsible for each item.** By submitting they declare that
 they drew or wrote it or have the right to share it, that they release it under CC BY 4.0 and that they are
